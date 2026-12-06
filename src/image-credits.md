@@ -1,0 +1,43 @@
+# Image Credits
+
+This page tracks image provenance for the book. **Rights status is not fully cleared**; verify before redistribution.
+
+## Status summary
+
+| Asset class | Location / pattern | Status | Action before redistribution |
+|---|---|---|---|
+| Original/source trading images | `src/img/pat-*`, `src/img/sheet-*`, `src/img/strategy-*`, `src/img/candle-*` (and other source-derived images) | **Unknown / verify** | Confirm original PDF/source license and attribution requirements; remove/replace if unclear. |
+| Project-created diagrams | Most other top-level `src/img/*` custom educational diagrams | **Project-created (license unspecified)** | Add an explicit repository/content license. |
+| Wikimedia Commons people photos | `src/img/people/*` (listed below) | **Mixed per file** | Verify license/author on each Commons file page; keep required attribution. |
+| Owner-provided photo | `src/img/people/michael-burry.*` | **Unverified** | Confirm ownership/permission for redistribution. |
+
+## Wikimedia Commons photos
+
+The following photos in `src/img/people/` were downloaded from Wikimedia Commons. See each file page for the exact license and author:
+
+- Charles H. Dow — https://commons.wikimedia.org/wiki/File:Charles_Henry_Dow.jpg
+- Richard D. Wyckoff — https://commons.wikimedia.org/wiki/File:Richard_Wyckoff.jpg
+- Jesse Livermore — https://commons.wikimedia.org/wiki/File:Press_photo_of_Jesse_Livermore_in_1940_(cropped).jpg
+- Benjamin Graham — https://commons.wikimedia.org/wiki/File:Benjamin_Graham_(1894-1976)_portrait_on_23_March_1950.jpg
+- Warren Buffett — https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg
+- George Soros — https://commons.wikimedia.org/wiki/File:George_Soros_-_Festival_Economia_2018_1.jpg
+- Jim Simons — https://commons.wikimedia.org/wiki/File:Jim_Simons_at_MSRI.jpg
+- Paul Tudor Jones — https://commons.wikimedia.org/wiki/File:Paul_Tudor_Jones_2006.jpg
+- John Bollinger — https://commons.wikimedia.org/wiki/File:JohnBollinger.jpg
+- Ray Dalio — https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg
+- Charlie Munger — https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg
+- Larry Williams — https://commons.wikimedia.org/wiki/File:Larry_Williams_at_Mets_Stadium.jpg
+
+Michael Burry photo: provided by project owner (local source noted as `/home/esmaeel/Downloads/2.jpg` in workspace record); verify rights before redistribution.
+
+## Diagrams created for this book
+
+Most other diagrams/images in `src/img/` (cover, roadmaps, checklists, flow diagrams, risk visuals, failure examples, figure cards) were created for this project. They are reproducible where covered by `scripts/generate_diagrams.py`.
+
+## Other images
+
+Candlestick/pattern/sheet images come from the original source material used to build this book. Verify rights before redistribution.
+
+## Notes
+- Keep attribution with the asset when reusing.
+- When rights are unclear, replace the asset before publishing.

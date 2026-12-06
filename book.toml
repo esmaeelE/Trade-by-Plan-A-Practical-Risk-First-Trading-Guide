@@ -1,0 +1,10 @@
+[book]
+title = "The Practical Trading Guide"
+authors = ["Unknown (original PDF author not recorded)"]
+description = "Crypto trading basics: psychology, candlestick patterns, strategies and chart patterns. Educational only; original source/rights not fully recorded."
+src = "src"
+language = "en"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"

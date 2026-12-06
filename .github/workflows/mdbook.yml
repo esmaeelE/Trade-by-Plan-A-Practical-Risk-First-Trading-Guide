@@ -1,0 +1,50 @@
+name: mdbook
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install mdBook
+        uses: peaceiris/actions-mdbook@v2
+        with:
+          mdbook-version: 'latest'
+
+      - name: Check SUMMARY links and local image refs
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, sys
+          root = Path('src')
+          summary = (root/'SUMMARY.md').read_text()
+          links = []
+          for line in summary.splitlines():
+              if '](' in line and ')' in line and line.lstrip().startswith(('-', '[')):
+                  p = line.split('](',1)[1].split(')',1)[0]
+                  if not p.startswith('http'):
+                      links.append(p)
+          missing = [p for p in links if not (root/p).exists()]
+          imgs_missing = []
+          for md in root.rglob('*.md'):
+              t = md.read_text(errors='ignore')
+              for m in re.finditer(r'!\[[^\]]*\]\(([^)]+)\)', t):
+                  p = m.group(1).split()[0].strip()
+                  if p.startswith(('http','data:')):
+                      continue
+                  resolved = (md.parent / p)
+                  if not resolved.exists():
+                      imgs_missing.append(f'{md.relative_to(root)} -> {p}')
+          if missing or imgs_missing:
+              print('Missing SUMMARY targets:', missing)
+              print('Missing image refs:', imgs_missing[:50])
+              sys.exit(1)
+          print(f'OK: {len(links)} SUMMARY links, image refs checked')
+          PY
+
+      - name: Build
+        run: mdbook build
