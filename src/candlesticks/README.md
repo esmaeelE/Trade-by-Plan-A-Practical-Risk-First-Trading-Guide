@@ -20,7 +20,7 @@ Candlesticks are the basic language of price action. This chapter teaches you ho
 
 ## Practical note
 
-One candle is just information. Context matters: the same bullish candle means more at support after a downtrend than in the middle of noise. Look for alignment: level + trend + candle + risk plan.
+A single candle is information, not a signal. Context matters: the same bullish candle means more at support after a downtrend than in the middle of noise. Look for alignment: level, trend, candle, and risk plan.
 
 ## Chapters
 
@@ -33,8 +33,6 @@ One candle is just information. Context matters: the same bullish candle means m
 >
 > **Educational only.** Candle patterns are context-dependent and fail often; use them as confirmation within a plan, not as standalone buy/sell signals.
 
-
-
 ## Review questions
 
 - Did the candle close?
@@ -43,6 +41,7 @@ One candle is just information. Context matters: the same bullish candle means m
 - Where is invalidation?
 
 ## Notes
+
 - Candles show pressure, not certainty.
 - Best used at key levels with structure.
 - Wait for close and confirmation.

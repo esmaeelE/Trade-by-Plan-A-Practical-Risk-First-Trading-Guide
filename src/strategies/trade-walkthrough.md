@@ -2,87 +2,92 @@
 
 ![Trade lifecycle diagram](../img/trade-lifecycle.png)
 
-This is a simple example of how to turn a pattern into a planned trade.
+This walkthrough shows how to turn a chart pattern into a planned trade.
 
 ## Scenario
 
-- Market: BTC/USDT
-- Time frame: 1H (context checked on 4H)
-- Setup: Bullish rectangle / range breakout
-- Bias: Bullish, but only after confirmation
+- Market: BTC/USDT.
+- Time frame: 1H, with context checked on 4H.
+- Setup: bullish rectangle or range breakout.
+- Bias: bullish, but only after confirmation.
 
 ![Simple trade plan](../img/simple-trade-plan.png)
 
-## Step-by-step
+## Step by step
 
-1. **Mark context**
-   - Identify support/resistance of the range.
-   - Confirm the larger context is not directly against the trade.
+### 1) Mark context
 
-2. **Define the setup**
-   - Price consolidates in a range.
-   - Plan: buy only after breakout above resistance, then retest.
+- Identify the support and resistance of the range.
+- Check that the larger context is not directly against the trade.
 
-3. **Wait for confirmation**
-   - Price breaks above resistance.
-   - Do **not** buy the first break.
-   - Wait for retest and a bullish confirmation candle.
+### 2) Define the setup
 
-4. **Plan the trade (before entry)**
+- Price consolidates in a range.
+- The plan is to buy only after a break above resistance and a successful retest.
+
+### 3) Wait for confirmation
+
+- Price breaks above resistance.
+- Do **not** buy the first break.
+- Wait for a retest and a bullish confirmation candle.
+
+### 4) Plan the trade before entry
 
 | Field | Example |
 |---|---|
-| Entry | After retest holds above resistance |
-| Stop loss | Below retest / range support area |
+| Entry | After the retest holds above resistance |
+| Stop loss | Below the retest or range support area |
 | Target | Range height projected upward |
-| Risk | 1% of account |
+| Risk | 1% of the account |
 | R:R | Minimum 1:2 |
 
-5. **Execute**
-   - Enter by plan.
-   - Set stop loss and target.
-   - Do not widen stop.
+### 5) Execute
 
-6. **Manage**
-   - If price invalidates, exit.
-   - If target is hit, take profit by plan.
-   - Optionally take partials and move stop to breakeven only by predefined rule.
+- Enter by plan.
+- Set the stop loss and target immediately.
+- Do not widen the stop.
 
-7. **Journal**
-   - Screenshot chart.
-   - Record R result, mistakes, and lesson.
+### 6) Manage
+
+- Exit if price invalidates the setup.
+- Take profit at the target by plan.
+- Take partials and move to breakeven only if the pre-written rule allows it.
+
+### 7) Journal
+
+- Save a screenshot.
+- Record the result in R, plus mistakes and lessons.
 
 ## What makes this a good process
 
 - The trade is planned before entry.
-- Risk is known.
+- Risk is known and fixed.
 - Confirmation reduces fakeout risk.
-- Outcome is measured in R, not emotions.
+- The outcome is measured in R, not emotion.
 
 ## What would invalidate this trade
 
-- Price breaks back into the range and closes below resistance.
-- Retest fails (no bullish confirmation / strong rejection).
-- Stop is hit.
-- News/volatility makes execution/slippage too large for the plan.
+- Price closes back inside the range below resistance.
+- The retest fails, with no bullish confirmation or a strong rejection.
+- The stop is hit.
+- News or volatility makes execution and slippage too large for the plan.
 
 ## Common execution mistakes
 
 - Buying the first breakout candle.
-- Placing stop too tight inside noise.
-- Calculating target but not position size.
-- Moving stop after entry.
-
-
+- Placing the stop too tight, inside normal noise.
+- Calculating a target but not the position size.
+- Moving the stop after entry.
 
 ## Journal prompts
 
-- Did I identify context before setup?
+- Did I identify context before the setup?
 - Did I wait for confirmation?
 - Did I know invalidation before entry?
 - Was R:R acceptable after costs?
 
 ## Notes
+
 - The value is in the process, not the example outcome.
 - Repeat this walkthrough format in your own journal.
 

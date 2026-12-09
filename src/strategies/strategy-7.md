@@ -6,34 +6,34 @@
 
 ## Setup
 
-- An uptrend forms a bullish flag (a small downward/sideways consolidation after a sharp rise).
-- This can produce good bullish momentum, but only after confirmation.
+- An uptrend forms a bullish flag: a small downward or sideways consolidation after a sharp rise.
+- This setup can lead to bullish momentum, but only after confirmation.
 
 ## Entry (confirmation)
 
-1. Wait for price to **break the previous high / neckline**.
+1. Wait for price to **break the previous high or neckline**.
 2. Do **not** buy on the first break.
-3. Wait for the **last high to break** and for confirmation.
-4. Use candle behavior to time entry: in the example, entering after **A** makes the stop larger; **B** is bearish; **C** is bullish — enter after the bullish confirmation (C), as shown.
+3. Wait for a **retest** and clear confirmation.
+4. Time entry using candle behavior. In the example, **A** gives a wider stop, **B** is bearish, and **C** is bullish — enter after **C** confirms.
 
 ## Stop loss
 
-- Place the stop below the retest / flag low (or below the confirmation-candle invalidation), as marked on the diagram.
+- Place the stop below the retest or flag low, or below the confirmation-candle invalidation, as marked on the diagram.
 
 ## Target
 
-- Use the measured move (pole projection) / upside target shown on the diagram.
+- Use the measured move, projecting the pole length upward, or the upside target shown on the diagram.
 
 ## Management tip
 
-- If breakout fails and price closes back inside flag, reduce/exit quickly.
+- If the breakout fails and price closes back inside the flag, reduce or exit quickly.
 
 ## Avoid when
 
-- No clear higher-timeframe context/alignment.
-- Breakout happens without retest/confirmation.
-- Stop distance forces oversized risk or poor R:R.
-- Major news / low liquidity / wide spread conditions.
+- There is no clear higher-timeframe context or alignment.
+- The breakout happens without a retest or confirmation.
+- The stop distance forces oversized risk or poor R:R.
+- Major news, low liquidity, or a wide spread is present.
 
 ## Common mistake
 
@@ -41,24 +41,23 @@ Buying right at the neckline break. If price stays below the previous high, the 
 
 ## Related
 
-- [Flags](../patterns/flags.md) (upward/bullish flag pattern)
-- [Bullish Pennant](../patterns/bullish-pennant.md) (similar continuation structure)
-- Confirmation candle examples: [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing), [Hammer](../candlesticks/bullish.md#hammer), [Morning Star](../candlesticks/bullish.md#morning-star)
+- [Flags](../patterns/flags.md), including the upward or bullish flag
+- [Bullish Pennant](../patterns/bullish-pennant.md), a similar continuation structure
+- Confirmation candles: [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing), [Hammer](../candlesticks/bullish.md#hammer), [Morning Star](../candlesticks/bullish.md#morning-star)
 
 ## Diagram
 
 ![Strategy 7: bullish flag breakout with A/B/C confirmation](../img/strategy-7.jpg)
 
-
 ## Notes
-- Backtest/forward-test the setup before sizing up.
-- Review screenshots: was entry at plan, early, or late?
 
 - One setup, one plan, one risk number.
-- Wait for confirmation; no confirmation = no trade.
-- Place stop at invalidation before entry.
-- Take profit by plan (partials/target), not emotion.
-- Journal the trade (including no-trades).
+- Wait for confirmation. No confirmation means no trade.
+- Place the stop at invalidation before entry.
+- Take profit by plan, not emotion.
+- Backtest or forward-test the setup before sizing up.
+- Review screenshots: was entry at plan, early, or late?
+- Journal the trade, including no-trades.
 
 ---
 

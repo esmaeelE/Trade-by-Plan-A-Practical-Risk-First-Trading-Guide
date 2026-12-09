@@ -1,11 +1,11 @@
 # Bullish Rectangle
 
-**Type:** Continuation | Bias: Bullish
+**Type:** Continuation | **Bias:** Bullish
 
 ## Setup
 
-- Price pauses in a horizontal range (support and resistance) during an uptrend.
-- The range shows consolidation before potential continuation upward.
+- Price pauses in a horizontal range, between support and resistance, during an uptrend.
+- The range represents consolidation before a possible move higher.
 
 ![Momentum breakout candle](../img/momentum-breakout.png)
 
@@ -18,7 +18,7 @@
 
 ## Stop loss
 
-- Place the stop below the retest / back inside the range (or below range support), as marked on the diagram.
+- Place the stop below the retest, back inside the range, or below range support, as marked on the diagram.
 
 ## Target
 
@@ -26,49 +26,50 @@
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakout, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
-## Common mistake / invalidation
+## Common mistake and invalidation
 
 - Buying inside the range before a confirmed breakout.
 - If price falls back into and below the range, the breakout has failed.
-- **Failure looks like:** a breakout above resistance is rejected and price closes back inside the range (or breaks support instead).
+- **Failure looks like:** a break above resistance is rejected and price closes back inside the range, or breaks support instead.
 
 ## Why it forms
+
 - Price pauses between horizontal support and resistance during an uptrend.
-- Buyers and sellers balance temporarily (consolidation).
-- Breakout happens when buyers absorb supply at resistance.
+- Buyers and sellers reach a temporary balance.
+- The breakout happens when buyers absorb the supply at resistance.
 
 ## Why it can work
-- Consolidation builds energy/orders near the range edges.
-- Breakout above resistance can trigger momentum buying.
-- Range height gives a simple measured target.
+
+- Consolidation builds orders near the range edges.
+- A break above resistance can trigger momentum buying.
+- The range height provides a simple measured target.
 
 ![Accumulation range then breakout](../img/accumulation-breakout.png)
 
+## Notes
+
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
+- Define invalidation before entry.
+- If R:R is poor after the move, skip the trade.
+- Record the result in R, not only win or loss.
+
 ## Diagram
 
-![Bullish Rectangle diagram with entry, stop and target](../img/pat-bullish-rectangle-diagram.jpg)
+![Bullish Rectangle diagram with entry, stop, and target](../img/pat-bullish-rectangle-diagram.jpg)
 
 ## Example
 
 ![Bullish Rectangle example chart](../img/pat-bullish-rectangle-example.jpg)
 
-*Chart: GBPJPY · Time frame: 4H · Date: 13 Aug 20*
-
-
-## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
-
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
-- Define invalidation before entry.
-- If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+*Chart: GBPJPY · 4H · 13 Aug 20*
 
 ---
 

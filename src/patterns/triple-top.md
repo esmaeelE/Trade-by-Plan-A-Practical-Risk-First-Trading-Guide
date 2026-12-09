@@ -1,22 +1,22 @@
 # Triple Top
 
-**Type:** Reversal | Bias: Bearish
+**Type:** Reversal | **Bias:** Bearish
 
 ## Setup
 
 - Price tests the same resistance area three times and fails to break higher.
-- Repeated rejection at resistance with a neckline/support below signals weakening buyers.
+- Repeated rejection at resistance, with support below, signals weakening buyers.
 
 ## Entry (confirmation)
 
-1. Wait for price to **break below the neckline/support**.
+1. Wait for price to **break below the neckline or support**.
 2. Prefer a **retest** and bearish confirmation before entry.
 
 **Confirmation examples:** [Bearish Engulfing](../candlesticks/bearish.md#bearish-engulfing), [Evening Star](../candlesticks/bearish.md#evening-star), [Shooting Star](../candlesticks/bearish.md#shooting-star).
 
 ## Stop loss
 
-- Place the stop above the third top / neckline invalidation, as marked on the diagram.
+- Place the stop above the third top or neckline invalidation, as marked on the diagram.
 
 ## Target
 
@@ -24,47 +24,48 @@
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakdown, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
-## Common mistake / invalidation
+## Common mistake and invalidation
 
-- Shorting before neckline confirmation; triple tops can become ranges.
+- Shorting before neckline confirmation. Triple tops can become ranges.
 - If price breaks above the resistance tops, the pattern is invalid.
-- **Failure looks like:** price dips below the neckline but reverses and closes back above it, trapping late shorts.
+- **Failure looks like:** price dips below the neckline, then reverses and closes back above it, trapping late shorts.
 
 ## Why it forms
+
 - Price tests resistance three times but cannot break through.
 - Repeated rejection shows strong supply and weakening demand.
-- Support (neckline) eventually fails.
+- Support, the neckline, eventually fails.
 
 ## Why it can work
+
 - Multiple failed tests make resistance obvious to many traders.
-- Breakdown can trigger stops below support and fresh short entries.
-- Structure gives clear stop/target levels.
+- A breakdown can trigger stops below support and fresh short entries.
+- The structure gives clear stop and target levels.
+
+## Notes
+
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
+- Define invalidation before entry.
+- If R:R is poor after the move, skip the trade.
+- Record the result in R, not only win or loss.
 
 ## Diagram
 
-![Triple Top diagram with entry, stop and target](../img/pat-triple-top-diagram.jpg)
+![Triple Top diagram with entry, stop, and target](../img/pat-triple-top-diagram.jpg)
 
 ## Example
 
 ![Triple Top example chart](../img/pat-triple-top-example.jpg)
 
-*Chart: ADAUSDT · Time frame: 1H · Date: 06 Sep 22*
-
-
-## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
-
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
-- Define invalidation before entry.
-- If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+*Chart: ADAUSDT · 1H · 06 Sep 22*
 
 ---
 

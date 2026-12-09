@@ -1,22 +1,22 @@
-# Falling Wedge (after an uptrend)
+# Falling Wedge, after an Uptrend
 
-**Type:** Continuation (in this context) | Bias: Bullish
+**Type:** Continuation in this context | **Bias:** Bullish
 
 ## Setup
 
 - A falling wedge forms as price compresses downward between two converging, downward-sloping lines.
-- The book shows this instance after an uptrend, where it acts as a bullish continuation/pullback structure.
+- In this example, it appears after an uptrend and acts as a bullish continuation or pullback structure.
 
 ## Entry (confirmation)
 
 1. Wait for price to **break above the upper wedge boundary**.
-2. Prefer a **retest** and bullish confirmation candle before entry.
+2. Prefer a **retest** and a bullish confirmation candle before entry.
 
 **Confirmation examples:** [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing), [Hammer](../candlesticks/bullish.md#hammer), [Morning Star](../candlesticks/bullish.md#morning-star).
 
 ## Stop loss
 
-- Place the stop below the wedge/lower boundary invalidation, as marked on the diagram.
+- Place the stop below the wedge or lower-boundary invalidation, as marked on the diagram.
 
 ## Target
 
@@ -24,42 +24,48 @@
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakout, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
-## Common mistake / invalidation
+## Common mistake and invalidation
 
-- Entering before the upper boundary breaks; a wedge can keep grinding lower.
-- If price breaks down below the wedge support, the setup is invalid.
-- **Failure looks like:** the upside break stalls and price closes back inside/under the wedge, continuing the prior drop.
-
-## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
-
-- The book includes two falling wedge diagrams: this one forms after an uptrend, [the other](falling-wedge-2.md) after a downtrend.
+- Entering before the upper boundary breaks. A wedge can keep grinding lower.
+- If price breaks below the wedge support, the setup is invalid.
+- **Failure looks like:** the upside break stalls and price closes back inside or below the wedge, continuing the prior decline.
 
 ## Why it forms
+
 - Price pulls back in a narrowing downward channel after an uptrend.
-- Sellers lose momentum as lows become less aggressive.
-- Upper boundary break shows buyers regained control.
+- Selling momentum fades as lows become less aggressive.
+- A break above the upper boundary shows buyers have regained control.
 
 ## Why it can work
+
 - It often acts as a bullish continuation after weak selling.
-- Breakout can bring trend-followers back in.
-- The wedge gives defined invalidation below support.
+- The breakout can bring trend followers back in.
+- The wedge gives a defined invalidation below support.
+
+## Notes
+
+- This is one of two falling wedge diagrams in the book. The other forms after a downtrend: [Falling Wedge after a Downtrend](falling-wedge-2.md).
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Wait for break, retest, and confirmation when possible.
+- Define invalidation before entry.
+- If R:R is poor after the move, skip the trade.
+- Record the result in R, not only win or loss.
 
 ## Diagram
 
-![Falling Wedge (after an uptrend) diagram with entry, stop and target](../img/pat-falling-wedge-bullish-diagram.jpg)
+![Falling Wedge, after an uptrend, diagram with entry, stop, and target](../img/pat-falling-wedge-bullish-diagram.jpg)
 
 ## Example
 
-![Falling Wedge (after an uptrend) example chart](../img/pat-falling-wedge-bullish-example.jpg)
+![Falling Wedge, after an uptrend, example chart](../img/pat-falling-wedge-bullish-example.jpg)
 
-*Chart: GRT/USDT · Time frame: 4H · Date: 25 Jul 22*
+*Chart: GRT/USDT · 4H · 25 Jul 22*
 
 ---
 

@@ -1,6 +1,6 @@
 # Leverage and Margin Basics
 
-Leverage lets you control a larger position with less capital. It also increases risk.
+Leverage lets you control a larger position with less capital. It also amplifies risk.
 
 ![Leverage risk](img/leverage-risk.png)
 
@@ -8,14 +8,14 @@ Leverage lets you control a larger position with less capital. It also increases
 
 | Term | Meaning |
 |---|---|
-| **Margin** | Collateral you put up to open/maintain a leveraged position. |
-| **Leverage** | Multiplier of exposure (e.g., 5x, 10x). |
-| **Liquidation** | Forced position close when losses approach margin limits. |
-| **Isolated margin** | Only assigned margin is at risk for that position (platform-specific). |
-| **Cross margin** | Shared account margin supports positions (can increase account-wide risk). |
-| **Maintenance margin** | Minimum margin required to keep position open. |
+| **Margin** | Collateral required to open and maintain a leveraged position. |
+| **Leverage** | A multiplier of exposure, such as 5x or 10x. |
+| **Liquidation** | A forced close when losses reduce margin below the required level. |
+| **Isolated margin** | Only the margin assigned to that position is at risk (platform-specific). |
+| **Cross margin** | Shared account margin supports positions; one loss can affect the whole account. |
+| **Maintenance margin** | The minimum margin required to keep a position open. |
 
-## Example: same idea, different leverage
+## Example: same move, different leverage
 
 Account margin used: $100.
 
@@ -26,45 +26,46 @@ Account margin used: $100.
 | 10x | $1,000 | -$10 | -10% |
 | 20x | $2,000 | -$20 | -20% |
 
-The market move is the same; account impact is not.
+The market move is the same. The account impact is not.
+
+Leverage does not make a setup better. It only changes position size and how close liquidation is to entry.
 
 ## Liquidation is not the same as your stop
 
 - A **stop loss** is your planned exit.
-- **Liquidation** is the exchange/platform's forced exit.
-- Your stop should be hit long before liquidation in a properly sized trade.
+- **Liquidation** is the exchange's forced exit.
+- A properly sized trade should hit your stop well before liquidation.
 
-If liquidation is close to entry, your position is too big.
+If liquidation is close to entry, the position is too big.
 
 ## Why beginners get hurt
 
 - Too much leverage.
 - No stop loss.
-- Oversized position.
-- Holding through news/volatility.
-- Adding margin to losing trades without a plan.
+- Oversized positions.
+- Holding through news or volatile moves.
+- Adding margin to a losing trade without a plan.
 
 ## Safer rules
 
-- Start with no leverage / spot.
+- Start with no leverage, or use spot only.
 - If using leverage, keep it low.
-- Risk fixed % per trade based on stop loss (not based on max leverage).
+- Risk a fixed percentage per trade based on the stop loss — not on the maximum leverage available.
 - Use isolated margin where possible.
-- Know liquidation price before entry.
-- Never trade without stop/invalidation awareness.
+- Know the liquidation price before entry.
+- Never trade without a stop or clear invalidation.
 
 ## Quick checklist
 
 - [ ] Do I understand this product?
 - [ ] Is leverage low?
-- [ ] Is stop loss set at invalidation?
+- [ ] Is the stop loss set at invalidation?
 - [ ] Is position size based on risk %, not leverage?
-- [ ] Do I know liquidation price?
+- [ ] Do I know the liquidation price?
 - [ ] Can I survive a normal volatility spike?
 
-
-
 ## Review questions
+
 - What is my liquidation price?
 - Is my stop hit before liquidation?
 - Am I sizing by risk, not leverage?
@@ -72,7 +73,7 @@ If liquidation is close to entry, your position is too big.
 ## Notes
 
 - Leverage is a tool, not an edge.
-- If you can't explain liquidation price, don't use leverage.
+- If you cannot explain liquidation price, do not use leverage.
 - Lower leverage gives your stop room to work.
 - Survive first, optimize later.
 

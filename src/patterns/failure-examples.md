@@ -1,57 +1,56 @@
 # Pattern Failure Examples
 
-Not every pattern works. These common failures are why confirmation and stop loss matter.
+Not every pattern works. These common failures show why confirmation and stop loss matter.
 
-## 1. Fakeout (failed breakout)
+## 1) Fakeout, failed breakout
 
 ![Failed breakout fakeout example](../img/failed-breakout.png)
 
 - Price breaks the level.
-- It quickly closes back inside the pattern/range.
+- It quickly closes back inside the pattern or range.
 - Traders who entered early get trapped.
 
-**What to do:** wait for retest/confirmation; if already in, respect invalidation.
+**What to do:** wait for a retest and confirmation. If already in, respect invalidation.
 
-## 2. Retest fails
+## 2) Retest fails
 
 ![Failed retest example](../img/failed-retest.png)
 
-- Breakout happens.
+- A breakout happens.
 - Price retests the level but cannot hold it.
 - Structure breaks back to the other side.
 
-**What to do:** no entry until retest holds; exit if invalidation is hit.
+**What to do:** do not enter until the retest holds. Exit if invalidation is hit.
 
-## 3. Stop hunt / liquidity sweep
+## 3) Stop hunt or liquidity sweep
 
 ![Stop hunt liquidity sweep example](../img/stop-hunt-sweep.png)
 
-- Price briefly breaks an obvious high/low where stops sit.
-- Then it reverses sharply.
+- Price briefly breaks an obvious high or low where stops sit.
+- It then reverses sharply.
 
-**What to do:** avoid placing stops at obvious obvious-only spots without context; wait for reclaim/confirmation.
+**What to do:** avoid stops placed only at obvious levels without context. Wait for a reclaim and confirmation.
 
 ## Rule
 
-A pattern is only a setup. The market decides. Use stop loss (سفارش محافظ) and fixed risk.
-
+A pattern is only a setup. The market decides. Use a stop loss (سفارش محافظ) and fixed risk.
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakout, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
 ## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
 
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
 - Define invalidation before entry.
 - If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+- Record the result in R, not only win or loss.
 
 ---
 

@@ -1,15 +1,15 @@
 # Image Credits
 
-This page tracks image provenance for the book. **Rights status is not fully cleared**; verify before redistribution.
+This page tracks image provenance for the book. **Rights are not fully cleared.** Verify before redistribution or commercial use.
 
 ## Status summary
 
-| Asset class | Location / pattern | Status | Action before redistribution |
+| Asset class | Location or pattern | Status | Action before redistribution |
 |---|---|---|---|
-| Original/source trading images | `src/img/pat-*`, `src/img/sheet-*`, `src/img/strategy-*`, `src/img/candle-*` (and other source-derived images) | **Unknown / verify** | Confirm original PDF/source license and attribution requirements; remove/replace if unclear. |
-| Project-created diagrams | Most other top-level `src/img/*` custom educational diagrams | **Project-created (license unspecified)** | Add an explicit repository/content license. |
-| Wikimedia Commons people photos | `src/img/people/*` (listed below) | **Mixed per file** | Verify license/author on each Commons file page; keep required attribution. |
-| Owner-provided photo | `src/img/people/michael-burry.*` | **Unverified** | Confirm ownership/permission for redistribution. |
+| Original/source trading images | `src/img/pat-*`, `src/img/sheet-*`, `src/img/strategy-*`, `src/img/candle-*`, and other source-derived images | **Unknown, verify** | Confirm source license and attribution; remove or replace if unclear. |
+| Project-created diagrams | Other custom educational diagrams in `src/img/` | **Project-created, license unspecified** | Add an explicit repository or content license. |
+| Wikimedia Commons people photos | `src/img/people/*`, listed below | **Mixed, per file** | Verify the license and author on each file page; keep required attribution. |
+| Owner-provided photo | `src/img/people/michael-burry.jpg` | **Unverified** | Confirm ownership or permission for redistribution. |
 
 ## Wikimedia Commons photos
 
@@ -28,16 +28,18 @@ The following photos in `src/img/people/` were downloaded from Wikimedia Commons
 - Charlie Munger — https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg
 - Larry Williams — https://commons.wikimedia.org/wiki/File:Larry_Williams_at_Mets_Stadium.jpg
 
-Michael Burry photo: provided by project owner (local source noted as `/home/esmaeel/Downloads/2.jpg` in workspace record); verify rights before redistribution.
+The Michael Burry photo was provided by the project owner, with the local source noted as `/home/esmaeel/Downloads/2.jpg` in the workspace record. Verify rights before redistribution.
 
 ## Diagrams created for this book
 
-Most other diagrams/images in `src/img/` (cover, roadmaps, checklists, flow diagrams, risk visuals, failure examples, figure cards) were created for this project. They are reproducible where covered by `scripts/generate_diagrams.py`.
+Most other images in `src/img/`, including the cover, roadmaps, checklists, flow diagrams, risk visuals, and failure examples, were created for this project. They are reproducible where covered by `scripts/generate_diagrams.py`.
 
 ## Other images
 
-Candlestick/pattern/sheet images come from the original source material used to build this book. Verify rights before redistribution.
+Candlestick, pattern, and sheet images come from the original source material used to build this book. Verify rights before redistribution.
 
 ## Notes
-- Keep attribution with the asset when reusing.
-- When rights are unclear, replace the asset before publishing.
+
+- Keep attribution with the asset when reusing it.
+- If rights are unclear, replace the asset before publishing.
+- The rights checklist lives in `LICENSE.md` at the repository root.

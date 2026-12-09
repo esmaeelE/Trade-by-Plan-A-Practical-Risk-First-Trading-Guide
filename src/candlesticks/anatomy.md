@@ -2,13 +2,14 @@
 
 ![Wait for close and confirmation](../img/close-confirmation.png)
 
-A candlestick shows price movement for one time period (1 minute, 1 hour, 1 day, etc.). It helps you see who controlled that period: buyers, sellers, or neither.
+A candlestick shows price movement for one period, such as 1 minute, 1 hour, or 1 day. It helps you see who controlled that period: buyers, sellers, or neither.
 
 Each candlestick shows four prices (OHLC):
-- **Open:** first traded price in the period
-- **High:** highest price
-- **Low:** lowest price
-- **Close:** last traded price
+
+- **Open:** first traded price in the period.
+- **High:** highest price.
+- **Low:** lowest price.
+- **Close:** last traded price.
 
 ## Parts of a candle
 
@@ -33,13 +34,13 @@ Each candlestick shows four prices (OHLC):
 - **Context matters.** The same candle at support means more than in random middle-of-range.
 - **One candle is not a trade.** Use it as confirmation with structure and risk management.
 
-
 ## Notes
 
-- Timeframe changes meaning: a 1m candle is noise-prone; 4H/1D gives stronger context.
+- Timeframes change meaning: a 1m candle is noise-prone; 4H and 1D give stronger context.
 - Wicks show rejection; bodies show control.
 - A strong candle without a good level is not enough.
 - Use candles as confirmation after structure, not as standalone signals.
+
 ---
 
 Next: [Bullish Patterns](bullish.md)

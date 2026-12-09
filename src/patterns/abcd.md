@@ -1,61 +1,72 @@
 # AB=CD
 
-The AB=CD pattern is a harmonic price structure made of two equivalent legs.
+**Type:** Harmonic structure | **Bias:** Bullish or bearish, depending on context
 
-- **AB:** the initial price move.
+## Setup
+
+- AB=CD is a harmonic price structure made of two measured legs.
+- **AB:** the initial move.
 - **BC:** a retracement of AB.
-- **CD:** a move that completes the structure, often similar in length/time to AB.
+- **CD:** the completing move, often similar in length or time to AB.
 
-It appears in both **bullish** (downward-then-reversal) and **bearish** (upward-then-reversal) forms.
+It appears in both bullish and bearish forms.
 
-## How to read it
+## Entry (confirmation)
 
-- Identify the AB leg and the BC retracement.
-- Project the CD leg to complete near the AB equivalent (common completion areas are checked with Fibonacci ratios in harmonic trading).
-- Plan the trade around the completion point (D): look for confirmation before entry, place the stop beyond the invalidation point, and set targets based on structure/R:R.
+1. Identify the AB leg and the BC retracement.
+2. Project the CD leg toward the AB equivalent. Harmonic traders often check this area with Fibonacci ratios.
+3. At point D, look for confirmation before entry. Place the stop beyond invalidation and set targets from structure and R:R.
 
-**Confirmation examples:** bullish setups — [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing) / [Hammer](../candlesticks/bullish.md#hammer); bearish setups — [Bearish Engulfing](../candlesticks/bearish.md#bearish-engulfing) / [Shooting Star](../candlesticks/bearish.md#shooting-star).
+**Confirmation examples:** bullish setups — [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing), [Hammer](../candlesticks/bullish.md#hammer); bearish setups — [Bearish Engulfing](../candlesticks/bearish.md#bearish-engulfing), [Shooting Star](../candlesticks/bearish.md#shooting-star).
 
-## Failure / invalidation
+## Stop loss
 
-- The pattern fails if price moves beyond the D invalidation level or if no confirmation appears at D.
-- **Failure looks like:** price reaches the projected D area but shows no confirmation and continues through the invalidation level.
+- Place the stop beyond the D invalidation level or beyond nearby structure.
 
-## Why it forms
-- Price moves in a leg (AB), retraces (BC), then extends (CD).
-- The symmetry reflects measured market swings and trader profit-taking.
-- Completion at D can attract reversal interest.
+## Target
 
-## Why it can work
-- Symmetry/Fibonacci zones are widely watched.
-- It provides a planned area for confirmation and invalidation.
-- Works best when combined with structure and candle confirmation.
-
-## Reference
-
-This pattern appears on the printable reference sheets.
-
-![Printable sheet 7 (includes Bullish and Bearish AB=CD)](../img/sheet-7.jpg)
-
-*Sheet 7: Bearish and Bullish AB=CD, Bullish and Bearish Three Drives.*
-
+- Use prior swing levels, harmonic retracements, and planned R:R.
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear completion zone or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
+
+## Common mistake and invalidation
+
+- Treating the projected D point as a guaranteed reversal.
+- If price moves beyond the invalidation level or shows no confirmation at D, the pattern fails.
+- **Failure looks like:** price reaches the projected D area but keeps moving through invalidation.
+
+## Why it forms
+
+- Price moves in a leg, retraces, then extends in a measured second leg.
+- The symmetry reflects repeated market swings and trader profit-taking.
+- Completion at D can attract reversal interest.
+
+## Why it can work
+
+- Symmetry and harmonic zones are widely watched.
+- The structure provides a planned area for confirmation and invalidation.
+- It works best when combined with higher-timeframe structure and candle confirmation.
+
+## Reference
+
+This pattern appears on printable sheet 7.
+
+![Printable sheet 7, including bullish and bearish AB=CD](../img/sheet-7.jpg)
+
+*Sheet 7: Bullish and Bearish AB=CD, Bullish and Bearish Three Drives.*
 
 ## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
 
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
-- Define invalidation before entry.
+- Mark the level first. The harmonic structure is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Wait for confirmation and define invalidation before entry.
 - If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+- Record the result in R, not only win or loss.
 
 ---
 

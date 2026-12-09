@@ -1,34 +1,37 @@
 # Trading Styles & Timeframes
 
-Different trading styles fit different personalities, schedules, and risk tolerance. Pick one style first, then build skill around it.
+Different styles suit different temperaments, schedules, and risk tolerance. Pick one style first, then build skill around it.
 
 ## Common styles
 
 | Style | Typical holding time | Timeframes | Pros | Cons |
 |---|---|---|---|---|
-| **Scalping** | Seconds–minutes | 1m–5m | Many opportunities | High stress, fees/slippage matter a lot |
-| **Day trading** | Minutes–hours (same day) | 5m–1H | No overnight risk | Needs focus and fast decisions |
-| **Swing trading** | Days–weeks | 4H–1D | Less screen time, clearer structure | Overnight/weekend/news risk |
+| **Scalping** | Seconds–minutes | 1m–5m | Many opportunities | High stress; fees and slippage matter a lot |
+| **Day trading** | Minutes–hours, same day | 5m–1H | No overnight risk | Needs focus and fast decisions |
+| **Swing trading** | Days–weeks | 4H–1D | Less screen time; clearer structure | Overnight, weekend, and news risk |
 | **Position trading** | Weeks–months+ | 1D–1W | Big-picture trends | Requires patience and wider stops |
 
 ## Which one for beginners?
 
-Usually **swing trading** or slow **day trading on demo** is easier than scalping.
+For beginners, **swing trading** or slow **day trading on a demo account** is usually easier than scalping.
 
 Why scalping is hard for beginners:
+
 - Execution must be fast and precise.
-- Spread/fees/slippage eat edge quickly.
-- Emotional pressure is high.
-- Small mistakes happen many times per day.
+- Spread, fees, and slippage consume the edge quickly.
+- Emotional pressure stays high.
+- Small mistakes repeat many times a day.
 
 ## Timeframe alignment
 
 Use multiple timeframes:
-- **Higher timeframe (HTF):** context/trend/key levels.
+
+- **Higher timeframe (HTF):** context, trend, and key levels.
 - **Entry timeframe:** setup and trigger.
-- **Lower timeframe (LTF):** fine-tuning (optional).
+- **Lower timeframe (LTF):** fine-tuning, optional.
 
 Example:
+
 - HTF: 4H trend is up.
 - Setup: 1H support retest.
 - Trigger: 15m bullish confirmation.
@@ -39,29 +42,29 @@ Example:
 
 Pick one combination for at least 20–30 practice trades:
 
-- **Market:** one market/pair
-- **Style:** swing or day (beginner-friendly)
-- **HTF / Entry TF:** e.g. 4H / 1H or 1D / 4H
-- **Risk per trade:** fixed (e.g. 0.25%–0.5%)
-- **One setup:** one strategy/pattern
+- **Market:** one market or pair.
+- **Style:** swing or day (beginner-friendly).
+- **HTF / entry TF:** for example, 4H / 1H or 1D / 4H.
+- **Risk per trade:** fixed, such as 0.25%–0.5%.
+- **One setup:** one strategy or pattern.
 
-Changing all variables at once makes journaling useless.
+Changing every variable at once makes it impossible to learn from your journal.
 
 ## Match style to your life
 
 - Can you watch charts all day? If not, avoid scalping.
-- Do you hate overnight risk? Day trading may fit.
-- Can you wait days for setups? Swing trading may fit.
-- Do you get stressed by fast candles? Use higher timeframes.
+- Do you want to avoid overnight risk? Day trading may fit.
+- Can you wait days for a setup? Swing trading may fit.
+- Do fast candles make you stressed? Use higher timeframes.
 
 ## Costs and style
 
 | Style | Cost sensitivity |
 |---|---|
-| Scalping | Very high (spread/fees/slippage can kill edge) |
+| Scalping | Very high — spread, fees, and slippage can erase the edge |
 | Day trading | High |
 | Swing trading | Medium |
-| Position trading | Lower per trade, but funding/overnight risks may apply |
+| Position trading | Lower per trade, though funding or overnight costs may apply |
 
 ## Common mistakes
 
@@ -72,9 +75,8 @@ Changing all variables at once makes journaling useless.
 
 > The best style is the one you can execute consistently with your rules.
 
-
-
 ## Review questions
+
 - Which style fits my schedule?
 - Which one timeframe set will I use for 20 trades?
 - Are my costs compatible with this style?
@@ -84,7 +86,7 @@ Changing all variables at once makes journaling useless.
 - Your style must fit your schedule and temperament.
 - Start slow; speed is not skill.
 - One timeframe set is enough for learning.
-- Journal should show style consistency.
+- Your journal should show style consistency.
 
 ---
 

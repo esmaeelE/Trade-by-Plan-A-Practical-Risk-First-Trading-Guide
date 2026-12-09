@@ -4,63 +4,64 @@ Support and resistance are horizontal price areas where price has repeatedly rea
 
 ![Support and resistance zones diagram](../img/support-resistance-zones.png)
 
-- **Support:** a level/area where buying interest has previously stopped or slowed a decline. A break below support can turn it into resistance.
-- **Resistance:** a level/area where selling interest has previously stopped or slowed a rise. A break above resistance can turn it into support (a "flip").
+- **Support:** an area where buying interest previously stopped or slowed a decline. A break below support can turn it into resistance.
+- **Resistance:** an area where selling interest previously stopped or slowed a rise. A break above resistance can turn it into support, a flip.
 
 ![Support becomes resistance flip](../img/support-resistance-flip.png)
 
 ## How to use them
 
-- Draw levels at clear swing highs/lows and repeated reaction points (zones, not exact single prices).
-- Use them to plan **entry**, **stop loss**, and **target** levels (see [Trading Terms](../strategies/terms.md)).
-- A level is more meaningful when it has been tested multiple times and/or aligns with other structure.
-- Wait for confirmation (break + retest + confirming candle) rather than guessing the bounce/break — the same rule used throughout the [Trading Strategies](../strategies/README.md).
+- Draw levels at clear swing highs and lows and at repeated reaction points. Draw zones, not exact single prices.
+- Use levels to plan **entry**, **stop loss**, and **target**; see [Trading Terms](../strategies/terms.md).
+- A level is more meaningful when tested several times or aligned with other structure.
+- Wait for confirmation: break → retest → confirming candle. Do not guess the bounce or break. This is the same rule used throughout [Trading Strategies](../strategies/README.md).
 
-**Confirmation examples:** bullish setups — [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing) / [Hammer](../candlesticks/bullish.md#hammer); bearish setups — [Bearish Engulfing](../candlesticks/bearish.md#bearish-engulfing) / [Shooting Star](../candlesticks/bearish.md#shooting-star).
+**Confirmation examples:** bullish setups — [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing), [Hammer](../candlesticks/bullish.md#hammer); bearish setups — [Bearish Engulfing](../candlesticks/bearish.md#bearish-engulfing), [Shooting Star](../candlesticks/bearish.md#shooting-star).
 
 ![Equal lows liquidity sweep](../img/equal-lows-sweep.png)
 
-## Failure / invalidation
+## Failure and invalidation
 
 - A support bounce fails when price closes below support and does not reclaim it on retest.
-- A resistance breakout fails when price closes back below resistance (failed breakout / bull trap).
-- **Failure looks like:** a bounce/break setup fails when price closes decisively through the level you planned around.
+- A resistance breakout fails when price closes back below resistance, a failed breakout or bull trap.
+- **Failure looks like:** a bounce or break setup fails when price closes decisively through the planned level.
 
 ![Strong level with multiple reactions](../img/strong-level.png)
 
 ## Why it forms
-- Markets remember areas where many buy/sell decisions happened before.
-- Orders, stop losses, and psychology cluster around prior highs/lows.
+
+- Markets remember areas where many buy and sell decisions happened before.
+- Orders, stops, and psychology cluster around prior highs and lows.
 - Reactions repeat because traders watch the same levels.
 
 ## Why it can work
+
 - Levels provide structure for entries, stops, and targets.
-- Breaks and retests show whether control shifted from buyers to sellers (or vice versa).
-- Support/resistance is the base for most chart patterns.
+- Breaks and retests show whether control shifted from buyers to sellers, or the reverse.
+- Support and resistance form the base of most chart patterns.
 
 ## Reference
 
-![Printable sheet 6 (includes Support Level and Resistance Level)](../img/sheet-6.jpg)
+![Printable sheet 6, including support and resistance levels](../img/sheet-6.jpg)
 
 *Sheet 6: Bullish Bat, Bearish Bat, Support Level, Resistance Level.*
 
-
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakout, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
 ## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
 
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
+- Mark the level first. The level is context, not an entry signal.
+- Compare at least three historical examples before trusting a level.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
 - Define invalidation before entry.
 - If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+- Record the result in R, not only win or loss.
 
 ---
 

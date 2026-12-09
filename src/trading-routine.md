@@ -2,57 +2,62 @@
 
 ![Daily trading routine diagram](img/daily-trading-routine.png)
 
-A routine reduces emotional decisions. Treat trading like a process.
+A routine reduces emotional decisions. Treat trading like a process, not a series of guesses.
 
 ## Daily routine
 
-### Before session (prep)
-- Check calendar/news and high-impact events.
-- Mark higher-timeframe trend and key support/resistance levels.
-- Define scenarios: “If X happens, I do Y.”
-- Set max risk for the day and max number of trades.
+### Before the session
 
-### During session (execution)
+- Check the calendar for major news and high-impact events.
+- Mark the higher-timeframe trend and key support and resistance levels.
+- Define scenarios: "If X happens, I do Y."
+- Set the maximum risk and maximum number of trades for the day.
+
+### During the session
+
 - Trade only planned setups.
-- Wait for confirmation (break → retest → confirmation).
-- Set stop loss and target immediately.
-- Do not revenge trade or chase.
+- Wait for confirmation: break → retest → confirmation.
+- Set the stop loss at entry and place the target according to the plan.
+- Do not chase or revenge trade.
 
-### After session (review)
-- Screenshot trades and journal results (R-multiple).
+### After the session
+
+- Save screenshots and journal the results in R-multiples.
 - Note rule breaks and one improvement for tomorrow.
-- Stop when daily loss limit is hit.
+- Stop when the daily loss limit is hit.
 
 ## Weekly routine
 
-- Review all trades and metrics (win rate, avg R, expectancy, drawdown).
-- Find the most common mistake.
-- Keep/remove one setup based on evidence.
-- Update rules and checklist.
+- Review all trades and metrics: win rate, average R, expectancy, and drawdown.
+- Identify the most common mistake.
+- Keep or remove one setup based on evidence.
+- Update the rules and checklist.
 
 ## Simple rules
 
-- **No news = no surprise risk** (or reduce size).
-- **No setup = no trade.**
-- **Hit daily loss limit = stop trading.**
+- **No news check means unplanned risk.** Reduce size or stand aside.
+- **No setup means no trade.**
+- **Daily loss limit hit means stop trading.**
 
-## Example IF-THEN rules
+## Example if/then rules
 
 - **IF** price breaks and retests my level with confirmation, **THEN** I execute my plan.
-- **IF** price breaks but does not retest/confirm, **THEN** I do nothing.
-- **IF** I lose 2 trades or hit my daily limit, **THEN** I stop for the day.
-- **IF** spread widens around news, **THEN** I wait.
+- **IF** price breaks but does not retest or confirm, **THEN** I do nothing.
+- **IF** I lose two trades or hit my daily limit, **THEN** I stop for the day.
+- **IF** the spread widens around news, **THEN** I wait.
 
 ## Why routine works
 
-A routine makes decisions before emotions appear. When the market moves fast, you don't need to invent rules — you follow them.
+A routine makes decisions before emotions appear. When the market moves fast, you do not need to invent rules — you follow the ones you already wrote.
 
+Use [Pre-Market & Post-Trade Checklists](pre-post-checklists.md) to run this routine consistently.
 
 ## Notes
+
 - Routine removes improvisation.
-- If conditions do not match plan, no trade is a valid outcome.
+- If conditions do not match the plan, no trade is a valid outcome.
 - End every session with a journal note.
 
 ---
 
-Next: [Position Sizing Examples](position-sizing-examples.md)
+Next: [Pre-Market & Post-Trade Checklists](pre-post-checklists.md)

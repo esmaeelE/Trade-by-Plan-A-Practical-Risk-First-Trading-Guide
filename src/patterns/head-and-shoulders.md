@@ -1,22 +1,22 @@
 # Head and Shoulders
 
-**Type:** Reversal | Bias: Bearish
+**Type:** Reversal | **Bias:** Bearish
 
 ## Setup
 
-- Left shoulder, higher head, then lower right shoulder form after an uptrend.
-- The neckline connects the pullback lows; a break signals reversal.
+- A left shoulder, a higher head, and a lower right shoulder form after an uptrend.
+- The neckline connects the pullback lows. A break below it signals a possible reversal.
 
 ## Entry (confirmation)
 
 1. Wait for price to **break below the neckline**.
-2. Do not sell on the first break alone; wait for a **retest** and bearish confirmation.
+2. Do not sell on the first break alone. Wait for a **retest** and bearish confirmation.
 
 **Confirmation examples:** [Bearish Engulfing](../candlesticks/bearish.md#bearish-engulfing), [Evening Star](../candlesticks/bearish.md#evening-star), [Shooting Star](../candlesticks/bearish.md#shooting-star).
 
 ## Stop loss
 
-- Place the stop above the right shoulder / neckline invalidation, as marked on the diagram.
+- Place the stop above the right shoulder or neckline invalidation, as marked on the diagram.
 
 ## Target
 
@@ -24,50 +24,51 @@
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- Context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakout, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
-## Common mistake / invalidation
+## Common mistake and invalidation
 
-- Entering before the neckline breaks, or ignoring a strong move back above the neckline.
-- If price reclaims the neckline/right shoulder area, the pattern is invalid.
-- **Failure looks like:** price loses the neckline briefly but reclaims it and holds above, invalidating the bearish breakdown.
+- Entering before the neckline breaks, or ignoring a strong move back above it.
+- If price reclaims the neckline or right shoulder area, the pattern is invalid.
+- **Failure looks like:** price loses the neckline briefly, then reclaims it and holds above, invalidating the bearish breakdown.
 
 ## Why it forms
-- Uptrend makes a high (left shoulder), then a higher high (head), then a lower high (right shoulder).
-- The lower high shows momentum is fading.
-- Neckline breaks when buyers can no longer defend pullback support.
+
+- The uptrend makes a high, then a higher high, then a lower high.
+- The lower high shows momentum fading.
+- The neckline breaks when buyers can no longer defend pullback support.
 
 ## Why it can work
+
 - The structure shows a shift from bullish momentum to weakening demand.
-- Neckline break often triggers stops and attracts sellers.
+- A neckline break can trigger stops and attract sellers.
 - Invalidation and target are easy to define.
 
 ![Resistance rejection](../img/resistance-rejection.png)
 
 ## Diagram
 
-![Head and Shoulders diagram with entry, stop and target](../img/pat-head-and-shoulders-diagram.jpg)
+![Head and Shoulders diagram with entry, stop, and target](../img/pat-head-and-shoulders-diagram.jpg)
 
 ## Example
 
 ![Head and Shoulders example chart](../img/pat-head-and-shoulders-example.jpg)
 
-*Chart: NATGASUSD · Time frame: 1D · Date: 19 Aug 22*
-
+*Chart: NATGASUSD · 1D · 19 Aug 22*
 
 ## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
 
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
 - Define invalidation before entry.
 - If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+- Record the result in R, not only win or loss.
 
 ---
 
-Next: [Rising Wedge (after an uptrend)](rising-wedge-1.md)
+Next: [Rising Wedge, after an uptrend](rising-wedge-1.md)

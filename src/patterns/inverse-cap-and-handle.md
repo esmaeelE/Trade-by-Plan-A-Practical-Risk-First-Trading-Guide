@@ -1,72 +1,73 @@
 # Inverse Cap and Handle
 
-> More commonly called an **inverse cup and handle**.
+> The more common name is **inverse cup and handle**.
 
-**Type:** Continuation/Reversal (context-dependent) | Bias: Bearish
+**Type:** Continuation or reversal, context-dependent | **Bias:** Bearish
 
 ## Setup
 
-- An inverted rounded cap forms, followed by a smaller upward pullback/handle.
-- The breakdown below the handle/cap support signals continuation lower.
+- An inverted rounded cap forms, followed by a smaller upward pullback called the handle.
+- A break below the handle or cap support signals possible continuation lower.
 
 ## Entry (confirmation)
 
-1. Wait for price to **break below the handle/cap support**.
+1. Wait for price to **break below the handle or cap support**.
 2. Prefer a **retest** and bearish confirmation before entry.
 
 **Confirmation examples:** [Bearish Engulfing](../candlesticks/bearish.md#bearish-engulfing), [Evening Star](../candlesticks/bearish.md#evening-star), [Shooting Star](../candlesticks/bearish.md#shooting-star).
 
 ## Stop loss
 
-- Place the stop above the handle high / breakdown invalidation, as marked on the diagram.
+- Place the stop above the handle high or breakdown invalidation, as marked on the diagram.
 
 ## Target
 
-- Use the measured target shown on the diagram (cap depth projected downward).
+- Project the cap depth downward from the breakdown, as marked on the diagram.
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakdown, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
-## Common mistake / invalidation
+## Common mistake and invalidation
 
-- Selling before the support breaks.
+- Selling before support breaks.
 - If price breaks above the handle resistance, the setup is invalid.
 - **Failure looks like:** the breakdown fails and price closes back above support, negating the bearish setup.
 
 ## Why it forms
+
 - Price forms a rounded top as buying pressure fades.
-- A small upward pullback (handle) fails before continuation down.
-- Breakdown below support confirms sellers are in control.
+- A small upward pullback fails before continuation lower.
+- A break below support confirms sellers are in control.
 
 ## Why it can work
-- The structure shows distribution followed by weak bounce.
-- Breakdown can attract momentum sellers.
-- Handle high offers a practical invalidation point.
+
+- The structure shows distribution followed by a weak bounce.
+- A breakdown can attract momentum sellers.
+- The handle high offers a practical invalidation point.
+
+## Notes
+
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
+- Define invalidation before entry.
+- If R:R is poor after the move, skip the trade.
+- Record the result in R, not only win or loss.
 
 ## Diagram
 
-![Inverse Cap and Handle diagram with entry, stop and target](../img/pat-inverse-cap-and-handle-diagram.jpg)
+![Inverse Cap and Handle diagram with entry, stop, and target](../img/pat-inverse-cap-and-handle-diagram.jpg)
 
 ## Example
 
 ![Inverse Cap and Handle example chart](../img/pat-inverse-cap-and-handle-example.jpg)
 
-*Chart: XAUUSD · Time frame: 4H · Date: 26 Aug 22*
-
-
-## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
-
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
-- Define invalidation before entry.
-- If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+*Chart: XAUUSD · 4H · 26 Aug 22*
 
 ---
 

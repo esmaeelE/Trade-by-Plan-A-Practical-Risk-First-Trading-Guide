@@ -1,57 +1,71 @@
 # Bullish Diamond
 
-A bullish diamond is the bullish counterpart to the [Bearish Diamond](bearish-diamond.md). It is a rare reversal pattern that can appear after a downtrend: price widens into a diamond-shaped range, then contracts before breaking upward.
+**Type:** Reversal | **Bias:** Bullish
 
-## How to read it
+A bullish diamond is the mirror of the [Bearish Diamond](bearish-diamond.md). It is a rare reversal pattern that can appear after a downtrend: price widens into a diamond-shaped range, then contracts before breaking higher.
 
-- **Context:** forms after a downtrend.
-- **Shape:** expanding price swings that then narrow into a point (a diamond).
-- **Entry:** after price breaks above the upper boundary of the diamond (ideally with confirmation/retest, consistent with this book's strategy rule).
-- **Stop:** below the last swing low inside/under the pattern.
-- **Target:** measured from the diamond's widest point, projected from the breakout.
+## Setup
+
+- The context is a downtrend or a period of seller control.
+- Price expands through wider swings, then contracts into a narrowing diamond.
+
+## Entry (confirmation)
+
+1. Wait for price to **break above the upper diamond boundary**.
+2. Prefer a **retest** and bullish confirmation before entry.
 
 **Confirmation examples:** [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing), [Hammer](../candlesticks/bullish.md#hammer), [Morning Star](../candlesticks/bullish.md#morning-star).
 
-## Failure / invalidation
+## Stop loss
 
-- The setup fails if price breaks back below the broken diamond boundary or makes a new low below the pattern's invalidation point.
-- **Failure looks like:** the upside break fails and price closes back inside/below the diamond boundary.
+- Place the stop below the last swing low inside or beneath the pattern.
+
+## Target
+
+- Measure from the diamond's widest point and project upward from the breakout.
+
+## Avoid when
+
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakout, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
+
+## Common mistake and invalidation
+
+- Trading inside the diamond or guessing the direction before the breakout.
+- If price breaks back below the broken boundary or makes a new low below invalidation, the setup fails.
+- **Failure looks like:** the upside break fails and price closes back inside or below the diamond boundary.
 
 ## Why it forms
+
 - Volatility expands, then contracts after a downtrend.
 - The structure shows indecision and weakening seller control.
-- Upside break occurs when resistance fails.
+- An upside break occurs when resistance fails.
 
 ## Why it can work
-- Expansion-contraction can mark a transition from selling to buying.
-- Breakout can trigger short covering and fresh longs.
+
+- The expansion-contraction sequence can mark a transition from selling to buying.
+- A breakout can trigger short covering and fresh long entries.
 - The pattern gives defined invalidation and target planning.
 
 ## Reference
 
-This pattern appears on the printable reference sheets (no dedicated diagram/example chart was included in the original pattern pages).
+This pattern appears on printable sheet 4.
 
-![Printable sheet 4 (includes Bullish Diamond)](../img/sheet-4.jpg)
+![Printable sheet 4, including Bullish Diamond](../img/sheet-4.jpg)
 
 *Sheet 4: Triple Top, Triple Bottom, Bullish Diamond, Bearish Diamond.*
 
-
-## Avoid when
-
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
-
 ## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
 
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
 - Define invalidation before entry.
 - If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+- Record the result in R, not only win or loss.
 
 ---
 

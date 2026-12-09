@@ -1,11 +1,11 @@
 # Bullish Pennant
 
-**Type:** Continuation | Bias: Bullish
+**Type:** Continuation | **Bias:** Bullish
 
 ## Setup
 
-- A strong upward move (pole) is followed by a small converging consolidation (pennant).
-- The pattern resolves in the direction of the prior move when bullish.
+- A strong upward move, the pole, is followed by a small converging consolidation, the pennant.
+- The pattern resolves in the direction of the prior move when it works as a bullish continuation.
 
 ## Entry (confirmation)
 
@@ -16,7 +16,7 @@
 
 ## Stop loss
 
-- Place the stop below the pennant/retest invalidation, as marked on the diagram.
+- Place the stop below the pennant or retest invalidation, as marked on the diagram.
 
 ## Target
 
@@ -26,50 +26,51 @@
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakout, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
-## Common mistake / invalidation
+## Common mistake and invalidation
 
 - Entering before the pennant breaks.
-- If price breaks below the pennant/support, the bullish continuation is invalid.
-- **Failure looks like:** the upside break loses momentum and price falls back through the pennant, turning the consolidation into a larger reversal/range.
+- If price breaks below the pennant or support, the bullish continuation is invalid.
+- **Failure looks like:** the upside break loses momentum and price falls back through the pennant, turning the consolidation into a larger reversal or range.
 
 ## Why it forms
-- A sharp bullish move creates momentum (pole).
+
+- A sharp bullish move creates momentum in the pole.
 - Price pauses in a small tightening consolidation as traders take profits.
-- Breakout continues when buyers re-enter.
+- The breakout continues when buyers re-enter.
 
 ## Why it can work
-- It represents continuation after strong impulse.
-- Tight consolidation often precedes another move in trend direction.
+
+- It represents continuation after a strong impulse.
+- Tight consolidation often precedes another move in the trend direction.
 - Pole projection gives a practical target.
 
 ![Breakout needs strength](../img/breakout-strength.png)
 
+## Notes
+
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
+- Define invalidation before entry.
+- If R:R is poor after the move, skip the trade.
+- Record the result in R, not only win or loss.
+
 ## Diagram
 
-![Bullish Pennant diagram with entry, stop and target](../img/pat-bullish-pennant-diagram.jpg)
+![Bullish Pennant diagram with entry, stop, and target](../img/pat-bullish-pennant-diagram.jpg)
 
 ## Example
 
 ![Bullish Pennant example chart](../img/pat-bullish-pennant-example.jpg)
 
-*Chart: ENJUSDT · Time frame: 18H · Date: 24 Nov 21*
-
-
-## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
-
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
-- Define invalidation before entry.
-- If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+*Chart: ENJUSDT · 18H · 24 Nov 21*
 
 ---
 
-Next: [Rising Wedge (after a downtrend)](rising-wedge-2.md)
+Next: [Rising Wedge, after a Downtrend](rising-wedge-2.md)

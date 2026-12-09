@@ -10,46 +10,49 @@ These patterns suggest a potential move down, especially at resistance, after an
 - Look for **context** (resistance, trend exhaustion, level).
 - Use **confirmation** (next candle/structure break).
 - Define **invalidation** (above pattern high/resistance).
-- Do not short just because one candle looks bearish.
+- Do not short only because one candle looks bearish.
 
 ## Hanging Man
 
+The hanging man looks like a hammer but appears after an uptrend. It has a small body and a long lower wick.
 
-The hanging man is the same pattern as the hammer, only appearing at the other end of a trend. It is formed by a green or red candlestick with a short body and a long lower shadow. It shows up at the end of an uptrend. It suggests a considerable sell-off during a given period, but bulls could temporarily push prices higher, after which they lose control.
+It shows that sellers pushed price down during the period, even though buyers recovered some ground. By itself it is only a warning — confirmation is required.
 
 ![Hanging man at the end of an uptrend: long lower wick, little to no upper wick](../img/candle-hanging-man.jpg)
 
 ## Shooting Star
 
+The shooting star is the bearish counterpart to the inverted hammer. It has a small body near the low and a long upper wick.
 
-The shooting star is the opposite of an inverted hammer. It consists of a red candle with a short body and a long upper shadow. Generally, the market will gap a bit higher on the candlestick opening and will surge to a local peak before closing just below the open. The body can sometimes be almost non-existent.
+It shows that buyers pushed price up, but sellers rejected the higher prices before close. It is strongest at resistance after an uptrend.
 
 ![Shooting star: long upper wick, little to no lower wick](../img/candle-shooting-star.jpg)
 
 ## Bearish Engulfing
 
+A bearish engulfing pattern is a two-candle reversal signal. A small bullish candle is followed by a larger bearish candle that engulfs its body.
 
-The bearish engulfing is the inverse version of a bullish engulfing. The first candle has a small green body and is completely covered by the next long red candle. This pattern comes at the peak of an uptrend and suggests a reversal. The lower the second candle continues, the more momentum the bearish move will have.
-
-- The bearish candle opens at or above the previous candle's close.
-- It closes below the previous candle's open.
+- The bearish candle opens at or above the previous close.
+- It closes below the previous open.
+- The deeper the close, the stronger the rejection.
 
 ![Bearish engulfing at the peak of an uptrend](../img/candle-bearish-engulfing.jpg)
 
 ## Evening Star
 
+The evening star is a three-candle bearish reversal pattern: a strong bullish candle, a small indecision candle, then a strong bearish candle.
 
-Again, the evening star is the inverse version of the bullish morning star, and it represents a three-stick pattern. It consists of a short-bodied candle that comes between a long green candle and a large red candle.
+It shows momentum shifting from buyers to sellers. Confirmation improves when it forms at resistance or after an extended move up.
 
 ![Evening star: long green candle, small star, then a large red candle](../img/candle-evening-star.jpg)
 
 ## Three Black Crows
 
+Three black crows is a strong bearish pattern made of three consecutive long bearish candles, each opening near the prior body and closing lower.
 
-The three black crows are like the bullish three white soldiers but inverted. The pattern comprises three long straight reds with short or almost non-existent shadows. Every new candle opens at relatively the same price as the previous candle, but it goes much lower with every close. This is regarded as a strong bearish signal.
+It signals sustained selling pressure. As with any pattern, context and invalidation still matter.
 
 ![Three long red candles in a row after an uptrend](../img/candle-three-black-crows.jpg)
-
 
 ## Notes
 

@@ -2,27 +2,31 @@
 
 ## Scope / method
 
-Static analysis of `/home/esmaeel/dev/github/a_finance/book_yellow` (workspace is **not a git repo**). Evidence gathered by inspecting:
+Static analysis of `/home/esmaeel/dev/github/a_finance/book_yellow` on the current working tree. The directory is a **git repository** with one commit (`4f52cc7`); at the time of this pass there were **98 changed or untracked files** awaiting commit.
 
-- Project docs/config: `README.md`, `book.toml`, `.gitignore`, `.github/workflows/mdbook.yml`
-- Structure/navigation: `src/SUMMARY.md`, directory layout
-- Representative content: `src/introduction.md`, `src/risk-management.md`, `src/psychology/README.md`, `src/strategies/strategy-1.md`, `src/strategies/case-studies.md`, `src/patterns/head-and-shoulders.md`, `src/candlesticks/bullish.md`, `src/leverage-and-margin.md`, `src/trading-bots.md`, `src/sources.md`, `src/image-credits.md`
+Evidence gathered from:
+
+- Project docs/config: `README.md`, `book.toml`, `.gitignore`, `.github/workflows/mdbook.yml`, `LICENSE.md`, `DEEP_ANALYSIS.md`
+- Structure/navigation: `src/SUMMARY.md`, directory layout, `Next:` link chain
+- Representative content: opening chapters, TA and risk chapters, psychology, candlesticks, strategies, patterns, appendices
 - Tooling: `scripts/generate_diagrams.py`, `scripts/generate_all_custom.py`, `scripts/README.md`
-- Integrity checks: SUMMARY link resolution and markdown image-reference resolution scans
+- Integrity checks: SUMMARY links, local image refs, local markdown links, Next-link order, build
 
 ---
 
 ## Executive summary
 
-This is a **content-first mdBook project**: an educational trading guide (converted from an unknown PDF) expanded into a structured study/reference manual.
+This is a **content-first mdBook project**: an educational trading guide converted from an educational PDF and expanded into a structured study/reference manual with a strong practice loop.
 
-**Overall status:** good shape for a documentation book.
-- Clear information architecture and learning path.
-- Consistent chapter templates and cross-linking.
-- Strong risk-first pedagogy and practical execution artifacts (checklists, journal, case studies).
-- Local content integrity checks pass (no missing SUMMARY targets, no missing markdown image refs).
+**Overall status:** polished, internally consistent, and buildable.
 
-**Main weaknesses:** provenance/licensing ambiguity, generated build artifacts present in workspace, and minor maintenance/consistency issues (duplicate people-image files, mixed-language labels, minimal metadata).
+- Clear learning path: setup → practice tools → foundations → risk → psychology → price reading → strategies/patterns.
+- Strong risk-first and process-first pedagogy.
+- Extensive templates and tools: playbook, grading rubric/examples, checklists, journal, weekly review, 30-day plan, 50-trade tracker.
+- Integrity checks pass: no broken SUMMARY links, image refs, or local markdown links.
+- `mdbook build` succeeds with mdBook v0.5.4.
+
+**Remaining work:** commit the current tree, do a visual read-through of the rendered book, and decide whether to add publishing metadata/license language. Rights/provenance is not a blocker for the stated personal-use purpose.
 
 ---
 
@@ -30,13 +34,14 @@ This is a **content-first mdBook project**: an educational trading guide (conver
 
 | Item | Observed |
 |---|---|
-| Type | mdBook documentation/static book (no app/runtime code) |
+| Type | mdBook documentation/static book, no app runtime |
 | Title | *The Practical Trading Guide* (`book.toml`) |
-| Language | `en` (`book.toml`) |
+| Language | `en` |
 | Authors | `Unknown (original PDF author not recorded)` |
-| Purpose | Trading education: basics, psychology, candlesticks, risk, strategies, chart patterns |
-| Positioning | Explicitly educational; not financial advice/signal service |
+| Purpose | Trading education: market basics, execution, risk, psychology, candlesticks, strategies, chart patterns |
+| Positioning | Educational, not financial advice or a signal service |
 | Entry points | `README.md`, `src/introduction.md`, `src/SUMMARY.md` |
+| Git state | Repo initialized, root commit `4f52cc7`, working tree has uncommitted changes |
 
 ---
 
@@ -44,76 +49,91 @@ This is a **content-first mdBook project**: an educational trading guide (conver
 
 ### Key metrics
 
-- Markdown source files (`src/`): **85**
-- Total markdown lines (`src/`): **4,662**
-- Image files (`src/img/`): **211**
+- Markdown source files (`src/`): **95**
+- Total Markdown lines (`src/`): **7,909**
+- SUMMARY-linked content pages: **94**, all resolving
+- Image files (`src/img/`): **202**
 - Script files (`scripts/`): **3**
-- Generated book files (`book/`): **333**
-- Workspace size (observed): `src/` ~**9.7M**, `book/` ~**14M**
+- Generated book files (`book/`): **334**
+- Workspace size: `src/` ~**9.4M**, `book/` ~**15M**
+- `## Notes` sections: **94**
+- `## Review questions` sections: **28**
+- `## Avoid when` sections: **35**
+- `Next:` links: **93** (all content pages except `SUMMARY.md`)
 
 ### Structure
 
 ```text
-book.toml                  # mdBook config (minimal)
-README.md                  # project overview/build notes/disclaimer
-.gitignore                 # ignores /book/
+book.toml
+README.md
+LICENSE.md
+DEEP_ANALYSIS.md
+.gitignore
 .github/workflows/mdbook.yml
 scripts/
-  generate_diagrams.py     # matplotlib diagram generator (custom diagrams)
-  generate_all_custom.py   # thin wrapper around generate_diagrams.py
+  generate_diagrams.py
+  generate_all_custom.py
   README.md
 src/
-  SUMMARY.md               # book navigation (84 linked pages)
-  *.md                     # core chapters
-  psychology/              # 4 pages
-  candlesticks/            # 4 pages
-  strategies/              # 12 pages
-  patterns/                # 30 pages
-  img/                     # diagrams, examples, sheets, people photos/cards
-book/                      # generated HTML output (present in workspace)
+  SUMMARY.md
+  introduction.md, quick-start.md, practice-plan-30-days.md,
+  trade-tracker-50.md, my-playbook.md, broker-security.md,
+  setup-grading-rubric.md, grading-examples.md, ...
+  psychology/        # FOMO, health hazards, avoidance, mistakes, review
+  candlesticks/      # anatomy + bullish/bearish/bilateral
+  strategies/        # terms, walkthroughs, examples, 7 strategies
+  patterns/          # trend, support/resistance, 27 pattern pages, failures
+  img/               # diagrams, examples, sheets, people photos
+book/                # generated HTML output (gitignored)
 ```
 
-**Note:** `.gitignore` excludes `/book/`, which is correct; however `book/` is currently present in the workspace (and this directory is not a git repo).
+`book/` is gitignored and should be treated strictly as generated output.
 
 ---
 
-## 3) Information architecture & pedagogy
+## 3) Information architecture and pedagogy
 
 `src/SUMMARY.md` defines a deliberate progression:
 
-1. **Trading Basics** — market/chart basics, styles/timeframes, order book/liquidity, costs/PnL, leverage/margin, crypto notes, market types, order types, bots, how-to-use.
-2. **Technical Analysis Basics** — structure/trend/confirmation.
-3. **Risk Management** — survival rules, trade rules, discipline, when-not-to-trade, routine, sizing examples, calculator, backtesting, plan/journal.
-4. **Psychology** — FOMO, health hazards, avoidance, common mistakes.
-5. **Candlestick Patterns** — anatomy + bullish/bearish/bilateral.
-6. **Trading Strategies** — terms, walkthrough, examples, case studies, 7 setups.
-7. **Chart Patterns** — trend/support-resistance + reversal/continuation/harmonic patterns + failure examples.
-8. **Appendix** — figures, cheat sheet, printable trade plan card/sheets, glossary, sayings, sources, image credits.
+1. **Opening/onboarding** — Introduction, Quick Start, 30-Day Practice Plan, 50-Trade Tracker, My Playbook, Broker Security.
+2. **Trading Basics** — chart reading, styles/timeframes, order book/liquidity, costs/PnL, leverage/margin, crypto notes, market types, order types, bots, how-to-use.
+3. **Technical Analysis Basics** — structure, timeframe, confirmation, Dow/Wyckoff.
+4. **Risk Management** — survival, rules, discipline, no-trade conditions, routine, checklists, grading, sizing, calculator, backtesting, journal, weekly review, mistake dictionary.
+5. **Psychology** — FOMO, health hazards, avoidance, common mistakes.
+6. **Candlestick Patterns** — anatomy + bullish/bearish/bilateral.
+7. **Trading Strategies** — terms, walkthrough, examples, case studies, 7 setups.
+8. **Chart Patterns** — trend/support-resistance + reversal/continuation/harmonic patterns + failure examples.
+9. **Appendix** — figures, cheat sheet, trade plan card, printable sheets, glossary, sayings, sources, image credits.
 
 ### Pedagogical strengths
 
-- **Risk-first sequencing:** introduction explicitly orders risk before psychology before patterns/setups.
-- **Core execution rule repeated:** *break -> retest -> confirmation*; avoid first-break entries.
-- **Process orientation:** pre-trade checklist, fixed-risk sizing, R-multiple framing, journaling loop, and "no trade" as a valid outcome.
-- **Practical artifacts:** `trade-plan-card.md`, `printable-sheets.md`, `risk-calculator.md`, `trading-plan-journal.md`, case studies.
+- **Risk and process before entries.** Rules, sizing, journaling, and review precede strategy pages.
+- **One repeated execution rule:** *break → retest → confirmation*. No first-break entries.
+- **No-trade is a valid outcome.** Multiple pages reinforce patience and avoiding forced setups.
+- **Measurement tools.** R-multiples, expectancy, drawdown, rule adherence, weekly review, and a 50-trade tracker make practice measurable.
+- **Decision gates.** A+/B/No-trade grading rubric and worked grading examples reduce discretionary drift.
+- **Practical artifacts.** Playbook, trade plan card, checklists, journal templates, and printable sheets support real use.
 
 ---
 
 ## 4) Content quality assessment
 
-### Strengths (evidence-based)
+### Strengths
 
-- **Consistent templates across strategies/patterns.** Example: `src/strategies/strategy-1.md` and `src/patterns/head-and-shoulders.md` both include setup, confirmation/entry, stop/invalidation, target, common mistake/failure, and diagram/example.
-- **Risk chapter adds missing practical foundation.** `src/risk-management.md` covers fixed-fraction risk, stop-first position sizing, R:R, leverage caution, exposure correlation, and a numeric sizing example.
-- **Realistic outcome framing.** `src/strategies/case-studies.md` includes win (`+2R`), controlled loss (`-1R`), and no-trade (`0R`) scenarios with journal notes.
-- **Good cross-linking.** Chapters connect to related terms, risk management, confirmation candles, and pattern pages.
-- **Clear safety framing.** Introduction/risk pages include educational disclaimers ("Not financial advice").
+- **Consistent templates.** Strategy and pattern pages use setup → entry/confirmation → stop → target → avoid when → failure/invalidation → notes → diagram/example.
+- **Risk depth.** `risk-management.md` and the risk subchapters cover fixed fraction risk, stop-first sizing, R:R, leverage, exposure, failure modes, and a numeric example.
+- **Execution realism.** Order book, spread, slippage, fees, funding, OCO, and net-R examples are included.
+- **Behavioral realism.** FOMO cycle, health effects, anti-FOMO rules, mistake dictionary, revenge-trading controls, and daily/weekly limits.
+- **Worked examples.** Trade walkthrough, win/loss examples, case studies, filled journal rows, and filled trade plan card.
+- **Consistent language.** Text has been polished end-to-end; style scans report no `e.g.`, `etc.`, `not just`, ASCII arrows, `and/or`, `simply`, `very`, or `actually` in project docs or `src/`.
+- **Clear educational limits.** Static examples, subjectivity, missing live context, and the need for practice are stated explicitly.
 
-### Caveats / content risks
+### Remaining caveats
 
-- **Educational simplification:** static chart examples and pattern templates cannot capture full market context/execution variability.
-- **Taxonomy overlap:** multiple related pattern/strategy variants (e.g., rising/falling wedges in different contexts, flags/pennants/rectangles) increase maintenance surface (acceptable, but requires consistency discipline).
-- **Mixed-language labeling:** `سفارش محافظ` appears alongside "Stop loss" in some files (`src/strategies/terms.md`, `src/strategies/case-studies.md`, `src/strategies/trade-examples.md`, `src/trade-plan-card.md`) but not consistently across the book. This may be intentional bilingual support; it should be standardized.
+- **Educational examples are curated.** They teach process, not verified edge.
+- **Pattern drawing is subjective.** Two traders may read the same chart differently.
+- **No live data or executable backtest engine.** Measurement depends on the user’s journaling discipline.
+- **Personal-use framing.** Rights/provenance is unresolved, but the user has stated the book is for personal use.
 
 ---
 
@@ -121,82 +141,80 @@ book/                      # generated HTML output (present in workspace)
 
 ### mdBook configuration
 
-`book.toml` is minimal:
-- Sets title/authors/description/src/language.
-- Sets default/preferred HTML themes (`light` / `navy`).
-- Missing common metadata/options (repo URL, git-repository/edit links, site URL, build options/preprocessors). Not required, but useful for publishing/maintenance.
+`book.toml` is minimal but sufficient:
 
-### Diagram generation scripts
+- title, authors, description, `src = "src"`, language `en`
+- default light theme and preferred dark theme `navy`
+- description notes educational use and unrecorded source rights
 
-- `scripts/generate_diagrams.py` (419 lines) uses `matplotlib` (`Agg`) to generate custom educational diagrams into `src/img/`.
-- Includes named generators for key diagrams (cover, roadmap, risk-reward, breakout-retest, support/resistance, stop/invalidation, workflows/loops, case diagrams, market-vs-limit, fakeout/sweep visuals, etc.) plus a generic fallback for remaining custom images.
-- `scripts/generate_all_custom.py` is a wrapper that executes `generate_diagrams.py`.
-- `scripts/README.md` documents scope: regenerates custom top-level diagrams; does **not** regenerate original `pat-*`, `sheet-*`, `strategy-*`, `candle-*` assets or `src/img/people/*`.
+No repository or site URL is configured; optional for publishing.
 
-**Minor inconsistency:** wrapper prints "supported subset" while README/main script describe coverage of custom diagrams broadly; messaging could be aligned.
+### Diagram generation
 
-### Assets / provenance
+- `scripts/generate_diagrams.py` uses `matplotlib` (`Agg`) to regenerate custom educational diagrams.
+- `scripts/generate_all_custom.py` is a thin wrapper and its messaging was aligned with the main script.
+- `scripts/README.md` documents scope: custom diagrams are reproducible; original `pat-*`, `sheet-*`, `strategy-*`, `candle-*` images and `src/img/people/*` are not regenerated.
 
-- `src/image-credits.md` separates:
-  - Wikimedia Commons people photos (`src/img/people/`), with per-file source links.
-  - Project-created diagrams (most other `src/img/`).
-  - Original-source candlestick/pattern/sheet images (rights to verify).
-- `src/sources.md` notes original PDF/source material is not fully recorded and lists concept references/further reading.
+### CI workflow
+
+`.github/workflows/mdbook.yml` now:
+
+1. Checks out the repo.
+2. Installs mdBook.
+3. Validates SUMMARY links and local image refs.
+4. Runs `mdbook build`.
+
+### Assets
+
+- Original-source pattern/candle/sheet images remain unverified for redistribution.
+- People photos use Wikimedia Commons where noted, with a locally provided Michael Burry photo.
+- Duplicate people-image files were removed; one canonical format remains.
+- `src/image-credits.md` and `LICENSE.md` document status and verification steps.
 
 ---
 
-## 6) Integrity checks (results)
+## 6) Integrity checks
 
 | Check | Result |
 |---|---|
-| SUMMARY links (`src/SUMMARY.md`) | **84 links, 0 missing** |
-| Orphan markdown files (not in SUMMARY) | **1** (`src/SUMMARY.md`, expected) |
-| Markdown local image references | **209 refs, 0 missing files** |
-
-Additional observations:
-- `.github/workflows/mdbook.yml` exists (CI/deploy intent), but workflow contents were not audited in this pass.
-- `book/` contains generated output (333 files) despite `.gitignore` including `/book/` (artifact presence in workspace, not source).
+| SUMMARY links | 94 links, 0 missing |
+| Local image refs | 0 missing |
+| Local markdown links | 0 broken |
+| Next-link order vs SUMMARY | 0 mismatches |
+| Next links | 93 content pages, all present |
+| Style scan | 0 hits for the checked filler/abbreviation patterns |
+| `mdbook build` | Passes |
 
 ---
 
-## 7) Risks, gaps, and recommendations
+## 7) Risks, gaps, recommendations
 
 ### High priority
 
-1. **Provenance/licensing ambiguity (distribution risk)**
-   - Evidence: README/sources state original PDF author/title/rights unknown; image credits state "verify rights before redistribution"; Michael Burry photo noted as locally provided by project owner.
-   - Recommendation: identify original source/license and document permitted use. Add explicit content license/usage notice for text and third-party/original images before redistribution.
+1. **Commit the current work.**
+   - Root commit exists, but 98 files are changed or untracked.
+   - Recommendation: commit the polish/expansion pass before further edits.
 
 ### Medium priority
 
-2. **Generated artifact bloat / potential staleness**
-   - Evidence: `book/` is present (~14M, 333 files) while also gitignored.
-   - Recommendation: treat `book/` as build output only; rebuild from `src/` for releases/CI and avoid packaging stale output.
+2. **Visual read-through of the rendered book.**
+   - Run `mdbook serve --open` and inspect navigation, print view, images, and a few full pages.
+   - Static checks do not catch layout or readability issues.
 
-3. **Duplicate people-image assets**
-   - Evidence: duplicate basenames in `src/img/people/` (both `.jpg` and `.png` for several figures: Benjamin Graham, Charles Dow, Charlie Munger, George Soros, Jesse Livermore, Jim Simons, Michael Burry, Warren Buffett).
-   - Recommendation: canonicalize to one format per asset, update references/credits accordingly, remove unused duplicates.
-
-4. **Metadata/publishing completeness**
-   - Evidence: minimal `book.toml`; unknown authorship.
-   - Recommendation: once rights are clear, add repo/site/edit links, authorship/attribution, and license metadata.
+3. **Metadata/licensing decision.**
+   - For personal use, rights/provenance is not a blocker.
+   - If ever shared, add repository/site metadata and resolve original PDF/image permissions.
 
 ### Low priority
 
-5. **Terminology consistency**
-   - Evidence: mixed English/Persian stop-loss label appears selectively.
-   - Recommendation: choose a convention (English-only, bilingual consistently, or glossary-first) and apply uniformly.
+4. **Optional: final metrics refresh after commit.**
+   - If more edits are made after this analysis, rerun the counters and update this file.
 
-6. **QA automation**
-   - Evidence: workflow file exists; no build/link-check results verified here.
-   - Recommendation: add CI for `mdbook build` and link/image validation; optionally markdown lint/spell check.
-
-7. **Script messaging alignment**
-   - Evidence: `generate_all_custom.py` says "supported subset" while main script/README indicate broader custom-diagram regeneration.
-   - Recommendation: align wording to avoid operator confusion.
+5. **Optional: consolidated index page.**
+   - SUMMARY already provides navigation; an index could group tools by “learn / practice / review / reference.”
 
 ---
 
 ## Bottom line
 
-**Well-structured, practical, and internally consistent educational mdBook** with strong pedagogical flow (risk -> discipline -> execution -> review). The primary blocker for broader sharing is **rights/provenance clarity**; the primary maintenance tasks are **artifact hygiene, asset deduplication, and light QA automation**.
+The book is now a **coherent, buildable, practice-oriented trading manual** with strong risk/process scaffolding, consistent navigation, and extensive reference tools. The main remaining action is repository hygiene: **commit the current work** and optionally do a visual read-through. For the stated personal-use purpose, rights/provenance does not block use.

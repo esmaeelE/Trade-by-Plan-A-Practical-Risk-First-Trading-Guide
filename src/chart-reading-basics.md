@@ -1,10 +1,10 @@
 # Chart Reading Basics
 
-Before patterns and indicators, learn to read basic price behavior. Charts are not prediction machines — they are maps of buying and selling.
+Before studying patterns and indicators, learn to read price behavior. A chart records buying and selling; it does not predict the future.
 
 ## What a chart shows
 
-A chart shows price over time. Each candle/bar represents one timeframe period.
+A chart plots price over time. Each candle or bar covers one period of the selected timeframe.
 
 | Candle part | Meaning |
 |---|---|
@@ -23,9 +23,9 @@ Ask these questions in order:
 
 1. **Trend or range?** Is price making HH/HL, LH/LL, or moving sideways?
 2. **Where is price?** At support/resistance, mid-range, or in open space?
-3. **What are key levels?** Prior highs/lows, swing points, range edges, obvious zones.
-4. **What is price doing now?** Breaking, rejecting, consolidating, retesting.
-5. **Where am I wrong?** Invalidation point before entry.
+3. **What are the key levels?** Prior highs and lows, swing points, range edges, and obvious zones.
+4. **What is price doing now?** Breaking, rejecting, consolidating, or retesting.
+5. **Where am I wrong?** Define invalidation before entry.
 
 ## Trend vs range
 
@@ -33,78 +33,78 @@ Ask these questions in order:
 
 - **Uptrend:** higher highs and higher lows.
 - **Downtrend:** lower highs and lower lows.
-- **Range:** price oscillates between support and resistance.
+- **Range:** price moves between support and resistance.
 
-The same setup behaves differently in each condition. A breakout strategy needs room; a range strategy needs clear edges.
+The same setup behaves differently in each condition. A breakout needs room; a range trade needs clear edges.
 
 ## Price location matters
 
 The same candle means different things in different places.
 
-- Bullish candle at support after pullback = possible signal.
-- Bullish candle in middle of chop = often noise.
-- Breakout candle directly into higher-timeframe resistance = higher risk.
+- A bullish candle at support after a pullback may be a signal.
+- A bullish candle in the middle of chop is usually noise.
+- A breakout candle straight into higher-timeframe resistance carries higher risk.
 
 ![Avoid range middle](img/avoid-range-middle.png)
 
 ## What to mark on every chart
 
-- Higher-timeframe trend direction.
-- Major support/resistance zones.
-- Most recent swing high and swing low.
-- Potential invalidation area.
-- Upcoming news/events (if relevant).
+- The higher-timeframe trend direction.
+- Major support and resistance zones.
+- The latest swing high and swing low.
+- A potential invalidation area.
+- Upcoming news or events, when relevant.
 
 ![Support and resistance zones](img/support-resistance-zones.png)
 
 ## Simple chart-reading routine
 
-1. Start on higher timeframe (4H/1D).
-2. Mark major support/resistance.
-3. Identify trend/range.
-4. Drop to entry timeframe (1H/15m, depending on style).
-5. Wait for trigger at a level (break/retest/confirmation).
+1. Start on a higher timeframe (4H or 1D).
+2. Mark major support and resistance.
+3. Identify trend or range.
+4. Drop to the entry timeframe (1H or 15m, depending on style).
+5. Wait for a trigger at a level (break → retest → confirmation).
 6. Define stop, target, and size before entry.
 
 ## Example: reading a chart (no trade yet)
 
 - **4H:** uptrend, price pulling back to prior resistance turned support.
-- **1H:** pullback slows, bullish rejection candle forms at the level.
-- **Plan idea:** possible long only if price confirms continuation.
-- **Invalidation:** below support zone / swing low.
-- **No-trade condition:** if price loses the level with strong close, skip the long idea.
+- **1H:** pullback slows; a bullish rejection candle forms at the level.
+- **Trade idea:** possible long only if price confirms continuation.
+- **Invalidation:** below the support zone or swing low.
+- **No-trade condition:** if price loses the level with a strong close, skip the long idea.
 
 ## Common beginner mistakes
 
-- Looking only at one timeframe.
-- Drawing too many lines/indicators.
+- Using only one timeframe.
+- Drawing too many lines and indicators.
 - Ignoring context.
 - Predicting instead of reacting to confirmation.
 - Entering in the middle of a range because "it looks like it will break."
 
 ## Mini exercise
 
-Take 5 charts and label:
-- trend/range
-- 2 key levels
+Take five charts and label:
+
+- trend or range
+- two key levels
 - one good location
 - one bad location
 - one no-trade condition
 
 > Read context first, then setup, then trigger.
 
-
-
 ## Review questions
+
 - Is this market trending or ranging?
 - Where is price relative to key levels?
-- What would invalidate a long/short idea here?
+- What would invalidate a long or short idea here?
 
 ## Notes
 
-- Context -> level -> setup -> trigger.
+- Context → level → setup → trigger.
 - Mark invalidation before thinking about profit.
-- If chart is unclear, it is not tradable.
+- If a chart is unclear, it is not tradable.
 - Practice reading without taking trades.
 
 ---

@@ -1,22 +1,22 @@
 # Rounding Bottom
 
-**Type:** Reversal | Bias: Bullish
+**Type:** Reversal | **Bias:** Bullish
 
 ## Setup
 
-- Price forms a gradual bowl/“U” shape as selling pressure fades and buying pressure slowly returns.
+- Price forms a gradual bowl, or "U" shape, as selling pressure fades and buying pressure slowly returns.
 - The pattern often develops over a longer period.
 
 ## Entry (confirmation)
 
-1. Wait for price to **break above the rounding resistance/neckline**.
+1. Wait for price to **break above the rounding resistance or neckline**.
 2. Prefer a **retest** and bullish confirmation before entry.
 
 **Confirmation examples:** [Bullish Engulfing](../candlesticks/bullish.md#bullish-engulfing), [Hammer](../candlesticks/bullish.md#hammer), [Morning Star](../candlesticks/bullish.md#morning-star).
 
 ## Stop loss
 
-- Place the stop below the breakout/retest invalidation (or below the right-side structure), as marked on the diagram.
+- Place the stop below the breakout or retest invalidation, or below the right-side structure, as marked on the diagram.
 
 ## Target
 
@@ -24,32 +24,44 @@
 
 ## Avoid when
 
-- Context is unclear (middle of range / against higher-timeframe trend).
-- No clear breakout/retest/confirmation.
-- Invalidation is too wide for your risk rule.
-- News/low liquidity makes execution unreliable.
+- The context is unclear, such as the middle of a range or against the higher-timeframe trend.
+- There is no clear breakout, retest, or confirmation.
+- Invalidation is too wide for the risk rule.
+- News or low liquidity makes execution unreliable.
 
-## Common mistake / invalidation
+## Common mistake and invalidation
 
-- Entering mid-curve before a confirmed breakout.
+- Entering in the middle of the curve before a confirmed breakout.
 - If price fails at resistance and drops back into the bowl, wait for a new setup.
 - **Failure looks like:** price breaks out but cannot hold above resistance and sinks back into the rounding structure.
 
 ![Base forms before move](../img/base-before-move.png)
 
 ## Why it forms
+
 - Selling pressure gradually fades, then buyers slowly gain control.
-- The smooth curve reflects a slow sentiment shift, not a sharp V reversal.
-- Breakout confirms the transition to bullish control.
+- The smooth curve reflects a slow shift in sentiment, not a sharp V reversal.
+- The breakout confirms the transition to bullish control.
 
 ## Why it can work
+
 - Gradual accumulation can create a strong base.
-- Break above resistance signals demand has overtaken supply.
-- The pattern offers clear context, though entries need confirmation.
+- A break above resistance shows demand has overtaken supply.
+- The pattern offers useful context, but entries still need confirmation.
+
+## Notes
+
+- Mark the level first. The pattern is only context.
+- Compare at least three historical examples before trusting the pattern.
+- Note where fakeouts happened and what invalidation looked like.
+- Wait for break, retest, and confirmation when possible.
+- Define invalidation before entry.
+- If R:R is poor after the move, skip the trade.
+- Record the result in R, not only win or loss.
 
 ## Diagram
 
-![Rounding Bottom diagram with entry, stop and target](../img/pat-rounding-bottom-diagram.jpg)
+![Rounding Bottom diagram with entry, stop, and target](../img/pat-rounding-bottom-diagram.jpg)
 
 ![Support bounce with confirmation](../img/support-bounce.png)
 
@@ -57,18 +69,7 @@
 
 ![Rounding Bottom example chart](../img/pat-rounding-bottom-example.jpg)
 
-*Chart: AVAXUSDT · Time frame: 1D · Date: 24 Aug 21*
-
-
-## Notes
-- Compare at least 3 historical examples before trusting the pattern.
-- Mark where fakeouts happened and what invalidation looked like.
-
-- Mark the level first; the pattern is only context.
-- Wait for break + retest + confirmation when possible.
-- Define invalidation before entry.
-- If R:R is poor after the move, skip the trade.
-- Record the result in R, not just win/loss.
+*Chart: AVAXUSDT · 1D · 24 Aug 21*
 
 ---
 

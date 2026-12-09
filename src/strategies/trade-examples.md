@@ -1,92 +1,91 @@
 # Trade Examples (Win & Loss)
 
-Examples of process. The goal is not to win every trade — it is to follow rules.
+These examples show process in action. The goal is not to win every trade — it is to follow the rules.
 
 ![Worked win example diagram](../img/worked-win.png)
 
-## Example 1: Winning trade (follows plan)
+## Example 1: winning trade, good process
 
-**Setup:** Bullish range breakout (1H), trend aligned with 4H.
+**Setup:** bullish range breakout on 1H, aligned with 4H trend.
 
 ### Pre-trade plan
 
 | Field | Plan |
 |---|---|
 | Market / pair | BTC/USDT |
-| Time frame | 1H (4H bullish context) |
-| Setup | Range breakout + retest |
-| Entry | 42,100 after retest holds |
-| Stop loss (سفارش محافظ) | 41,700 (below retest/range) |
-| Target | 43,300 (range projection) |
+| Time frame | 1H, with bullish 4H context |
+| Setup | Range breakout plus retest |
+| Entry | 42,100, after the retest holds |
+| Stop loss (سفارش محافظ) | 41,700, below the retest and range |
+| Target | 43,300, range projection |
 | Risk amount | 1% = $10 |
-| Position size | $10 / $400 = 0.025 BTC (simplified) |
+| Position size | $10 / $400 = 0.025 BTC, simplified |
 | R:R | 1:3 |
-| Emotion check | Calm, planned |
+| Emotion check | Calm and planned |
 
-### Result / journal
+### Result and journal
 
 | Field | Result |
 |---|---|
-| Exit | 43,300 (target hit) |
-| Result | +$30 / +3R |
+| Exit | 43,300, target hit |
+| Result | +$30, or +3R |
 | Followed plan? | Yes |
-| What went well | Waited for retest; no chase |
-| Lesson | Patience improved entry and R:R |
+| What went well | Waited for the retest and did not chase |
+| Lesson | Patience improved entry quality and R:R |
 
 ![Worked loss example diagram](../img/worked-loss.png)
 
-## Example 2: Losing trade (still good process)
+## Example 2: losing trade, still good process
 
-**Setup:** Bearish flag (15m) after downside move.
+**Setup:** bearish flag on 15m after a downside move.
 
 ### Pre-trade plan
 
 | Field | Plan |
 |---|---|
 | Market / pair | ETH/USDT |
-| Time frame | 15m (1H bearish context) |
+| Time frame | 15m, with bearish 1H context |
 | Setup | Bearish flag breakdown |
-| Entry | 2,500 after retest |
+| Entry | 2,500, after retest |
 | Stop loss (سفارش محافظ) | 2,530 |
 | Target | 2,410 |
 | Risk amount | 1% = $10 |
-| Position size | $10 / $30 = 0.333 ETH (simplified) |
+| Position size | $10 / $30 = 0.333 ETH, simplified |
 | R:R | 1:3 |
 | Emotion check | Calm |
 
-### Result / journal
+### Result and journal
 
 | Field | Result |
 |---|---|
-| Exit | 2,530 (stop hit) |
-| Result | -$10 / -1R |
+| Exit | 2,530, stop hit |
+| Result | -$10, or -1R |
 | Followed plan? | Yes |
-| What went wrong | Setup failed (fakeout/reversal) |
-| Lesson | Loss was controlled; no revenge trade |
+| What went wrong | The setup failed through a fakeout or reversal |
+| Lesson | The loss was controlled and there was no revenge trade |
 
-## Bad execution version (same setup, worse outcome)
+## Bad execution version
 
-Even a similar setup can become a bad trade if process breaks:
+The same setup can become a poor trade when the process breaks:
 
-- Entering on first breakout (no retest) -> worse entry.
-- No stop loss -> small loss becomes large.
-- Oversized position -> emotional exit.
-- Moving target/stop mid-trade -> no measurable result.
+- Entering on the first breakout, before the retest, gives a worse entry.
+- Trading without a stop turns a small loss into a large one.
+- An oversized position creates emotional exits.
+- Moving the stop or target mid-trade makes results impossible to measure.
 
 ## Key takeaway
 
-A good loss is small and planned. A bad win is one where rules were broken.
-
-
+A good loss is small and planned. A bad win is one where the rules were broken.
 
 ## Journal prompts
 
 - Did I follow the plan exactly?
-- Was the loss/win due to process or luck?
-- Did costs/slippage affect R?
+- Was the result due to process or luck?
+- Did costs and slippage affect R?
 - What rule must I repeat next time?
 
 ## Notes
+
 - Compare wins and losses by process quality.
 - A controlled -1R loss is often better than an undisciplined win.
 

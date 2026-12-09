@@ -11,18 +11,19 @@ These candlestick patterns can move in either direction. They usually show indec
 
 ## Doji
 
+A doji has a tiny body and long shadows. It shows indecision: buyers and sellers both pushed price, but neither kept control.
 
-The Doji candlestick has an exceptionally small body and long shadows. While it is generally perceived as a trend continuation pattern, traders should be careful because it might also end up with a reversal. To avoid confusion, you should open a position a few candles after the Doji, when the situation becomes clear.
+It can appear during continuation or before reversal. Do not trade the doji alone — wait for the next candle to confirm direction.
 
 ![Doji candles with tiny bodies and long shadows](../img/candle-doji.jpg)
 
 ## Spinning Top
 
+A spinning top also has a small body, but with upper and lower shadows of similar length. It shows balance and indecision.
 
-Like the Doji, the spinning top is a candlestick with a short body. However, the two shadows are of equal length, leaving the body right in the middle. This pattern also indicates indecision and may suggest a period of rest or consolidation after a significant rally or price decline.
+It often appears during consolidation or after a strong move when momentum slows. Use the next break or rejection for direction.
 
 ![Spinning tops with equal-length shadows](../img/candle-spinning-top.jpg)
-
 
 ## Notes
 

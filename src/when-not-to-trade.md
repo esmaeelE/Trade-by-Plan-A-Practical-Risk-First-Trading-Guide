@@ -8,30 +8,31 @@ Knowing when *not* to trade protects capital.
 
 ## Do not trade when
 
-- **No clear setup.** If you can't define entry/stop/target, skip.
-- **No confirmation.** First break without retest/confirmation is low quality.
-- **Risk is too big.** Stop distance makes position size invalid for your rules.
-- **Daily loss limit reached.** Stop for the day.
-- **Emotional state is bad.** FOMO, anger, revenge, fear, fatigue.
-- **Major news is imminent.** High-impact news can cause slippage/spikes.
-- **Low liquidity / wide spread.** Costs and slippage destroy edge.
-- **You don't understand the market/product.** Especially CFDs/leverage.
+- **There is no clear setup.** If you cannot define entry, stop, and target, skip.
+- **There is no confirmation.** A first break without a retest or confirmation is low quality.
+- **The risk is too large.** Stop distance makes the position invalid for your rules.
+- **The daily loss limit is reached.** Stop for the day.
+- **Your emotional state is poor.** FOMO, anger, revenge, fear, or fatigue all degrade decisions.
+- **Major news is imminent.** High-impact news can cause slippage and spikes.
+- **Liquidity is low or the spread is wide.** Costs and slippage can destroy the edge.
+- **You do not understand the product.** This is especially true for CFDs, perps, and leverage.
 
 ![Wait for structure to form](img/wait-for-structure.png)
 
 ## Quick no-trade filter
 
-If any answer is "no", don't trade:
-- Is setup valid?
-- Is risk acceptable?
-- Is execution clean (spread/liquidity)?
+If any answer is "no", do not trade:
+
+- Is the setup valid?
+- Is the risk acceptable?
+- Is execution clean, with normal spread and liquidity?
 - Is my mind clear?
 
 ## What to do instead
 
 - Mark levels and scenarios for later.
-- Backtest/replay similar setups.
-- Journal missed or avoided trades (why no-trade was correct).
+- Backtest or replay similar setups.
+- Journal missed or avoided trades, including why no-trade was correct.
 - Step away after emotional losses or fatigue.
 
 ## No-trade log (optional)
@@ -42,13 +43,13 @@ If any answer is "no", don't trade:
 
 ## Examples
 
-- Price is in the middle of a range with no level: **no trade**.
-- Setup is valid but stop is too wide for your risk rule: **no trade** (or smaller size / different plan).
-- You just took two losses and feel angry: **stop trading**.
-- News in 2 minutes and spread is widening: **wait**.
-
+- Price is in the middle of a range with no clear level: **no trade**.
+- The setup is valid but the stop is too wide for your risk rule: **no trade**, or use a smaller size and a different plan.
+- You have taken two losses and feel angry: **stop trading**.
+- News is due in two minutes and the spread is widening: **wait**.
 
 ## Notes
+
 - Skipping bad conditions is a professional skill.
 - No-trade decisions should be journaled too.
 - Boredom is not a setup.
