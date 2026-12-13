@@ -75,7 +75,7 @@ Track performance over a meaningful sample, not a handful of trades. The goal is
 
 ## Practice drill
 
-Before using real money, complete 20 paper trades with the same setup. Record setup validity, confirmation, planned R, net R after costs, and a rule-following score.
+Before using real money, complete 20 paper trades with the same setup. Record setup validity, confirmation, planned R, net R after costs, and an execution grade from the [Trade Review Rubric](trade-review-rubric.md).
 
 > A strategy can look "good" with cherry-picked examples. Your journal and backtest show whether *you* can execute it with controlled risk.
 

@@ -1,6 +1,6 @@
 # Broker & Exchange Security Checklist
 
-Market risk is not the only risk. A platform outage, phishing attempt, or API key with too many permissions can cost money even when your trade idea is correct.
+Protect the account as well as the trade. A platform outage, phishing attempt, or API key with excessive permissions can cost money even when your trade idea is correct.
 
 Use this checklist before funding an account, connecting a bot, or leaving capital on a platform.
 
@@ -8,16 +8,16 @@ Use this checklist before funding an account, connecting a bot, or leaving capit
 
 - [ ] Regulated or licensed where applicable; registration verified
 - [ ] Reputation and incident history reviewed
-- [ ] Clear fee schedule (trading, withdrawal, funding, overnight)
+- [ ] Fee schedule is clear: trading, withdrawal, funding, overnight
 - [ ] Withdrawal limits and processing times understood
 - [ ] Status page and maintenance notices available
-- [ ] Supported products match what you understand (spot / perps / options)
+- [ ] Supported products match what you understand: spot, perps, options
 - [ ] Customer support and dispute process reviewed
 
 ## Account security
 
-- [ ] Unique strong password (password manager recommended)
-- [ ] 2FA enabled (TOTP or hardware key preferred over SMS)
+- [ ] Unique strong password; password manager recommended
+- [ ] 2FA enabled; TOTP or hardware key preferred over SMS
 - [ ] Anti-phishing code enabled if offered
 - [ ] Login alerts enabled
 - [ ] Device and session list reviewed
@@ -26,7 +26,7 @@ Use this checklist before funding an account, connecting a bot, or leaving capit
 
 ## Withdrawal safety
 
-- [ ] Withdrawal address allowlist / whitelist enabled
+- [ ] Withdrawal address allowlist enabled
 - [ ] Small test withdrawal completed and confirmed
 - [ ] Withdrawal limits reviewed
 - [ ] Withdrawal address verified character by character
@@ -40,27 +40,27 @@ Use this checklist before funding an account, connecting a bot, or leaving capit
 - [ ] IP allowlist set if supported
 - [ ] Separate keys per tool or bot
 - [ ] Keys rotated periodically and revoked when unused
-- [ ] Keys stored securely (never in chat, screenshots, or public repos)
+- [ ] Keys stored securely, never in chat, screenshots, or public repos
 - [ ] Kill switch and max-loss limits configured
 - [ ] Bot has a manual emergency stop
 
-See also: [Computer-Aided Trading & Bots](trading-bots.md).
+See [Computer-Aided Trading & Bots](trading-bots.md).
 
 ## Phishing and social engineering
 
 - [ ] Official URL bookmarked; links from DMs and ads avoided
 - [ ] Seed phrase and private keys never shared or entered into websites
-- [ ] Support impersonators ignored (support does not ask for passwords or codes)
+- [ ] Support impersonators ignored; support does not ask for passwords or codes
 - [ ] Airdrops, contracts, and links verified from multiple sources
-- [ ] “Guaranteed signal/bot” offers rejected
+- [ ] “Guaranteed signal” or “guaranteed bot” offers rejected
 - [ ] Urgency treated as a red flag
 
-See also: [Crypto Scams, Hype, and Security](crypto-notes.md#scams-hype-and-security-important).
+See [Crypto Scams, Hype, and Security](crypto-notes.md#scams-hype-and-security-important).
 
 ## Operational rules
 
 - [ ] Know platform maintenance windows
-- [ ] Avoid trading high-impact news on an untested platform
+- [ ] Avoid high-impact news on an untested platform
 - [ ] Keep records of orders, fills, and fees
 - [ ] Have a backup plan if the platform is unavailable
 - [ ] Avoid keeping all capital on one venue

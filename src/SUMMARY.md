@@ -2,6 +2,7 @@
 
 [Introduction](introduction.md)
 
+- [Book Map](book-map.md)
 - [Quick Start (30 Minutes)](quick-start.md)
 - [30-Day Practice Plan](practice-plan-30-days.md)
 - [First 50 Trades Tracker](trade-tracker-50.md)
@@ -33,6 +34,8 @@
   - [Backtesting Basics](backtesting-basics.md)
   - [Trading Plan & Journal](trading-plan-journal.md)
   - [Weekly Review Template](weekly-review.md)
+  - [Monthly Review Template](monthly-review.md)
+  - [Trade Review Rubric](trade-review-rubric.md)
 - [Psychology](psychology/README.md)
   - [Fear of Missing Out (FOMO)](psychology/fomo.md)
   - [Health Hazards Associated with FOMO](psychology/health-hazards.md)

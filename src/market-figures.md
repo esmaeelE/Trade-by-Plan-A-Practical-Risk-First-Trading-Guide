@@ -1,8 +1,14 @@
 # Famous Market Figures
 
-A short tour of influential figures in trading and investing, with the ideas each is known for. Study their process and risk mindset, not only their famous wins.
+A short tour of influential traders and investors. Study their process, risk mindset, and consistency — not only their famous wins.
 
-> Photos: Wikimedia Commons where noted. See [Image Credits](image-credits.md) and the linked file pages for license details.
+> Photos come from Wikimedia Commons and third-party web sources as noted. See [Image Credits](image-credits.md) for source and rights details.
+
+## What to take from this chapter
+
+- Different eras and products require different tactics. Risk discipline stays constant.
+- Famous results are outcomes. The repeatable part is the process behind them.
+- No trader wins every trade. Losses, drawdowns, and patience are part of the record.
 
 ## Charles H. Dow, 1851–1902
 
@@ -21,8 +27,8 @@ A short tour of influential figures in trading and investing, with the ideas eac
 **Known for:** the **Wyckoff Method**, a framework for reading price, volume, supply, and demand.
 
 - Described **accumulation** and **distribution** cycles.
-- Introduced ideas such as the **spring** and **upthrust** as false breaks that trap traders.
-- Emphasized reading market behavior around ranges and key levels.
+- Introduced the **spring** and **upthrust** as false breaks that can trap traders.
+- Emphasized market behavior around ranges and key levels.
 
 ## Jesse Livermore, 1877–1940
 
@@ -32,7 +38,7 @@ A short tour of influential figures in trading and investing, with the ideas eac
 
 - Waited for the right moment instead of trading constantly.
 - Traded with the dominant trend.
-- His career also illustrates the cost of weak risk control and emotional discipline.
+- His career also shows the cost of weak risk control and emotional discipline.
 
 ## Benjamin Graham, 1894–1976
 
@@ -61,8 +67,8 @@ A short tour of influential figures in trading and investing, with the ideas eac
 **Known for:** global macro trading and high-conviction positions.
 
 - Famous for the 1992 pound sterling trade.
-- Associated with **reflexivity**, the idea that market perceptions can influence fundamentals.
-- Highlights the importance of a clear thesis and risk control.
+- Associated with **reflexivity**: market perceptions can influence fundamentals.
+- Highlights the value of a clear thesis and strict risk control.
 
 ## Jim Simons, 1938–2024
 
@@ -71,7 +77,7 @@ A short tour of influential figures in trading and investing, with the ideas eac
 **Known for:** systematic, quantitative trading at Renaissance Technologies.
 
 - Used data, statistics, and models to trade systematically.
-- Demonstrated that disciplined, research-driven processes can scale.
+- Showed that disciplined, research-driven processes can scale.
 - A reminder that process and risk controls matter more than intuition.
 
 ## Paul Tudor Jones, 1954–
@@ -101,7 +107,7 @@ A short tour of influential figures in trading and investing, with the ideas eac
 **Known for:** macro investing, diversification, and principles-based decision-making.
 
 - Emphasizes systematic thinking and learning from mistakes.
-- Highlights the value of understanding how different economic forces interact.
+- Highlights how different economic forces interact.
 - A reminder that process and diversification can support survival.
 
 ## Michael Burry, 1971–
@@ -112,11 +118,13 @@ A short tour of influential figures in trading and investing, with the ideas eac
 
 - Identified the U.S. housing bubble before the 2008 crisis.
 - Shows the value of independent thinking and patience.
-- Also illustrates that being early and being right are not the same thing.
+- Also shows that being early and being right are not the same thing.
 
 ## Ed Seykota, 1946–
 
-![Ed Seykota illustrative card](img/people/ed-seykota.png)
+![Ed Seykota](img/people/ed-seykota.jpg)
+
+*Photo: New Trader U; rights unverified.*
 
 **Known for:** pioneering computerized trend-following systems.
 
@@ -126,7 +134,9 @@ A short tour of influential figures in trading and investing, with the ideas eac
 
 ## Mark Minervini, 1965–
 
-![Mark Minervini illustrative card](img/people/mark-minervini.png)
+![Mark Minervini](img/people/mark-minervini.jpg)
+
+*Photo: Business Insider; rights unverified.*
 
 **Known for:** growth and momentum strategies, including SEPA.
 
@@ -136,13 +146,15 @@ A short tour of influential figures in trading and investing, with the ideas eac
 
 ## Peter Lynch, 1944–
 
-![Peter Lynch illustrative card](img/people/peter-lynch.png)
+![Peter Lynch](img/people/peter-lynch.jpg)
+
+*Photo: Fortune / Getty Images; rights unverified.*
 
 **Known for:** managing Fidelity Magellan and promoting practical fundamental research.
 
 - Popularized the idea of investing in what you understand.
 - Emphasized patience and long-term perspective.
-- A reminder that a clear thesis is better than a story you cannot explain.
+- A reminder that a clear thesis beats a story you cannot explain.
 
 ## Charlie Munger, 1924–2023
 
@@ -166,9 +178,9 @@ A short tour of influential figures in trading and investing, with the ideas eac
 
 ## Notes
 
-- Different eras and markets require different tactics, but discipline stays constant.
-- No trader wins every trade.
-- Study process, invalidation, and risk control more than famous outcomes.
+- Study decisions, invalidation, sizing, and review more than famous outcomes.
+- Each figure worked in a different market era. Do not copy tactics without context.
+- The common thread is process: define the idea, control risk, and stay consistent.
 
 ---
 

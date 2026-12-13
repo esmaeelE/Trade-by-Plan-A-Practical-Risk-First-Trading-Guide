@@ -1,13 +1,13 @@
 # Sources & Further Reading
 
-These references are educational starting points. Verify details and use more than one source before applying an idea to real trades.
+This book is an educational starting point. Verify details, cross-check claims, and use more than one source before applying an idea to real trades.
 
 ## Original material
 
 - **Source material:** an educational trading PDF used as the basis for this mdBook.
 - **Recorded title and author:** unknown or not recorded in this workspace.
 - **License and permission:** unknown or not verified.
-- **Use status:** treat as private study material until rights and redistribution terms are confirmed.
+- **Use status:** private study material until rights and redistribution terms are confirmed.
 
 If you are the owner or rights holder, record the following here and in `README.md` and `book.toml`:
 
@@ -40,13 +40,14 @@ If you are the owner or rights holder, record the following here and in `README.
 - Exchange or broker demo and paper-trading modes.
 - Your own spreadsheet or journal; see the [Trading Plan & Journal](trading-plan-journal.md).
 
-> Evaluate every source critically. No book, indicator, or strategy guarantees profit.
-
-## Notes
+## How to use sources
 
 - Prefer primary or original sources when possible.
-- Cross-check claims before applying them to real trades.
+- Read with a question in mind: "What rule would this change?"
+- Cross-check claims before applying them to real money.
 - Keep a reading log with the key takeaway from each source.
+
+> No book, indicator, or strategy guarantees profit. Evaluate every source critically.
 
 ---
 

@@ -1,15 +1,15 @@
 # Trading Styles & Timeframes
 
-Different styles suit different temperaments, schedules, and risk tolerance. Pick one style first, then build skill around it.
+Different styles suit different temperaments, schedules, and risk tolerance. Choose one style first, then build skill around it.
 
 ## Common styles
 
 | Style | Typical holding time | Timeframes | Pros | Cons |
 |---|---|---|---|---|
-| **Scalping** | Seconds–minutes | 1m–5m | Many opportunities | High stress; fees and slippage matter a lot |
-| **Day trading** | Minutes–hours, same day | 5m–1H | No overnight risk | Needs focus and fast decisions |
-| **Swing trading** | Days–weeks | 4H–1D | Less screen time; clearer structure | Overnight, weekend, and news risk |
-| **Position trading** | Weeks–months+ | 1D–1W | Big-picture trends | Requires patience and wider stops |
+| **Scalping** | Seconds to minutes | 1m–5m | Many opportunities | High stress; fees and slippage matter a lot |
+| **Day trading** | Minutes to hours, same day | 5m–1H | No overnight risk | Needs focus and fast decisions |
+| **Swing trading** | Days to weeks | 4H–1D | Less screen time; clearer structure | Overnight, weekend, and news risk |
+| **Position trading** | Weeks to months or longer | 1D–1W | Big-picture trends | Requires patience and wider stops |
 
 ## Which one for beginners?
 
@@ -26,9 +26,9 @@ Why scalping is hard for beginners:
 
 Use multiple timeframes:
 
-- **Higher timeframe (HTF):** context, trend, and key levels.
+- **Higher timeframe, HTF:** context, trend, and key levels.
 - **Entry timeframe:** setup and trigger.
-- **Lower timeframe (LTF):** fine-tuning, optional.
+- **Lower timeframe, LTF:** fine-tuning, optional.
 
 Example:
 
@@ -38,13 +38,13 @@ Example:
 
 ![Multi-timeframe analysis](img/mtf.png)
 
-## Choose one style (rule)
+## Choose one style
 
-Pick one combination for at least 20–30 practice trades:
+Pick one combination for 20–30 practice trades:
 
 - **Market:** one market or pair.
-- **Style:** swing or day (beginner-friendly).
-- **HTF / entry TF:** for example, 4H / 1H or 1D / 4H.
+- **Style:** swing or day, both beginner-friendly.
+- **HTF / entry TF:** such as 4H / 1H or 1D / 4H.
 - **Risk per trade:** fixed, such as 0.25%–0.5%.
 - **One setup:** one strategy or pattern.
 
@@ -61,7 +61,7 @@ Changing every variable at once makes it impossible to learn from your journal.
 
 | Style | Cost sensitivity |
 |---|---|
-| Scalping | Very high — spread, fees, and slippage can erase the edge |
+| Scalping | Extreme — spread, fees, and slippage can erase the edge |
 | Day trading | High |
 | Swing trading | Medium |
 | Position trading | Lower per trade, though funding or overnight costs may apply |

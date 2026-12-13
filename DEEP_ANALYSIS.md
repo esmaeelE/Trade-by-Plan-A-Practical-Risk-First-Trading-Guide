@@ -2,7 +2,7 @@
 
 ## Scope / method
 
-Static analysis of `/home/esmaeel/dev/github/a_finance/book_yellow` on the current working tree. The directory is a **git repository** with one commit (`4f52cc7`); at the time of this pass there were **98 changed or untracked files** awaiting commit.
+Static analysis of `/home/esmaeel/dev/github/a_finance/book_yellow` on the current working tree. The directory is a **git repository** with two commits (`9e9cad5` latest); after the latest Book Map addition, a few changes are awaiting commit.
 
 Evidence gathered from:
 
@@ -41,7 +41,7 @@ This is a **content-first mdBook project**: an educational trading guide convert
 | Purpose | Trading education: market basics, execution, risk, psychology, candlesticks, strategies, chart patterns |
 | Positioning | Educational, not financial advice or a signal service |
 | Entry points | `README.md`, `src/introduction.md`, `src/SUMMARY.md` |
-| Git state | Repo initialized, root commit `4f52cc7`, working tree has uncommitted changes |
+| Git state | Repo with two commits; latest `9e9cad5`; working tree has uncommitted changes |
 
 ---
 
@@ -49,17 +49,17 @@ This is a **content-first mdBook project**: an educational trading guide convert
 
 ### Key metrics
 
-- Markdown source files (`src/`): **95**
-- Total Markdown lines (`src/`): **7,909**
-- SUMMARY-linked content pages: **94**, all resolving
+- Markdown source files (`src/`): **98**
+- Total Markdown lines (`src/`): **8,230**
+- SUMMARY-linked content pages: **97**, all resolving
 - Image files (`src/img/`): **202**
 - Script files (`scripts/`): **3**
 - Generated book files (`book/`): **334**
 - Workspace size: `src/` ~**9.4M**, `book/` ~**15M**
-- `## Notes` sections: **94**
-- `## Review questions` sections: **28**
+- `## Notes` sections: **97**
+- `## Review questions` sections: **29**
 - `## Avoid when` sections: **35**
-- `Next:` links: **93** (all content pages except `SUMMARY.md`)
+- `Next:` links: **96** (all content pages except `SUMMARY.md`)
 
 ### Structure
 
@@ -76,8 +76,9 @@ scripts/
   README.md
 src/
   SUMMARY.md
-  introduction.md, quick-start.md, practice-plan-30-days.md,
-  trade-tracker-50.md, my-playbook.md, broker-security.md,
+  introduction.md, book-map.md, quick-start.md, practice-plan-30-days.md,
+  trade-tracker-50.md, monthly-review.md, trade-review-rubric.md,
+  my-playbook.md, broker-security.md,
   setup-grading-rubric.md, grading-examples.md, ...
   psychology/        # FOMO, health hazards, avoidance, mistakes, review
   candlesticks/      # anatomy + bullish/bearish/bilateral
@@ -95,7 +96,7 @@ book/                # generated HTML output (gitignored)
 
 `src/SUMMARY.md` defines a deliberate progression:
 
-1. **Opening/onboarding** — Introduction, Quick Start, 30-Day Practice Plan, 50-Trade Tracker, My Playbook, Broker Security.
+1. **Opening/onboarding** — Introduction, Book Map, Quick Start, 30-Day Practice Plan, 50-Trade Tracker, My Playbook, Broker Security.
 2. **Trading Basics** — chart reading, styles/timeframes, order book/liquidity, costs/PnL, leverage/margin, crypto notes, market types, order types, bots, how-to-use.
 3. **Technical Analysis Basics** — structure, timeframe, confirmation, Dow/Wyckoff.
 4. **Risk Management** — survival, rules, discipline, no-trade conditions, routine, checklists, grading, sizing, calculator, backtesting, journal, weekly review, mistake dictionary.
@@ -110,7 +111,7 @@ book/                # generated HTML output (gitignored)
 - **Risk and process before entries.** Rules, sizing, journaling, and review precede strategy pages.
 - **One repeated execution rule:** *break → retest → confirmation*. No first-break entries.
 - **No-trade is a valid outcome.** Multiple pages reinforce patience and avoiding forced setups.
-- **Measurement tools.** R-multiples, expectancy, drawdown, rule adherence, weekly review, and a 50-trade tracker make practice measurable.
+- **Measurement tools.** R-multiples, expectancy, drawdown, rule adherence, trade review grading, weekly and monthly reviews, and a 50-trade tracker make practice measurable.
 - **Decision gates.** A+/B/No-trade grading rubric and worked grading examples reduce discretionary drift.
 - **Practical artifacts.** Playbook, trade plan card, checklists, journal templates, and printable sheets support real use.
 
@@ -125,7 +126,7 @@ book/                # generated HTML output (gitignored)
 - **Execution realism.** Order book, spread, slippage, fees, funding, OCO, and net-R examples are included.
 - **Behavioral realism.** FOMO cycle, health effects, anti-FOMO rules, mistake dictionary, revenge-trading controls, and daily/weekly limits.
 - **Worked examples.** Trade walkthrough, win/loss examples, case studies, filled journal rows, and filled trade plan card.
-- **Consistent language.** Text has been polished end-to-end; style scans report no `e.g.`, `etc.`, `not just`, ASCII arrows, `and/or`, `simply`, `very`, or `actually` in project docs or `src/`.
+- **Consistent language.** Text has been polished end-to-end; style scans report no checked filler or abbreviation patterns in project docs or `src/`.
 - **Clear educational limits.** Static examples, subjectivity, missing live context, and the need for practice are stated explicitly.
 
 ### Remaining caveats
@@ -177,7 +178,7 @@ No repository or site URL is configured; optional for publishing.
 
 | Check | Result |
 |---|---|
-| SUMMARY links | 94 links, 0 missing |
+| SUMMARY links | 97 links, 0 missing |
 | Local image refs | 0 missing |
 | Local markdown links | 0 broken |
 | Next-link order vs SUMMARY | 0 mismatches |

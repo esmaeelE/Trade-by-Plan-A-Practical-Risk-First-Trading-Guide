@@ -2,7 +2,14 @@
 
 ![Know the terms before you trade](img/glossary-terms.png)
 
-Quick definitions for the terms used in this book. Use consistent meanings when you journal and review.
+Short definitions for the terms used in this book. Use the same meanings when you plan, journal, and review.
+
+## How to use this glossary
+
+- Look up a term when it changes how you read a chart or a rule.
+- Keep definitions consistent in your journal.
+- Use the [key term index](#key-term-index) to find the chapter that explains a term in context.
+- Add your own terms as your system grows.
 
 ## Markets and instruments
 
@@ -156,7 +163,7 @@ Quick definitions for the terms used in this book. Use consistent meanings when 
 
 ## Key term index
 
-Use this as a quick "where do I study this?" map.
+Use this map to find where a term is explained in context.
 
 | Term | Start here |
 |---|---|

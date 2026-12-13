@@ -2,6 +2,8 @@
 
 > **Rule:** No setup, no confirmation, or no acceptable risk means **no trade**.
 
+Use one card per trade. Fill it in before entry, then complete the after-trade section once the position is closed.
+
 ## Before trade
 
 - Date / time: ________  Market: ________  Time frame: ________
@@ -27,6 +29,7 @@
 
 - Exit: ________  Result (R): ____  P/L: ____
 - Followed plan? Yes / No
+- Execution grade: A / B / C; see the [Trade Review Rubric](trade-review-rubric.md).
 - Mistake / lesson: ________________________________
 
 ## Filled example
@@ -46,6 +49,7 @@
 
 - Exit: 51,100  Result: +2.4R net  P/L: +$24 after about $1 of fees and slippage
 - Followed plan? Yes
+- Execution grade: A
 - Lesson: waited for the retest instead of chasing the breakout; execution was clean.
 
 ## Notes
@@ -53,6 +57,7 @@
 - Fill this in before entry, not after.
 - If it takes more than 1–2 minutes, the setup is not clear.
 - Keep completed cards and screenshots for review.
+- A losing trade can still receive an A grade if the process was clean.
 
 ---
 

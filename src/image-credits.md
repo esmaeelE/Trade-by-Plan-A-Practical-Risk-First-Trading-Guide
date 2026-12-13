@@ -1,6 +1,6 @@
 # Image Credits
 
-This page tracks image provenance for the book. **Rights are not fully cleared.** Verify before redistribution or commercial use.
+This page tracks where the book's images came from. **Rights are not fully cleared.** Verify before redistribution or commercial use.
 
 ## Status summary
 
@@ -9,6 +9,7 @@ This page tracks image provenance for the book. **Rights are not fully cleared.*
 | Original/source trading images | `src/img/pat-*`, `src/img/sheet-*`, `src/img/strategy-*`, `src/img/candle-*`, and other source-derived images | **Unknown, verify** | Confirm source license and attribution; remove or replace if unclear. |
 | Project-created diagrams | Other custom educational diagrams in `src/img/` | **Project-created, license unspecified** | Add an explicit repository or content license. |
 | Wikimedia Commons people photos | `src/img/people/*`, listed below | **Mixed, per file** | Verify the license and author on each file page; keep required attribution. |
+| Third-party web photos | `src/img/people/ed-seykota.jpg`, `mark-minervini.jpg`, `peter-lynch.jpg` | **Unverified** | Personal study use only; verify rights before redistribution. Source links below. |
 | Owner-provided photo | `src/img/people/michael-burry.jpg` | **Unverified** | Confirm ownership or permission for redistribution. |
 
 ## Wikimedia Commons photos
@@ -27,6 +28,14 @@ The following photos in `src/img/people/` were downloaded from Wikimedia Commons
 - Ray Dalio — https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg
 - Charlie Munger — https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg
 - Larry Williams — https://commons.wikimedia.org/wiki/File:Larry_Williams_at_Mets_Stadium.jpg
+
+## Third-party web photos
+
+These images were downloaded from third-party web sources for personal study. Rights are unverified.
+
+- Ed Seykota — [New Trader U, "40 Best Things Ed Seykota Ever Said"](https://www.newtraderu.com/2015/02/17/40-best-things-ed-seykota-every-said/); local file `src/img/people/ed-seykota.jpg`.
+- Mark Minervini — [Business Insider article](https://www.businessinsider.com/trading-strategy-veteran-stock-trader-mark-minervini-volatility-contraction-pattern-2021-8); original image `https://i.insider.com/611e5bc23480870019681083?width=700`; local file `src/img/people/mark-minervini.jpg`.
+- Peter Lynch — [Fortune article](https://fortune.com/2023/04/26/legendary-investor-peter-lynch-biggest-mistakes-best-advice/); original image `https://fortune.com/img-assets/wp-content/uploads/2023/04/GettyImages-1228109777-e1682528467798.jpg`; local file `src/img/people/peter-lynch.jpg`.
 
 The Michael Burry photo was provided by the project owner, with the local source noted as `/home/esmaeel/Downloads/2.jpg` in the workspace record. Verify rights before redistribution.
 

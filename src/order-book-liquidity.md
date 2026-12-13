@@ -6,8 +6,8 @@ Understanding liquidity helps you avoid poor fills. Good analysis can still fail
 
 The order book lists resting buy and sell orders:
 
-- **Bids (buyers):** prices where people want to buy.
-- **Asks (sellers):** prices where people want to sell.
+- **Bids, buyers:** prices where people want to buy.
+- **Asks, sellers:** prices where people want to sell.
 - **Best bid / best ask:** the highest bid and lowest ask, also called the top of book.
 - **Depth:** how much size is available at each price level.
 
@@ -24,13 +24,13 @@ Example:
 
 - Bid: 100.00
 - Ask: 100.10
-- Spread: 0.10 — paid indirectly when you cross the spread.
+- Spread: 0.10, paid indirectly when you cross the spread.
 
 ## Liquidity
 
 Liquidity is how much you can trade without moving price much.
 
-- **High liquidity:** easier entries and exits, less slippage, and more reliable stops and fills.
+- **High liquidity:** easier entries and exits, less slippage, more reliable stops and fills.
 - **Low liquidity:** slippage, spikes, false moves, and manipulation risk.
 
 Liquidity changes with the trading session, the asset, and news events.
@@ -68,7 +68,7 @@ This is why market orders are risky in thin markets.
 - [ ] Spread is normal for this market.
 - [ ] Order book has enough depth for my size.
 - [ ] No major news shock right now.
-- [ ] Order type matches urgency (market vs. limit).
+- [ ] Order type matches urgency: market or limit.
 - [ ] Slippage and costs are included in the plan.
 
 ## Review questions

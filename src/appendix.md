@@ -1,31 +1,38 @@
 # Appendix
 
+The appendix is the reference desk of this book. Use it for fast definitions, checklists, printable sheets, and source notes — not as a signal feed.
+
 ![Appendix quick references](img/appendix.png)
 
-Quick references, tools, and extra material for study and review.
+## Use it by need
 
-## How to use the appendix
-
-- Use the **Cheat Sheet** before trades.
-- Use the **Trade Plan Card** to plan and review trades.
-- Use the **Glossary** and **Market Sayings** for quick definitions and reminders.
-- Use **Image Credits** and **Sources** for provenance and further reading.
+| Need | Go to |
+|---|---|
+| Check a rule or formula before trading | [Quick-Reference Cheat Sheet](cheat-sheet.md) |
+| Plan a single trade | [Printable Trade Plan Card](trade-plan-card.md) |
+| Review a pattern visually | [Printable Pattern Sheets](printable-sheets.md) |
+| Look up a term | [Glossary](glossary.md) |
+| Reframe a bad habit | [Common Market Sayings](market-sayings.md) |
+| Study who shaped these ideas | [Famous Market Figures](market-figures.md) |
+| Check background and further reading | [Sources & Further Reading](sources.md) |
+| Verify image provenance | [Image Credits](image-credits.md) |
 
 ## Contents
 
-- [Appendix A: Famous Market Figures](market-figures.md) — influential people and their contributions.
+- [Appendix A: Famous Market Figures](market-figures.md) — influential people and the ideas they are known for.
 - [Appendix B: Quick-Reference Cheat Sheet](cheat-sheet.md) — core rules, formulas, and checklists.
-- [Appendix C: Printable Trade Plan Card](trade-plan-card.md) — a printable planning template.
+- [Appendix C: Printable Trade Plan Card](trade-plan-card.md) — a one-trade planning template.
 - [Appendix D: Printable Pattern Sheets](printable-sheets.md) — visual pattern references.
-- [Appendix E: Glossary](glossary.md) — trading terms and definitions.
-- [Appendix F: Common Market Sayings](market-sayings.md) — practical reminders.
-- [Appendix G: Sources & Further Reading](sources.md) — references and learning resources.
-- [Appendix H: Image Credits](image-credits.md) — source and rights notes.
+- [Appendix E: Glossary](glossary.md) — definitions and a key-term index.
+- [Appendix F: Common Market Sayings](market-sayings.md) — short reminders translated into rules.
+- [Appendix G: Sources & Further Reading](sources.md) — references and practice resources.
+- [Appendix H: Image Credits](image-credits.md) — sources and rights notes.
 
 ## Notes
 
-- Use the appendix as a daily reference, not as a signal source.
-- The goal is fast, consistent decision-making under pressure.
+- Keep the appendix close during practice, not during impulse decisions.
+- A definition or checklist should make a decision clearer, not slower.
+- If a reminder conflicts with your written plan, follow the plan.
 
 ---
 

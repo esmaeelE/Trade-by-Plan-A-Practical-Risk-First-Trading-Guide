@@ -17,17 +17,17 @@ A chart plots price over time. Each candle or bar covers one period of the selec
 
 See also: [What is a Candlestick?](candlesticks/anatomy.md)
 
-## Start with context (not entries)
+## Start with context
 
 Ask these questions in order:
 
-1. **Trend or range?** Is price making HH/HL, LH/LL, or moving sideways?
-2. **Where is price?** At support/resistance, mid-range, or in open space?
+1. **Trend or range?** Is price making higher highs and higher lows, lower highs and lower lows, or moving sideways?
+2. **Where is price?** At support or resistance, mid-range, or in open space?
 3. **What are the key levels?** Prior highs and lows, swing points, range edges, and obvious zones.
 4. **What is price doing now?** Breaking, rejecting, consolidating, or retesting.
 5. **Where am I wrong?** Define invalidation before entry.
 
-## Trend vs range
+## Trend versus range
 
 ![Trend vs range](img/trend-vs-range.png)
 
@@ -59,20 +59,22 @@ The same candle means different things in different places.
 
 ## Simple chart-reading routine
 
-1. Start on a higher timeframe (4H or 1D).
+1. Start on a higher timeframe, such as 4H or 1D.
 2. Mark major support and resistance.
-3. Identify trend or range.
-4. Drop to the entry timeframe (1H or 15m, depending on style).
-5. Wait for a trigger at a level (break → retest → confirmation).
+3. Identify the trend or range.
+4. Drop to the entry timeframe, such as 1H or 15m, depending on style.
+5. Wait for a trigger at a level: break → retest → confirmation.
 6. Define stop, target, and size before entry.
 
-## Example: reading a chart (no trade yet)
+## Example: reading a chart
 
-- **4H:** uptrend, price pulling back to prior resistance turned support.
-- **1H:** pullback slows; a bullish rejection candle forms at the level.
-- **Trade idea:** possible long only if price confirms continuation.
+- **4H:** uptrend; price is pulling back to prior resistance turned support.
+- **1H:** the pullback slows and a bullish rejection candle forms at the level.
+- **Trade idea:** a possible long, if price confirms continuation.
 - **Invalidation:** below the support zone or swing low.
 - **No-trade condition:** if price loses the level with a strong close, skip the long idea.
+
+This is reading, not trading. The setup still needs confirmation and risk control.
 
 ## Common beginner mistakes
 
@@ -80,7 +82,7 @@ The same candle means different things in different places.
 - Drawing too many lines and indicators.
 - Ignoring context.
 - Predicting instead of reacting to confirmation.
-- Entering in the middle of a range because "it looks like it will break."
+- Entering in the middle of a range because it looks ready to break.
 
 ## Mini exercise
 

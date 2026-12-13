@@ -1,45 +1,46 @@
 # The Practical Trading Guide
 
-A practical mdBook reference for crypto trading, covering market basics, psychology, candlestick patterns, risk management, strategies, and chart patterns.
+An mdBook reference for learning to trade. It covers crypto market basics, psychology, candlesticks, risk management, strategies, and chart patterns.
 
-It began as an educational trading PDF, converted and reformatted into Markdown with [mdBook](https://rust-lang.github.io/mdBook/).
+It began as an educational trading PDF and grew into a working study guide with practice tools, checklists, journal templates, and expanded explanations.
 
 ## Contents
 
 - **Introduction** — start here, core rules, reading order
+- **Book Map** — learn, practice, review, and reference paths
 - **Practice tools** — quick start, 30-day plan, 50-trade tracker, playbook, grading rubric, checklists
-- **Trading Basics** — market basics, crypto notes, market types (spot/futures/options/perps), order types, bots
+- **Trading Basics** — market basics, crypto notes, market types, order types, bots
 - **Technical Analysis Basics** — trend, structure, Dow/Wyckoff, confirmation
-- **Risk Management** — stop loss, sizing, R:R, rules, calculator, backtesting, journal
+- **Risk Management** — stops, sizing, R:R, rules, calculator, backtesting, journal
 - **Psychology** — FOMO, discipline, common mistakes
-- **Candlestick Patterns** — anatomy and bullish/bearish/bilateral patterns
-- **Trading Strategies** — 7 setups + walkthroughs/case studies
-- **Chart Patterns** — common reversal/continuation/harmonic patterns with diagram + example
-- **Appendix** — market figures, cheat sheet, printable cards/sheets, glossary, sayings, sources, image credits
+- **Candlestick Patterns** — anatomy and bullish, bearish, and bilateral patterns
+- **Trading Strategies** — 7 setups, walkthroughs, and case studies
+- **Chart Patterns** — reversal, continuation, and harmonic patterns with diagrams
+- **Appendix** — figures, cheat sheet, printable cards, glossary, sayings, sources, credits
 
 ## About this edition
 
-- Original PDF material was converted to Markdown and organized as an mdBook.
-- Added or expanded pages: risk management, trading plan and journal, practice tools, case studies, market types, bot notes, glossary, market sayings, and many explanatory diagrams.
-- Custom diagram images are reproducible via `python3 scripts/generate_diagrams.py` (see `scripts/README.md`).
+- The original PDF was converted to Markdown and organized with mdBook.
+- Added or expanded material includes risk management, trading plans, practice tools, case studies, market and bot notes, glossaries, and explanatory diagrams.
+- Custom diagram images can be regenerated with `python3 scripts/generate_diagrams.py` (see `scripts/README.md`).
 
 ## Source / attribution
 
-- **Source material:** educational trading PDF (original title/author not recorded in this repository).
-- **Conversion status:** converted to Markdown/mdBook and reorganized for navigation and readability. Some pages were added or expanded, including Risk Management, How to Use This Book, practice tools, case studies, market and bot notes, glossaries, and explanatory diagrams, to make the material more complete and consistent.
+- **Source material:** educational trading PDF; original title and author are not recorded in this repository.
+- **Conversion status:** reorganized for navigation and readability. Some pages were added or expanded to make the material more complete and consistent.
 
 ### Rights / licensing status (important)
 
-> **Status: rights not cleared for redistribution.** Treat this repository as private/study material unless the original rights holder grants permission.
+> **Status: rights not cleared for redistribution.** Treat this repository as private study material unless the original rights holder grants permission.
 
 | Asset / content | Status | Notes |
 |---|---|---|
-| Original PDF text/content | **Unknown** | Original title, author, and license are not recorded in this workspace. Do not redistribute commercially or publicly until verified. |
+| Original PDF text/content | **Unknown** | Original title, author, and license are not recorded in this workspace. Do not publish or redistribute until rights are verified. |
 | Original/source images (`src/img/pat-*`, `sheet-*`, `strategy-*`, `candle-*`, and similar source-derived images) | **Unknown / verify** | Believed to come from the original source material; redistribution rights unverified. |
-| People photos in `src/img/people/` | **Mixed** | Most have Wikimedia Commons file-page links in `src/image-credits.md`; verify the exact license/attribution requirements per file before reuse. `michael-burry.jpg` was provided by the project owner (local source noted) — verify rights before redistribution. |
+| People photos in `src/img/people/` | **Mixed** | Most have Wikimedia Commons file-page links in `src/image-credits.md`. Three web photos and the Michael Burry photo have unverified rights; see the same file. |
 | Project-created diagrams/text added in this repo | **Unspecified** | Created for this project, but no explicit repository license is declared yet. Add a license before external reuse. |
 
-**Before publishing/sharing:** confirm original PDF permission, confirm image licenses/attribution, add a repository LICENSE, and remove/replace any asset without clear rights. See [`LICENSE.md`](LICENSE.md) for the current rights status.
+**Before publishing or sharing:** confirm original PDF permission, confirm image licenses and attribution, add a repository license file, and remove or replace any asset without clear rights. See [`LICENSE.md`](LICENSE.md) for the current status.
 
 ## Build / view
 
@@ -59,7 +60,7 @@ mdbook build
 # Regenerate custom diagrams (does not replace original/source images)
 python3 scripts/generate_all_custom.py
 
-# Basic content checks (same idea as CI): SUMMARY links + local image refs
+# Basic content checks: SUMMARY links + local image refs
 python3 - <<'PY'
 from pathlib import Path
 import re, sys
@@ -85,10 +86,10 @@ PY
 book.toml          # mdBook config
 src/               # Markdown source (edit this)
   SUMMARY.md       # Book navigation
-  img/             # Diagrams/examples/sheets
+  img/             # Diagrams, examples, and sheets
 book/              # Generated HTML output (do not hand-edit; regenerate with mdbook build)
 ```
 
 ## Disclaimer
 
-Educational content only. Chart patterns are subjective and examples are cherry-picked. Nothing in this book is financial advice.
+Educational content only. Chart patterns are subjective, and examples are curated. Nothing in this book is financial advice.

@@ -1,6 +1,8 @@
 # Printable Pattern Sheets
 
-The original book closes with eight one-page reference sheets. Use your browser's print function on this page, or the mdBook print view at `print.html`, to make a paper copy.
+The original book closes with eight one-page pattern sheets. They are quick visual reminders, not entry signals.
+
+Use your browser's print function on this page, or the mdBook print view at `print.html`, to make a paper copy.
 
 ## Sheet 1
 
@@ -61,6 +63,7 @@ The original book closes with eight one-page reference sheets. Use your browser'
 
 - Print the sheets and mark levels and invalidation by hand.
 - Reviewing printed charts slows you down in a useful way.
+- A pattern sheet should support your checklist, not replace it.
 
 ---
 

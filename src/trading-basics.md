@@ -1,24 +1,24 @@
 # Trading Basics
 
-Start here before you study charts or setups. The aim is not to predict price; it is to understand how markets work, what trading involves, and which beginner mistakes cause the most damage.
+Start with the mechanics before you study charts or setups. The goal is not to predict price. It is to understand how markets work, what trading involves, and which beginner errors do the most damage.
 
 ## What you'll learn
 
 - What trading is and how it differs from investing.
 - How price moves through buyers, sellers, liquidity, and volatility.
-- The difference between spot and derivatives, including CFDs.
+- The difference between spot trading and derivatives, including CFDs.
 - The core risks: leverage, slippage, fees, and emotional decisions.
-- A simple, repeatable workflow for starting safely.
+- A simple workflow for starting safely.
 
 ## In this chapter
 
 - [Chart Reading Basics](chart-reading-basics.md) — candles, context, and price location.
 - [Trading Styles & Timeframes](trading-styles.md) — scalping, day, swing, position, and timeframe alignment.
 - [Order Book, Liquidity, and Spread](order-book-liquidity.md) — bids, asks, spread, slippage, and depth.
-- [Costs, Spread, and PnL](costs-and-pnl.md) — gross vs. net results and trading costs.
+- [Costs, Spread, and PnL](costs-and-pnl.md) — gross and net results, plus trading costs.
 - [Leverage and Margin Basics](leverage-and-margin.md) — margin, leverage, and liquidation risk.
 - [Crypto-Specific Notes](crypto-notes.md) — the extra risks in crypto markets.
-- [Market Types: Spot, Futures, Options, Perpetuals](market-types.md) — products and risk differences.
+- [Market Types: Spot, Futures, Options, Perpetuals](market-types.md) — products and their risk differences.
 - [Order Types & Execution](order-types.md) — how orders fill and how slippage affects results.
 - [Computer-Aided Trading & Bots](trading-bots.md) — tools, automation, and bot risks.
 - [How to Use This Book](how-to-use.md) — a practical learning path and confirmation rule.
@@ -31,23 +31,23 @@ Trading is buying and selling an asset to profit from price changes.
 
 ![Price moves with supply and demand](img/supply-demand.png)
 
-- **Investing** usually means holding for longer-term growth (months or years), often based on fundamentals.
-- **Trading** usually means taking shorter-term positions (seconds to weeks) based on price movement and risk management.
+- **Investing** generally means holding for longer-term growth, often over months or years and often based on fundamentals.
+- **Trading** generally means taking shorter-term positions, from seconds to weeks, based on price movement and risk management.
 
-A simple example: buy at $100, sell at $110, and make $10 before fees. If price falls to $95 and you exit there, you lose $5. Trading is about managing what happens when you are wrong, not finding entries alone.
+A simple example: buy at $100, sell at $110, and make $10 before fees. If price falls to $95 and you exit there, you lose $5. The skill is managing what happens when you are wrong, not finding entries alone.
 
-Common markets include crypto, stocks, forex, commodities, and indices. Depending on the market and product, you may trade **spot** (you own the asset) or **derivatives** (you trade a contract based on price).
+Common markets include crypto, stocks, forex, commodities, and indices. Depending on the market and product, you may trade **spot**, where you own the asset, or **derivatives**, where you trade a contract based on price.
 
-### Key terms (quick)
+### Key terms
 
 | Term | Meaning |
 |---|---|
 | **Long** | A position that profits if price rises. |
 | **Short** | A position that profits if price falls. |
-| **Bid / Ask** | Highest buyer price / lowest seller price. |
-| **Spread** | Difference between bid and ask; a trading cost. |
+| **Bid / ask** | Highest buyer price / lowest seller price. |
+| **Spread** | The difference between bid and ask; a trading cost. |
 | **Liquidity** | How easily you can buy or sell without moving price much. |
-| **Volatility** | How fast and how far price moves. More volatility means more opportunity and more risk. |
+| **Volatility** | How fast and how far price moves. More volatility brings more opportunity and more risk. |
 | **Time frame** | The period each candle represents, such as 1m, 1H, 4H, or 1D. |
 | **Invalidation** | The price or condition that proves your trade idea wrong. |
 
@@ -57,31 +57,31 @@ See also: [Glossary](glossary.md).
 
 Price changes when buy and sell orders no longer match at the same price.
 
-- If aggressive buyers are willing to pay higher prices, price moves up.
-- If aggressive sellers are willing to accept lower prices, price moves down.
+- Aggressive buyers willing to pay higher prices push price up.
+- Aggressive sellers willing to accept lower prices push price down.
 - When buying and selling pressure are balanced, price often moves sideways.
 
-Price movement is not only news or indicators — it is order flow and liquidity. News matters because it changes what traders are willing to do.
+Price movement is not only news or indicators. It is order flow and liquidity. News matters because it changes what traders are willing to do.
 
 ### Why this matters for beginners
 
-- A "good" idea can still lose if you enter at a bad price or during low liquidity.
-- Fast markets increase slippage, meaning worse fills.
-- Obvious levels can trigger clusters of orders: breakouts, fakeouts, and sweeps.
+- A good idea can still lose if you enter at a bad price or during low liquidity.
+- Fast markets increase slippage, which means worse fills.
+- Obvious levels can attract clusters of orders: breakouts, fakeouts, and sweeps.
 
 ## Who is in the market?
 
 Price can be unpredictable because participants act for different reasons:
 
-- **Retail traders:** individuals trading personal accounts, often in smaller size.
-- **Market makers / liquidity providers:** quote bids and asks and profit from spread or flow.
-- **Institutions / funds:** larger size, hedging or investment mandates; they can move markets.
-- **Arbitrageurs / bots:** exploit price or fee differences and add speed and liquidity in some conditions.
-- **Long-term holders / investors:** buy and sell based on fundamentals, not short-term setups.
+- **Retail traders:** people trading personal accounts, often in smaller size.
+- **Market makers and liquidity providers:** firms that quote bids and asks and profit from spread or flow.
+- **Institutions and funds:** larger participants with hedging or investment mandates. They can move markets.
+- **Arbitrageurs and bots:** participants that exploit price or fee differences and add speed and liquidity in some conditions.
+- **Long-term holders and investors:** participants who buy and sell based on fundamentals, not short-term setups.
 
-You do not need to identify every participant. You do need to accept that the market is not moving "for your setup."
+You do not need to identify every participant. You do need to accept that the market is not moving for your setup.
 
-## Spot vs. CFD
+## Spot versus CFD
 
 A **CFD (Contract for Difference)** is a derivative: you trade the price difference without owning the underlying asset.
 
@@ -92,11 +92,11 @@ A **CFD (Contract for Difference)** is a derivative: you trade the price differe
 | **Ownership** | You own the asset, such as BTC | You own a contract, not the asset |
 | **Direction** | Mainly profits when price rises | Can go **long** or **short** |
 | **Leverage** | Usually none or limited | Common; magnifies gains and losses |
-| **Costs** | Trading fees / spread | Spread / fees + possible overnight financing |
+| **Costs** | Trading fees / spread | Spread / fees plus possible overnight financing |
 | **Liquidation risk** | No leverage liquidation, though price can still drop | Leveraged positions can be liquidated quickly |
 | **Best for** | Simpler ownership and exposure | Short-term speculation or hedging; higher risk |
 
-## CFD risks (important)
+## CFD risks
 
 ![Leverage magnifies losses diagram](img/leverage-risk.png)
 
@@ -124,39 +124,39 @@ If one of these is missing, you are guessing.
 
 ![Simple trading workflow](img/trading-workflow.png)
 
-1. **Pick one market** (crypto, forex, stocks) and learn how it trades.
+1. **Pick one market**, such as crypto, forex, or stocks, and learn how it trades.
 2. **Choose a broker or exchange** and check fees, funding, regulation, and security.
-3. **Learn order execution** (market, limit, stop) — see [Order Types & Execution](order-types.md).
+3. **Learn order execution** — market, limit, and stop orders. See [Order Types & Execution](order-types.md).
 4. **Practice on demo or paper** before using real money.
 5. **Write a plan for every trade:** setup, entry, stop, target, and position size.
 6. **Use small real capital only after consistency** — money you can afford to lose.
 
-### A practical first-trade checklist
+### A first-trade checklist
 
 - Do I know the market, trading hours, and liquidity?
 - Is there a clear setup, not only a feeling?
-- Where is my **invalidation** / stop loss (سفارش محافظ)?
+- Where is my **invalidation** or stop loss (سفارش محافظ)?
 - How much will I lose if the stop is hit?
 - Is the target worth the risk (R:R)?
 - Did I check news, events, and fees?
 
 If any answer is unclear, do not trade.
 
-## Example: a complete trade plan (with risk)
+## Example: a complete trade plan
 
 | Item | Example |
 |---|---|
-| Market | BTC/USDT (spot or perp — know the difference) |
-| Setup | Breakout + retest + bullish confirmation |
+| Market | BTC/USDT; spot or perp — know the difference |
+| Setup | Breakout plus retest plus bullish confirmation |
 | Entry | $50,000 |
-| Stop loss (invalidation) | $49,500 |
+| Stop loss, invalidation | $49,500 |
 | Stop distance | $500 |
 | Account | $2,000 |
 | Risk | 0.5% = $10 |
-| Position size | $10 / $500 = 0.02 BTC (before fee/slippage buffer) |
+| Position size | $10 / $500 = 0.02 BTC, before a fee and slippage buffer |
 | Target | $51,000 |
-| Reward/Risk (R:R) | $1,000 move / $500 risk = 2R |
-| Result if wrong | About -1R (roughly $10 plus costs) |
+| Reward/risk, R:R | $1,000 move / $500 risk = 2R |
+| Result if wrong | About -1R, roughly $10 plus costs |
 
 This is the core skill: define the loss first, then size the trade.
 
@@ -165,15 +165,15 @@ This is the core skill: define the loss first, then size the trade.
 Even a correct direction can produce a poor result if costs are ignored.
 
 - **Spread:** you buy slightly higher and sell slightly lower.
-- **Fees / commission:** every entry and exit has a cost.
+- **Fees and commission:** every entry and exit has a cost.
 - **Slippage:** in fast or thin markets, your fill may be worse than expected.
-- **Funding / financing:** holding leveraged, perp, or CFD positions can add ongoing cost.
+- **Funding and financing:** holding leveraged, perp, or CFD positions can add ongoing cost.
 
 Evaluate trades on **net** outcome, not gross chart movement. See [Costs, Spread, and PnL](costs-and-pnl.md).
 
 ## Risk comes before profit
 
-Risk management keeps one bad trade from damaging your whole account.
+Risk management keeps one bad trade from damaging the whole account.
 
 - Decide your **stop loss** before entering.
 - Risk only a **small fixed amount** per trade.
@@ -183,34 +183,34 @@ Risk management keeps one bad trade from damaging your whole account.
 
 See [Risk Management](risk-management.md) for the full checklist.
 
-## How traders make money (realistically)
+## How traders make money
 
-Making money in trading is possible, but it is neither easy nor guaranteed. Consistent traders usually rely on:
+Making money in trading is possible, but neither easy nor guaranteed. Consistent traders usually rely on:
 
 1. **An edge** — a setup or strategy that makes sense and has been tested.
-2. **Risk management** — small, controlled losses; no "all-in" trades.
+2. **Risk management** — small, controlled losses; no all-in trades.
 3. **Psychology** — discipline, patience, and no FOMO or revenge trading.
 4. **Execution** — waiting for confirmation and following the plan.
 5. **Review** — journaling results and improving the process over time.
 
-What tends **not** to work over time: gambling, oversized leverage, chasing pumps, or trading without a plan.
+What tends not to work over time: gambling, oversized leverage, chasing pumps, or trading without a plan.
 
 ## Common beginner mistakes
 
 - Trading without a stop or moving it farther away.
-- Risking too much on one trade ("this one is sure").
+- Risking too much on one trade, such as "this one is sure."
 - Using leverage before understanding liquidation and sizing.
 - Entering because of FOMO after a big candle.
 - Confusing a lucky win with a good process.
 - Ignoring fees, spread, and slippage.
 - Switching strategies after a few losses.
 
-## Practice plan (Chapter 1)
+## Practice plan
 
 - [ ] Read this page and [How to Use This Book](how-to-use.md).
 - [ ] Pick one market and one timeframe.
 - [ ] Learn market, limit, and stop orders on a demo account.
-- [ ] Write 10 sample trade plans (without real money) with entry, stop, size, and target.
+- [ ] Write 10 sample trade plans without real money, with entry, stop, size, and target.
 - [ ] Start a journal and record rule-following, not only P/L.
 
 > Educational only. This is not financial advice. Never trade money you cannot afford to lose.

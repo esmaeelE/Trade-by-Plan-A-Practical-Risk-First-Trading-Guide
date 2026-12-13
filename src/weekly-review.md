@@ -26,7 +26,7 @@ Use this once per week after all sessions. The goal is not to judge yourself —
 | Maximum drawdown |  |  | survivable |  |
 | Rule breaks |  |  | 0 |  |
 
-**Rule adherence %** = trades that followed the plan ÷ total trades × 100.
+**Rule adherence %** = trades that followed the plan ÷ total trades × 100. You can count A and B grades from the [Trade Review Rubric](trade-review-rubric.md) as following the plan.
 
 ## 3) Trade list
 
@@ -70,4 +70,4 @@ Use this once per week after all sessions. The goal is not to judge yourself —
 
 ---
 
-Next: [Psychology](psychology/README.md)
+Next: [Monthly Review Template](monthly-review.md)

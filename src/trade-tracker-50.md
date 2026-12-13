@@ -1,13 +1,13 @@
 # First 50 Trades Tracker
 
-Use this after the [30-Day Practice Plan](practice-plan-30-days.md). Fifty trades give you a more useful sample than a few wins or losses.
+Use this after the [30-Day Practice Plan](practice-plan-30-days.md). Fifty trades will not prove an edge, but they will show whether you can follow your own rules.
 
 ## Rules
 
 - Use **one setup** and one market where possible.
 - Paper trade or use micro size only.
 - Record every trade and every no-trade decision.
-- Do not change rules mid-sample. Add notes instead.
+- Do not change rules mid-sample. Write notes instead.
 - Review after every 10 trades.
 
 ## Tracker
@@ -41,7 +41,7 @@ Copy this table for trades 11–50.
 - Were losses near -1R net?
 - Did costs change the result?
 - Which mistake repeated?
-- What one rule will I apply for the next 10?
+- What one rule will I apply to the next 10 trades?
 
 ## At 50 trades
 
@@ -54,7 +54,7 @@ Calculate:
 - **Rule adherence %.**
 - **Top mistake** and its replacement rule.
 
-See [Backtesting Basics](backtesting-basics.md) for the full metric discussion and the [Weekly Review Template](weekly-review.md) for the review process.
+See [Backtesting Basics](backtesting-basics.md) for the metric definitions and the [Weekly Review Template](weekly-review.md) for the review process.
 
 ## Decision after 50
 

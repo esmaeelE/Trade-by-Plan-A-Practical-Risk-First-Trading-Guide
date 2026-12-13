@@ -1,23 +1,23 @@
 # My Playbook
 
-Your playbook is your personal rulebook. Fill it in once, keep it visible, and update it only when your journal gives you a clear reason.
+Your playbook is your personal rulebook. Fill it in once, keep it visible, and change it only when your journal gives you a clear reason.
 
 ## 1) My market and session
 
 | Item | My rule |
 |---|---|
-| Market / pair | __________________ |
-| Product (spot / perp / futures / CFD) | __________________ |
-| Trading session (hours) | __________________ |
-| Broker / exchange | __________________ |
+| Market or pair | __________________ |
+| Product: spot, perp, futures, CFD | __________________ |
+| Trading session, hours | __________________ |
+| Broker or exchange | __________________ |
 
 ## 2) My timeframes
 
 | Timeframe | Purpose |
 |---|---|
-| Higher timeframe (HTF) | Trend / context / key levels: __________ |
-| Entry timeframe | Setup / trigger: __________ |
-| Lower timeframe (optional) | Fine-tuning: __________ |
+| Higher timeframe | Trend, context, key levels: __________ |
+| Entry timeframe | Setup and trigger: __________ |
+| Lower timeframe, optional | Fine-tuning: __________ |
 
 Use the higher timeframe for context and the entry timeframe for execution. Do not let a lower-timeframe signal override higher-timeframe context.
 
@@ -30,7 +30,7 @@ Use the higher timeframe for context and the entry timeframe for execution. Do n
 | Required market context | __________________ |
 | Entry trigger | __________________ |
 | Confirmation | Break → retest → confirming candle |
-| Invalidation / stop | __________________ |
+| Invalidation or stop | __________________ |
 | Target method | Next level / measured move / R-multiple |
 | Minimum R:R after costs | ____ |
 | No-trade filters | __________________ |
@@ -53,7 +53,7 @@ Use the [Setup Grading Rubric](setup-grading-rubric.md): **A+ only**.
 ## 5) My execution rules
 
 - Entry order type: market / limit / stop-limit: __________
-- Stop order type: hard stop / alert + manual: __________
+- Stop order type: hard stop / alert plus manual: __________
 - News check before entry: yes / no
 - Maximum spread allowed: __________
 - Partial-profit rule: __________
@@ -63,22 +63,23 @@ Use the [Setup Grading Rubric](setup-grading-rubric.md): **A+ only**.
 
 ## 6) My behavior rules
 
-- [ ] Take only A+ setups
-- [ ] No first-break entries
-- [ ] No FOMO, revenge, or boredom trades
-- [ ] No trading after the daily loss limit
-- [ ] Pause after 2 consecutive losses
-- [ ] Journal every trade and no-trade decision
-- [ ] Review weekly
+- [ ] Take only A+ setups.
+- [ ] No first-break entries.
+- [ ] No FOMO, revenge, or boredom trades.
+- [ ] No trading after the daily loss limit.
+- [ ] Pause after 2 consecutive losses.
+- [ ] Journal every trade and no-trade decision.
+- [ ] Review weekly.
 
 ## 7) My review loop
 
 - Daily checklist: [Pre-Market & Post-Trade Checklists](pre-post-checklists.md)
 - Weekly template: [Weekly Review Template](weekly-review.md)
+- Monthly template: [Monthly Review Template](monthly-review.md)
 - Mistake tracking: [Mistake Dictionary](mistake-dictionary.md)
 - Quick reminder: [Cheat Sheet](cheat-sheet.md)
 
-## 8) My quick card (printable)
+## 8) My quick card, printable
 
 ```text
 Market: ______  TF: HTF ____ / Entry ____

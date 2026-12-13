@@ -2,7 +2,14 @@
 
 ![Trading mantra](img/trading-mantra.png)
 
-Short sayings traders use as reminders, not as rules to follow blindly. A saying can be useful in one context and harmful in another. Always confirm with structure and risk control.
+Traders use short sayings as reminders. They are not rules to follow blindly. A saying can help in one context and hurt in another, so always return to structure, confirmation, and risk control.
+
+## How to use this chapter
+
+- Use a saying as a **prompt to check your plan**, not as an entry signal.
+- Translate each saying into a concrete rule you can measure.
+- If a saying conflicts with your written plan, follow the plan.
+- Treat popular sayings with care when they encourage prediction, ego, or oversized risk.
 
 ## Risk and survival
 
@@ -109,18 +116,12 @@ Short sayings traders use as reminders, not as rules to follow blindly. A saying
 | "Trend is your friend" | Check higher-timeframe trend before countertrend setups. |
 | "Size kills" | Risk a fixed percentage per trade and reduce size when the stop is wider. |
 
-## How to use these sayings
-
-- Use a saying as a **reminder**, then check the chart context.
-- If a saying conflicts with your plan, follow your **plan and risk rules**.
-- Prefer sayings that improve process: patience, risk control, and discipline.
-- Ignore sayings that encourage ego, prediction, or oversized bets.
-- Ask: "What would this look like in my checklist?"
-
 ## Notes
 
 - Sayings are reminders, not rules by themselves.
 - Test every idea against your own data and risk plan.
+- Prefer reminders that improve patience, risk control, and discipline.
+- Ignore reminders that encourage ego, prediction, or oversized bets.
 
 ---
 

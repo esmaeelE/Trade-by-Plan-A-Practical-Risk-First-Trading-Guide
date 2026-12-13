@@ -1,78 +1,78 @@
 # 30-Day Practice Plan
 
-Build execution skill with **one setup**, small risk, and measurable rules. This is a practice plan, not a profit promise.
+Thirty days is enough to build a habit, not to prove an edge. Keep the plan small: one setup, fixed risk, daily drills, and honest records.
 
 ## Non-negotiables
 
-- **One market / pair:** __________________
+- **One market or pair:** __________________
 - **One timeframe set:** HTF ______ / Entry TF ______
 - **One setup only:** __________________ (for example, Strategy 1 or a single pattern)
-- **Paper trade only** (micro size after Day 20 only if rules were followed consistently)
+- **Paper trade only** — micro size after Day 20 if rules were followed consistently
 - **Risk per trade:** 0.25%–0.5%, fixed
 - **Daily loss limit:** -2R or 2 losses, whichever comes first
-- **Max trades per day:** 1–2
+- **Maximum trades per day:** 1–2
 - **No setup / no confirmation / no acceptable R:R = no trade**
 
 ## What to record
 
 Record every trade and every no-trade decision:
 
-- Date/time, market, timeframe
+- Date, time, market, timeframe
 - Setup and context
-- Setup grade (A+ / B / No-trade)
+- Setup grade: A+, B, or No-trade
 - Entry, stop, target
-- Planned risk (R) and position size
+- Planned risk in R and position size
 - Result in net R after estimated costs
-- Followed plan? (Y/N)
-- Emotion (calm / FOMO / revenge / tired)
+- Followed plan? Yes / No
+- Emotion: calm, FOMO, revenge, or tired
 - Screenshot or chart link
-- Lesson / mistake tag
+- Lesson or mistake tag
 
 Use these tools: [Trade Plan Card](trade-plan-card.md), [Trading Plan & Journal](trading-plan-journal.md), [Setup Grading Rubric](setup-grading-rubric.md), [Setup Grading Examples](grading-examples.md), [Mistake Dictionary](mistake-dictionary.md), [My Playbook](my-playbook.md), and [Weekly Review Template](weekly-review.md).
 
 ## Weekly schedule
 
-### Week 1 (Days 1–7): Learn and mark
+### Week 1: Learn and mark
 
 - [ ] Day 1: Read [Quick Start](quick-start.md), [Risk Management](risk-management.md), and [How to Use This Book](how-to-use.md).
-- [ ] Day 2: Pick one setup and write its rules (entry, stop, target, invalidation).
-- [ ] Day 3: Mark 10 support/resistance zones on historical charts.
+- [ ] Day 2: Pick one setup and write its rules: entry, stop, target, invalidation.
+- [ ] Day 3: Mark 10 support and resistance zones on historical charts.
 - [ ] Day 4: Find 10 valid setup examples.
 - [ ] Day 5: Find 10 failed or fakeout examples.
 - [ ] Day 6: Write 5 paper trade plans without executing them. Use the full checklist.
-- [ ] Day 7: Review and define exactly what counts as a “valid setup”.
+- [ ] Day 7: Review and define exactly what counts as a valid setup.
 
-### Week 2 (Days 8–14): Paper trade with strict rules
+### Week 2: Paper trade with strict rules
 
-- [ ] Take only planned paper trades (target: 5–10 total).
+- [ ] Take only planned paper trades; aim for 5–10 total.
 - [ ] No first-break entries. Wait for break → retest → confirmation.
 - [ ] Journal every trade and every no-trade decision.
 - [ ] Day 14 review: rule adherence %, average R, most common mistake.
 
-### Week 3 (Days 15–21): Improve execution
+### Week 3: Improve execution
 
-- [ ] Continue paper trading the same setup (5–10 trades).
-- [ ] Focus on one fix only (for example, stop chasing or better stop placement).
+- [ ] Continue paper trading the same setup; aim for 5–10 trades.
+- [ ] Focus on one fix only, such as stop chasing or better stop placement.
 - [ ] Add a net-cost estimate to each trade.
 - [ ] Day 21 review: did the one fix improve results or process?
 
-### Week 4 (Days 22–30): Test consistency
+### Week 4: Test consistency
 
 - [ ] Complete 20–30 total paper trades, or as many valid setups appear.
 - [ ] Do not switch strategies.
-- [ ] Calculate win rate, average win/loss R, expectancy, max drawdown, and rule adherence.
+- [ ] Calculate win rate, average win and loss R, expectancy, max drawdown, and rule adherence.
 - [ ] Day 30 decision: continue paper trading, adjust rules, or extend the paper phase.
 
-## Scorecard (end of 30 days)
+## Scorecard
 
 | Metric | Target | Actual |
 |---|---|---|
-| Total trades | 20–30 (or valid sample) |  |
+| Total trades | 20–30, or valid sample |  |
 | Rule adherence | ≥ 90% |  |
 | Max risk respected | 100% |  |
 | Daily loss limit respected | 100% |  |
-| Average loss (net R) | near -1R |  |
-| Expectancy (net R) | recorded (positive or negative) |  |
+| Average loss, net R | near -1R |  |
+| Expectancy, net R | recorded, positive or negative |  |
 | Max drawdown | survivable |  |
 | Biggest repeated mistake | identified |  |
 
@@ -88,7 +88,7 @@ Use these tools: [Trade Plan Card](trade-plan-card.md), [Trading Plan & Journal]
 
 - Did I trade one setup consistently?
 - Did I follow my stop and size rules?
-- Were my losses controlled (near -1R)?
+- Were my losses controlled, near -1R?
 - Did I avoid no-setup trades?
 - What is the one rule to improve next month?
 
