@@ -50,7 +50,7 @@ For the stated **personal-use** purpose, rights/provenance is documented but not
 ### Key metrics
 
 - Markdown source files (`src/`): **96**
-- Total Markdown lines (`src/`): **8,389**
+- Total Markdown lines (`src/`): **8,502**
 - SUMMARY-linked content pages: **95**, all resolving
 - Image files (`src/img/`): **202**
 - Script files (`scripts/`): **3**

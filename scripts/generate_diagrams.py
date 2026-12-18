@@ -211,6 +211,36 @@ def gen_capital_protection():
          ['Survive losing streaks.','Small risk per trade.','No revenge trades.','Protect mental capital too.'],
          'A trader with capital can trade tomorrow.')
 
+def gen_security_layers():
+    fig, ax = new_ax(11.2, 5.6)
+    ax.text(5.6, 5.25, 'Account Security: Defense in Depth', ha='center',
+            fontsize=18, fontweight='bold', color=INK)
+    layers = [
+        ('Device & network', 'Clean device, updated software, no public Wi-Fi or screen sharing', '#EAF2EF', BLUE),
+        ('Account login', 'Unique password, TOTP or hardware 2FA, login alerts, recovery codes offline', '#E4EFEB', TEAL),
+        ('Platform permissions', 'API keys without withdrawal rights, IP allowlist, withdrawal allowlist', '#DCEBE6', '#2E6B5A'),
+        ('Custody', 'Only working capital on the venue; the rest in your own cold wallet', '#CFE4DD', '#245A4D'),
+    ]
+    y = 4.65
+    for name, detail, fill, edge in layers:
+        ax.add_patch(FancyBboxPatch((0.7, y-0.66), 9.8, 0.66,
+                                    boxstyle='round,pad=0.02,rounding_size=0.1',
+                                    facecolor=fill, edgecolor=edge, linewidth=1.4))
+        ax.text(1.05, y-0.33, name, ha='left', va='center', fontsize=11.5,
+                fontweight='bold', color=INK)
+        ax.text(4.05, y-0.33, detail, ha='left', va='center', fontsize=9.5, color='#2F3F3B')
+        y -= 0.86
+    ax.annotate('', xy=(5.6, 1.02), xytext=(5.6, 1.36),
+                arrowprops=dict(arrowstyle='-|>', lw=2, color=LINE))
+    ax.add_patch(FancyBboxPatch((3.2, 0.42), 4.8, 0.6,
+                                boxstyle='round,pad=0.02,rounding_size=0.1',
+                                facecolor='#F6E7D4', edgecolor=AMBER, linewidth=1.6))
+    ax.text(5.6, 0.72, 'Your capital', ha='center', va='center', fontsize=13,
+            fontweight='bold', color=INK)
+    ax.text(5.6, 0.12, 'Each layer fails on its own; the inner layers still protect the funds.',
+            ha='center', fontsize=9.5, color=MUTED, style='italic')
+    save(fig, 'security-layers.png')
+
 def gen_simple_trade_plan():
     card('simple-trade-plan.png','Simple Trade Plan',
          ['Context/Setup','Entry trigger','Stop loss (سفارش محافظ)','Target(s)','Position size & risk'],
@@ -387,6 +417,7 @@ SPECIFIC = {
     'risk-based-sizing.png': gen_risk_based_sizing,
     'position-sizing.png': gen_position_sizing,
     'capital-protection.png': gen_capital_protection,
+    'security-layers.png': gen_security_layers,
     'simple-trade-plan.png': gen_simple_trade_plan,
     'case-win.png': gen_case_win,
     'case-loss.png': gen_case_loss,
