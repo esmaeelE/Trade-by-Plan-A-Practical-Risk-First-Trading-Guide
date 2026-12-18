@@ -10,6 +10,8 @@ Backtesting checks whether a setup has an edge before risking real money.
 4. **Record every trade**, including wins, losses, and rule breaks.
 5. **Measure results** after a meaningful sample, such as 30–50+ trades.
 
+![Backtesting flow: define rules, collect sample, measure, pass or fail](img/backtesting-basics.png)
+
 ## Metrics
 
 - **Win rate:** how often trades win.

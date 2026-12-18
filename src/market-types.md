@@ -2,6 +2,8 @@
 
 The same asset can be traded through different products, and each product carries different risks.
 
+![Spot, perpetuals, futures, and options compared at a glance](img/market-types.png)
+
 ## Spot market
 
 **What it is:** you buy or sell the actual asset, such as BTC, ETH, or a stock.

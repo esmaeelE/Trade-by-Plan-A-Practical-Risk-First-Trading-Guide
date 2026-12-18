@@ -8,6 +8,7 @@ A routine reduces emotional decisions. Treat trading like a process, not a serie
 
 ### Before the session
 
+- Scan only the markets on your [Watchlist & Scanning Routine](watchlist-scanning.md).
 - Check the calendar for major news and high-impact events.
 - Mark the higher-timeframe trend and key support and resistance levels.
 - Define scenarios: "If X happens, I do Y."
@@ -60,4 +61,4 @@ Use [Pre-Market & Post-Trade Checklists](pre-post-checklists.md) to run this rou
 
 ---
 
-Next: [Pre-Market & Post-Trade Checklists](pre-post-checklists.md)
+Next: [Watchlist & Scanning Routine](watchlist-scanning.md)

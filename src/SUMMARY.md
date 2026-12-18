@@ -22,6 +22,7 @@
   - [Discipline and Making Money](discipline-and-profit.md)
   - [When Not to Trade](when-not-to-trade.md)
   - [Trading Routine](trading-routine.md)
+  - [Watchlist & Scanning Routine](watchlist-scanning.md)
   - [Pre-Market & Post-Trade Checklists](pre-post-checklists.md)
   - [Setup Grading Rubric (A+/B/No-Trade)](setup-grading-rubric.md)
   - [Setup Grading Examples](grading-examples.md)

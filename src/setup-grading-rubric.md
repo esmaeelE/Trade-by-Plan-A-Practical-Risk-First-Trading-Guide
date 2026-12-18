@@ -8,6 +8,8 @@ Grade a setup before entry. This prevents "almost good" trades.
 - **B** — watch or paper trade only.
 - **No-trade** — skip it.
 
+![Grade the setup before entry: A+ take, B watch, no-trade skip](img/setup-grading-gate.png)
+
 ## Scoring rubric (0–2 each)
 
 | Category | 0 (bad) | 1 (okay) | 2 (strong) |

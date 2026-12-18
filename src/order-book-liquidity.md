@@ -13,6 +13,8 @@ The order book lists resting buy and sell orders:
 
 The gap between the best bid and best ask is the **spread**.
 
+![Order book ladder showing bids, asks, and the spread between them](img/order-book-liquidity.png)
+
 ## Spread
 
 **Spread = ask − bid**

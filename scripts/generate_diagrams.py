@@ -93,21 +93,22 @@ def line_chart(name, title=None, xs=None, ys=None, hlines=None, points=None, foo
 def flow(name, title=None, steps=None, footer=None):
     title = title or title_from_name(name)
     steps = steps or ['Plan', 'Execute', 'Review']
-    fig, ax = new_ax(11.2, 4.4)
-    ax.text(5.6, 4.0, title, ha='center', fontsize=18, fontweight='bold', color=INK)
+    fig, ax = new_ax(11.2, 3.6)
+    ax.set_ylim(0.4, 3.6)
+    ax.text(5.6, 3.25, title, ha='center', fontsize=18, fontweight='bold', color=INK)
     n = len(steps)
     w = min(1.8, (10.2 - 0.3*(n-1)) / n)
     total = n*w + (n-1)*0.3
     x0 = (11.2-total)/2
     for i, s in enumerate(steps):
         x = x0 + i*(w+0.3)
-        ax.add_patch(FancyBboxPatch((x,1.5), w, 1.0, boxstyle='round,pad=0.02,rounding_size=0.1',
+        ax.add_patch(FancyBboxPatch((x,1.6), w, 1.0, boxstyle='round,pad=0.02,rounding_size=0.1',
                                      facecolor='#DCEBE6', edgecolor='#2E6B5A'))
-        ax.text(x+w/2, 2.0, s, ha='center', va='center', fontsize=10, fontweight='bold', color=INK)
+        ax.text(x+w/2, 2.1, s, ha='center', va='center', fontsize=10, fontweight='bold', color=INK)
         if i < n-1:
-            ax.annotate('', xy=(x+w+0.28,2.0), xytext=(x+w+0.02,2.0), arrowprops=dict(arrowstyle='->', lw=1.5, color='#6A8F86'))
+            ax.annotate('', xy=(x+w+0.28,2.1), xytext=(x+w+0.02,2.1), arrowprops=dict(arrowstyle='->', lw=1.5, color='#6A8F86'))
     if footer:
-        ax.text(5.6, 0.45, footer, ha='center', fontsize=9.5, color=MUTED, style='italic')
+        ax.text(5.6, 0.75, footer, ha='center', fontsize=9.5, color=MUTED, style='italic')
     save(fig, name)
 
 # --- specific/high-value diagrams ---
@@ -269,35 +270,188 @@ def gen_correlated_risk():
             ha='center', fontsize=9.5, color=MUTED, style='italic')
     save(fig, 'correlated-risk.png')
 
+def gen_costs_and_pnl():
+    fig, ax = plt.subplots(figsize=(10.8, 5.2), dpi=160)
+    fig.patch.set_facecolor(BG); ax.set_facecolor(BG)
+    fig.subplots_adjust(bottom=0.24)
+    groups = ['Win: target hit', 'Loss: stop hit']
+    gross = [2.0, -1.0]
+    net = [1.4, -1.4]
+    x = np.arange(len(groups)); w = 0.34
+    ax.bar(x - w/2, gross, w, color=TEAL, edgecolor='#2E6B5A', label='Chart result (gross)')
+    ax.bar(x + w/2, net, w, color=AMBER, edgecolor='#B0651F', label='After costs (net)')
+    ax.axhline(0, color='#888', lw=1)
+    for xi, v in zip(x - w/2, gross):
+        ax.text(xi, v + (0.10 if v > 0 else -0.24), f'{v:+.1f}R', ha='center',
+                fontsize=11.5, fontweight='bold', color=INK)
+    for xi, v in zip(x + w/2, net):
+        ax.text(xi, v + (0.10 if v > 0 else -0.24), f'{v:+.1f}R', ha='center',
+                fontsize=11.5, fontweight='bold', color='#8A4B12')
+    ax.set_xticks(x); ax.set_xticklabels(groups, fontsize=12.5, color=INK)
+    ax.set_ylabel('Result in R', fontsize=11, color=INK)
+    ax.set_ylim(-2.1, 2.7)
+    ax.set_title('Costs turn gross into net', fontsize=17, fontweight='bold', color=INK, pad=16)
+    ax.legend(fontsize=10, frameon=False, loc='upper right')
+    ax.spines['top'].set_visible(False); ax.spines['right'].set_visible(False)
+    ax.spines['left'].set_color('#BBB'); ax.spines['bottom'].set_color('#BBB')
+    ax.tick_params(colors=MUTED)
+    ax.grid(axis='y', color='#E3E0D8', lw=0.8); ax.set_axisbelow(True)
+    fig.text(0.5, 0.045, 'Fees, spread, and slippage cut winners and widen losses.',
+             ha='center', fontsize=9.5, color=MUTED, style='italic')
+    save(fig, 'costs-and-pnl.png')
+
+def gen_order_book():
+    fig, ax = new_ax(11.2, 5.6)
+    ax.text(5.6, 5.15, 'Order Book: Bid, Ask, and Spread', ha='center',
+            fontsize=18, fontweight='bold', color=INK)
+    ax.text(2.7, 4.6, 'BIDS (buy orders)', ha='center', fontsize=11.5,
+            fontweight='bold', color='#2E6B5A')
+    ax.text(8.5, 4.6, 'ASKS (sell orders)', ha='center', fontsize=11.5,
+            fontweight='bold', color='#C96B5C')
+    asks = [(100.03, 35), (100.02, 45), (100.01, 60)]
+    bids = [(99.99, 50), (99.98, 40), (99.97, 30)]
+    ys = [4.2, 3.6, 3.05]
+    scale = 3.0 / 60.0
+    for (price, size), y in zip(asks, ys):
+        ax.add_patch(Rectangle((5.9, y - 0.2), size * scale, 0.4,
+                               facecolor='#F3DCD6', edgecolor='#C96B5C', linewidth=1.2))
+        ax.text(5.75, y, f'{price:.2f}', ha='right', va='center', fontsize=11,
+                fontweight='bold', color='#A8503F')
+        ax.text(5.9 + size * scale / 2, y, str(size), ha='center', va='center',
+                fontsize=10, color='#A8503F')
+    for (price, size), y in zip(bids, [1.75, 1.15, 0.55]):
+        ax.add_patch(Rectangle((5.3 - size * scale, y - 0.2), size * scale, 0.4,
+                               facecolor='#DCEBE6', edgecolor='#2E6B5A', linewidth=1.2))
+        ax.text(5.45, y, f'{price:.2f}', ha='left', va='center', fontsize=11,
+                fontweight='bold', color='#2E6B5A')
+        ax.text(5.3 - size * scale / 2, y, str(size), ha='center', va='center',
+                fontsize=10, color='#2E6B5A')
+    ax.text(5.6, 2.62, 'spread 0.01', ha='center', fontsize=10.5,
+            fontweight='bold', color=INK)
+    ax.annotate('', xy=(5.3, 2.35), xytext=(5.9, 2.35),
+                arrowprops=dict(arrowstyle='<|-|>', lw=1.8, color=LINE))
+    ax.text(5.6, 0.1, 'Best bid is where your sell fills; best ask is where your buy fills. The gap is a cost.',
+            ha='center', fontsize=9.5, color=MUTED, style='italic')
+    save(fig, 'order-book-liquidity.png')
+
+def gen_market_types():
+    fig, ax = new_ax(11.2, 4.8)
+    ax.text(5.6, 4.4, 'Market Types at a Glance', ha='center',
+            fontsize=18, fontweight='bold', color=INK)
+    cards = [
+        ('Spot', ['Own the asset', 'No liquidation risk', 'Long or short'], '#E4EFEB', TEAL),
+        ('Perpetuals', ['No expiry date', 'Funding rate applies', 'Leverage can liquidate'], '#E7EFF2', BLUE),
+        ('Futures', ['Fixed expiry date', 'Settlement rules', 'Regulated venues'], '#F6E7D4', AMBER),
+        ('Options', ['Defined premium risk', 'Time decay costs you', 'Pricing is complex'], '#F3DCD6', RED),
+    ]
+    w, h, y0 = 2.3, 2.7, 1.1
+    for i, (name, lines, fill, edge) in enumerate(cards):
+        x = 0.25 + i * 2.8
+        ax.add_patch(FancyBboxPatch((x, y0), w, h, boxstyle='round,pad=0.02,rounding_size=0.12',
+                                    facecolor=fill, edgecolor=edge, linewidth=1.6))
+        ax.text(x + w/2, y0 + h - 0.42, name, ha='center', va='center',
+                fontsize=13, fontweight='bold', color=INK)
+        for j, line in enumerate(lines):
+            ax.text(x + w/2, y0 + h - 1.0 - j * 0.5, line, ha='center', va='center',
+                    fontsize=9.5, color='#2F3F3B')
+    ax.text(5.6, 0.5, 'Match the product to the risk you can survive, not to the leverage it offers.',
+            ha='center', fontsize=9.5, color=MUTED, style='italic')
+    save(fig, 'market-types.png')
+
+def gen_grading_gate():
+    fig, ax = new_ax(11.2, 4.6)
+    ax.text(5.6, 4.2, 'Before Entry: Grade the Setup', ha='center',
+            fontsize=18, fontweight='bold', color=INK)
+    ax.add_patch(FancyBboxPatch((0.4, 2.0), 2.9, 1.4, boxstyle='round,pad=0.02,rounding_size=0.12',
+                                facecolor='#EEF5F2', edgecolor=TEAL, linewidth=1.6))
+    ax.text(1.85, 3.0, 'Your setup', ha='center', va='center', fontsize=13,
+            fontweight='bold', color=INK)
+    ax.text(1.85, 2.5, 'graded against the rubric', ha='center', va='center',
+            fontsize=9.5, color=MUTED)
+    rows = [
+        ('A+', 'Take it, if risk rules allow', 3.35, '#DCEBE6', '#2E6B5A'),
+        ('B', 'Watch or paper trade only', 2.25, '#F6E7D4', '#C97A2B'),
+        ('No-trade', 'Skip it. Log it.', 1.15, '#F3DCD6', '#C96B5C'),
+    ]
+    for label, desc, y, fill, edge in rows:
+        ax.add_patch(FancyBboxPatch((4.9, y - 0.42), 5.9, 0.84,
+                                    boxstyle='round,pad=0.02,rounding_size=0.1',
+                                    facecolor=fill, edgecolor=edge, linewidth=1.5))
+        ax.text(5.2, y, label, ha='left', va='center', fontsize=12.5,
+                fontweight='bold', color=INK)
+        ax.text(6.6, y, desc, ha='left', va='center', fontsize=10.5, color='#2F3F3B')
+        ax.annotate('', xy=(4.85, y), xytext=(3.35, 2.7),
+                    arrowprops=dict(arrowstyle='-|>', lw=1.5, color='#6A8F86'))
+    ax.text(5.6, 0.42, 'Hard overrides — no stop, oversized risk, daily limit hit, major news — always mean no trade.',
+            ha='center', fontsize=9.5, color=MUTED, style='italic')
+    save(fig, 'setup-grading-gate.png')
+
+def gen_getting_started_loop():
+    fig, ax = new_ax(11.2, 4.3)
+    ax.set_ylim(0.6, 4.3)
+    ax.text(5.6, 4.0, 'The Getting-Started Loop', ha='center',
+            fontsize=18, fontweight='bold', color=INK)
+    steps = [
+        ('Quick Start', 'Set up in 30 min', '#E4EFEB', TEAL),
+        ('30-Day Plan', 'Practice one setup', '#DCEBE6', '#2E6B5A'),
+        ('50 Trades', 'Measure yourself', '#F6E7D4', AMBER),
+        ('My Playbook', 'Write your rules', '#E7EFF2', BLUE),
+    ]
+    w, h, y0 = 2.3, 1.5, 2.15
+    xs = [0.25 + i * 2.8 for i in range(4)]
+    for x, (name, sub, fill, edge) in zip(xs, steps):
+        ax.add_patch(FancyBboxPatch((x, y0), w, h, boxstyle='round,pad=0.02,rounding_size=0.12',
+                                    facecolor=fill, edgecolor=edge, linewidth=1.6))
+        ax.text(x + w/2, y0 + 0.95, name, ha='center', va='center',
+                fontsize=12.5, fontweight='bold', color=INK)
+        ax.text(x + w/2, y0 + 0.45, sub, ha='center', va='center',
+                fontsize=9.5, color=MUTED)
+    for i in range(3):
+        ax.annotate('', xy=(xs[i+1] - 0.06, y0 + h/2), xytext=(xs[i] + w + 0.06, y0 + h/2),
+                    arrowprops=dict(arrowstyle='-|>', lw=1.8, color=LINE))
+    ax.plot([xs[3] + w/2, xs[3] + w/2], [y0, 1.4], color=LINE, lw=1.8)
+    ax.plot([xs[3] + w/2, xs[0] + w/2], [1.4, 1.4], color=LINE, lw=1.8)
+    ax.annotate('', xy=(xs[0] + w/2, y0 - 0.04), xytext=(xs[0] + w/2, 1.4),
+                arrowprops=dict(arrowstyle='-|>', lw=1.8, color=LINE))
+    ax.text(5.6, 1.0, 'Revise one rule, then repeat.', ha='center', fontsize=11,
+            color=MUTED, style='italic')
+    save(fig, 'getting-started-loop.png')
+
+def gen_backtest_flow():
+    flow('backtesting-basics.png', 'Backtesting: From Rules to Evidence',
+         ['Define rules', 'Collect sample', 'Measure', 'Pass or fail'],
+         'A backtest measures your rules, not your hopes.')
+
+def gen_review_bands():
+    fig, ax = new_ax(11.2, 3.8)
+    ax.set_xlim(-0.3, 16.3); ax.set_ylim(0.9, 3.8)
+    ax.text(8, 3.5, 'Scoring Your Execution (max 16)', ha='center',
+            fontsize=18, fontweight='bold', color=INK)
+    bands = [
+        (0.0, 9.5, '0–9   C', '#F3DCD6', '#C96B5C', 'Do not repeat it'),
+        (9.8, 13.6, '10–13   B', '#F6E7D4', '#C97A2B', 'Review weak points'),
+        (13.9, 16.0, '14–16   A', '#DCEBE6', '#2E6B5A', 'Repeat this process'),
+    ]
+    y0, h = 2.1, 0.85
+    ax.annotate('', xy=(16, y0 + h + 0.04), xytext=(0, y0 + h + 0.04),
+                arrowprops=dict(arrowstyle='<|-', lw=1.2, color='#BBB'))
+    for t in (0, 8, 16):
+        ax.text(t, y0 + h + 0.3, str(t), ha='center', va='center', fontsize=9.5, color=MUTED)
+    for x0, x1, label, fill, edge, desc in bands:
+        ax.add_patch(Rectangle((x0, y0), x1 - x0, h, facecolor=fill,
+                               edgecolor=edge, linewidth=1.5))
+        ax.text((x0 + x1) / 2, y0 + h / 2, label, ha='center', va='center',
+                fontsize=13, fontweight='bold', color=INK)
+        ax.text((x0 + x1) / 2, y0 - 0.5, desc, ha='center', va='center',
+                fontsize=10, color='#2F3F3B')
+    ax.text(8, 1.1, 'Hard overrides — no stop, oversize, widened stop, revenge, no journal — force a C.',
+            ha='center', fontsize=9.5, color=MUTED, style='italic')
+    save(fig, 'trade-review-bands.png')
+
 def gen_simple_trade_plan():
     card('simple-trade-plan.png','Simple Trade Plan',
          ['Context/Setup','Entry trigger','Stop loss (سفارش محافظ)','Target(s)','Position size & risk'],
          'No plan, no trade.')
-
-def gen_case_win():
-    line_chart('case-win.png','Case Study 1: Win (Annotated Chart)',
-        xs=np.array([1,1.7,2.4,3.1,3.8,4.5,5.1,5.8,6.5,7.2,7.9,8.6,9.3]),
-        ys=np.array([1.1,1.9,1.3,2.1,1.4,2.7,2.2,2.25,2.8,3.3,3.7,4.0,4.1]),
-        hlines=[(2.2,'Resistance',BLUE,'--')],
-        points=[(5.1,2.7,'Breakout',AMBER),(5.8,2.25,'Retest',TEAL),(6.5,2.8,'Entry',TEAL)],
-        footer='Result: followed plan. Win depends on execution + context.')
-
-def gen_case_loss():
-    line_chart('case-loss.png','Case Study 2: Loss (Controlled)',
-        xs=np.array([1,1.7,2.4,3.1,3.8,4.5,5.2,5.9,6.6,7.3,8.0,8.7]),
-        ys=np.array([3.8,3.0,3.4,2.8,3.2,2.2,2.5,2.6,2.9,3.3,3.6,3.8]),
-        hlines=[(2.6,'Broken support',BLUE,'--'),(3.0,'Stop',RED,'--')],
-        points=[(4.5,2.2,'Breakdown',AMBER),(5.9,2.6,'Retest entry',RED),(6.8,3.0,'Stop hit (-1R)',RED)],
-        footer='Result: -1R. Valid setup can fail; risk control matters.')
-
-def gen_case_notrade():
-    line_chart('case-notrade.png','Case Study 3: No-Trade / Fakeout',
-        xs=np.array([1,1.7,2.4,3.1,3.8,4.5,5.2,5.9,6.6,7.3,8.0,8.7,9.4]),
-        ys=np.array([1.2,2.1,1.4,2.2,1.5,2.7,2.1,1.5,1.2,1.4,1.1,1.3,1.0]),
-        hlines=[(2.4,'Resistance',BLUE,'--')],
-        points=[(4.5,2.7,'Breakout wick',AMBER),(5.2,2.1,'Back inside (no confirm)',RED)],
-        note='No retest confirmation = NO TRADE',
-        footer='Result: 0R. Patience avoided a fakeout.')
 
 def gen_leverage_risk():
     fig, ax = plt.subplots(figsize=(10.8,4.8), dpi=160)
@@ -447,10 +601,14 @@ SPECIFIC = {
     'capital-protection.png': gen_capital_protection,
     'security-layers.png': gen_security_layers,
     'correlated-risk.png': gen_correlated_risk,
+    'costs-and-pnl.png': gen_costs_and_pnl,
+    'order-book-liquidity.png': gen_order_book,
+    'market-types.png': gen_market_types,
+    'setup-grading-gate.png': gen_grading_gate,
+    'getting-started-loop.png': gen_getting_started_loop,
+    'backtesting-basics.png': gen_backtest_flow,
+    'trade-review-bands.png': gen_review_bands,
     'simple-trade-plan.png': gen_simple_trade_plan,
-    'case-win.png': gen_case_win,
-    'case-loss.png': gen_case_loss,
-    'case-notrade.png': gen_case_notrade,
     'leverage-risk.png': gen_leverage_risk,
     'market-vs-limit.png': gen_market_vs_limit,
     'stop-hunt-sweep.png': gen_stop_hunt_sweep,

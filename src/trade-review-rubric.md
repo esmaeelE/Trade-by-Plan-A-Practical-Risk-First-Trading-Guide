@@ -10,6 +10,8 @@ Use this after the trade is closed. Judge what you knew and did at decision time
 - **B execution** — acceptable, but review the weak points.
 - **C execution** — do not repeat it. Find the fix.
 
+![Execution score bands: 14 to 16 is A, 10 to 13 is B, 0 to 9 is C](img/trade-review-bands.png)
+
 ## Scoring rubric, 0–2 each
 
 | Category | 0 (poor) | 1 (okay) | 2 (strong) |

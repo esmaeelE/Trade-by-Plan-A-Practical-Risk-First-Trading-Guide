@@ -49,17 +49,17 @@ For the stated **personal-use** purpose, rights/provenance is documented but not
 
 ### Key metrics
 
-- Markdown source files (`src/`): **96**
-- Total Markdown lines (`src/`): **8,595**
-- SUMMARY-linked content pages: **95**, all resolving
-- Image files (`src/img/`): **204**
+- Markdown source files (`src/`): **97**
+- Total Markdown lines (`src/`): **8,941**
+- SUMMARY-linked content pages: **96**, all resolving
+- Image files (`src/img/`): **208**
 - Script files (`scripts/`): **3**
-- Generated book files (`book/`): **337**
-- Workspace size: `src/` ~**9.5M**, `book/` ~**15M**
-- `## Notes` sections: **94**
-- `## Review questions` sections: **30**
+- Generated book files (`book/`): **342**
+- Workspace size: `src/` ~**10M**, `book/` ~**15M**
+- `## Notes` sections: **95**
+- `## Review questions` sections: **32**
 - `## Avoid when` sections: **35**
-- `Next:` links: **94**, all content pages except `SUMMARY.md`
+- `Next:` links: **95**, all content pages except `SUMMARY.md`
 
 ### Structure
 
@@ -78,7 +78,7 @@ src/
   SUMMARY.md
   introduction.md, getting-started.md, monthly-review.md,
   trade-management.md, portfolio-risk.md, trade-review-rubric.md,
-  broker-security.md,
+  broker-security.md, watchlist-scanning.md,
   setup-grading-rubric.md, grading-examples.md, ...
   psychology/        # FOMO, health hazards, avoidance, mistakes, dictionary
   candlesticks/      # anatomy + bullish/bearish/bilateral
@@ -99,7 +99,7 @@ book/                # generated HTML output (gitignored)
 1. **Opening/onboarding** — Introduction, Getting Started (quick start, 30-day plan, 50-trade tracker, playbook), Broker Security.
 2. **Trading Basics** — chart reading, styles/timeframes, order book/liquidity, costs/PnL, leverage/margin, crypto notes, market types, order types, bots, how-to-use.
 3. **Technical Analysis Basics** — structure, timeframe, confirmation, Dow/Wyckoff.
-4. **Risk Management** — survival, rules, discipline, no-trade conditions, routine, checklists, grading, sizing, calculator, backtesting, journal, weekly/monthly review, trade review rubric.
+4. **Risk Management** — survival, rules, discipline, no-trade conditions, routine, watchlist and scanning, checklists, grading, sizing, calculator, backtesting, journal, weekly/monthly review, trade review rubric, trade management, portfolio risk.
 5. **Psychology** — FOMO, health hazards, avoidance, common mistakes, mistake dictionary.
 6. **Candlestick Patterns** — anatomy and bullish/bearish/bilateral.
 7. **Trading Strategies** — terms, walkthrough, examples, case studies, 7 setups.
@@ -177,11 +177,11 @@ No repository or site URL is configured; optional for sharing.
 
 | Check | Result |
 |---|---|
-| SUMMARY links | 95 links, 0 missing |
+| SUMMARY links | 96 links, 0 missing |
 | Local image refs | 0 missing |
 | Local markdown links | 0 broken |
 | Next-link order vs SUMMARY | 0 mismatches |
-| Next links | 94 content pages, all present |
+| Next links | 95 content pages, all present |
 | Style scan | 0 hits for the checked filler/abbreviation patterns |
 | `mdbook build` | Passes |
 | Git working tree | Clean |

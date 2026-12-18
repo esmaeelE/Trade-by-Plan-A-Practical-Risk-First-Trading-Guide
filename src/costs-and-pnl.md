@@ -2,6 +2,8 @@
 
 You can read the direction correctly and still lose money after costs.
 
+![Costs turn a gross chart result into a smaller net result](img/costs-and-pnl.png)
+
 ## Trading costs
 
 | Cost | What it is | Why it matters |

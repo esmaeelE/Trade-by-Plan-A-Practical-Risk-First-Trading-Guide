@@ -11,7 +11,7 @@ Computers can improve speed, consistency, and research, but automation does not 
 Use tools to support, not replace, your process:
 
 - **Charting and alerts:** mark levels and get notified instead of staring at charts.
-- **Screeners:** filter markets for setups and volatility.
+- **Screeners:** filter markets for setups and volatility. Use them to build a list, then grade it by hand; see [Watchlist & Scanning Routine](watchlist-scanning.md).
 - **Journals and spreadsheets:** track R, expectancy, drawdown, and mistakes.
 - **Risk calculators:** calculate position size, maximum loss, and leverage impact.
 - **Backtesting tools:** test rules on historical data.
