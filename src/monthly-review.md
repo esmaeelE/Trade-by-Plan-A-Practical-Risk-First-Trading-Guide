@@ -14,7 +14,7 @@ Use this once a month after your weekly reviews. The goal is to see whether your
 
 ## 2) Metrics
 
-Pull these numbers from your [Weekly Review Template](weekly-review.md) and [First 50 Trades Tracker](trade-tracker-50.md).
+Pull these numbers from your [Weekly Review Template](weekly-review.md) and [First 50 Trades Tracker](getting-started.md#first-50-trades-tracker).
 
 | Metric | This month | Last month | Target | Note |
 |---|---:|---:|---:|---|
@@ -47,7 +47,7 @@ Pull these numbers from your [Weekly Review Template](weekly-review.md) and [Fir
 - Trigger: __________________
 - Replacement rule: __________________
 - How I will measure it: __________________
-- Where I will write it: [My Playbook](my-playbook.md).
+- Where I will write it: [My Playbook](getting-started.md#my-playbook).
 
 ## 5) Setup decision
 

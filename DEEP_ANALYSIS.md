@@ -2,7 +2,7 @@
 
 ## Scope / method
 
-Static analysis of the current working tree in `/home/esmaeel/dev/github/a_finance/book_yellow`. The directory is a **git repository**, clean at the time of this pass, with latest commit `1518e19`.
+Static analysis of the current working tree in `/home/esmaeel/dev/github/a_finance/book_yellow`. The directory is a **git repository**, clean at the time of this pass.
 
 Evidence gathered from:
 
@@ -41,7 +41,7 @@ For the stated **personal-use** purpose, rights/provenance is documented but not
 | Purpose | Trading education: market basics, execution, risk, psychology, candlesticks, strategies, chart patterns |
 | Positioning | Educational, not financial advice or a signal service |
 | Entry points | `README.md`, `src/introduction.md`, `src/SUMMARY.md`, `src/book-map.md` |
-| Git state | Clean working tree; latest commit `1518e19` |
+| Git state | Clean working tree |
 
 ---
 
@@ -49,17 +49,17 @@ For the stated **personal-use** purpose, rights/provenance is documented but not
 
 ### Key metrics
 
-- Markdown source files (`src/`): **98**
-- Total Markdown lines (`src/`): **8,239**
-- SUMMARY-linked content pages: **97**, all resolving
+- Markdown source files (`src/`): **96**
+- Total Markdown lines (`src/`): **8,389**
+- SUMMARY-linked content pages: **95**, all resolving
 - Image files (`src/img/`): **202**
 - Script files (`scripts/`): **3**
 - Generated book files (`book/`): **337**
 - Workspace size: `src/` ~**9.5M**, `book/` ~**15M**
-- `## Notes` sections: **96**
+- `## Notes` sections: **94**
 - `## Review questions` sections: **29**
 - `## Avoid when` sections: **35**
-- `Next:` links: **96**, all content pages except `SUMMARY.md`
+- `Next:` links: **94**, all content pages except `SUMMARY.md`
 
 ### Structure
 
@@ -76,9 +76,8 @@ scripts/
   README.md
 src/
   SUMMARY.md
-  introduction.md, book-map.md, quick-start.md, practice-plan-30-days.md,
-  trade-tracker-50.md, monthly-review.md, trade-review-rubric.md,
-  my-playbook.md, broker-security.md,
+  introduction.md, book-map.md, getting-started.md, monthly-review.md,
+  trade-management.md, trade-review-rubric.md, broker-security.md,
   setup-grading-rubric.md, grading-examples.md, ...
   psychology/        # FOMO, health hazards, avoidance, mistakes, dictionary
   candlesticks/      # anatomy + bullish/bearish/bilateral
@@ -177,11 +176,11 @@ No repository or site URL is configured; optional for sharing.
 
 | Check | Result |
 |---|---|
-| SUMMARY links | 97 links, 0 missing |
+| SUMMARY links | 95 links, 0 missing |
 | Local image refs | 0 missing |
 | Local markdown links | 0 broken |
 | Next-link order vs SUMMARY | 0 mismatches |
-| Next links | 96 content pages, all present |
+| Next links | 94 content pages, all present |
 | Style scan | 0 hits for the checked filler/abbreviation patterns |
 | `mdbook build` | Passes |
 | Git working tree | Clean |

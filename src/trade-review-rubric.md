@@ -97,4 +97,4 @@ Do not use the rubric to punish yourself. Use it to find one fix.
 
 ---
 
-Next: [Psychology](psychology/README.md)
+Next: [Trade Management & Exit Rules](trade-management.md)

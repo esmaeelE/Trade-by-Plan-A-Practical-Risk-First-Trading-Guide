@@ -102,6 +102,7 @@ Fill this in before clicking:
 - **IF** R:R is poor after costs, **THEN** no trade.
 - **IF** the daily limit is hit, **THEN** stop for the day.
 - **IF** FOMO or revenge appears, **THEN** step away and journal.
+- **IF** price moves in my favor, **THEN** apply the written partial, breakeven, and trailing rules from [Trade Management & Exit Rules](trade-management.md).
 
 ## After trade
 
@@ -130,7 +131,7 @@ Costs reduce winners and enlarge losses. Track **net R**, not chart-only P/L.
 | [Trading Plan & Journal](trading-plan-journal.md) | Plan trades and record results. |
 | [Weekly Review Template](weekly-review.md) | Find one process fix each week. |
 | [Monthly Review Template](monthly-review.md) | Aggregate weeks and decide what to keep, adjust, or drop. |
-| [First 50 Trades Tracker](trade-tracker-50.md) | Build a meaningful sample. |
+| [First 50 Trades Tracker](getting-started.md#first-50-trades-tracker) | Build a meaningful sample. |
 
 Rule adherence % = trades that followed the plan ÷ total trades × 100.
 
@@ -143,6 +144,7 @@ Rule adherence % = trades that followed the plan ÷ total trades × 100.
 | Revenge trade | Daily loss limit; stop after 2–3 losses |
 | FOMO chase | Skip; a missed trade is 0R |
 | Oversize | Fixed % risk; size from stop distance |
+| Widened the stop | Stop fixed at invalidation; see [Trade Management & Exit Rules](trade-management.md) |
 | Overtrading | Maximum trades per day; A+ only |
 | Ignored costs | Include spread, fees, and slippage in net R |
 
@@ -151,7 +153,7 @@ Rule adherence % = trades that followed the plan ÷ total trades × 100.
 - Keep this page visible during sessions.
 - If emotions rise, return to the checklist.
 - Process first, P/L second.
-- Personalize these rules in [My Playbook](my-playbook.md).
+- Personalize these rules in [My Playbook](getting-started.md#my-playbook).
 
 ---
 

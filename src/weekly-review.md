@@ -66,7 +66,7 @@ Use this once per week after all sessions. The goal is not to judge yourself —
 - A small sample cannot prove an edge. Use weekly reviews to build a larger sample.
 - Fixing one repeated mistake is real progress.
 - Keep no-trade entries. They are part of the record.
-- For the larger sample, use the [First 50 Trades Tracker](trade-tracker-50.md).
+- For the larger sample, use the [First 50 Trades Tracker](getting-started.md#first-50-trades-tracker).
 
 ---
 

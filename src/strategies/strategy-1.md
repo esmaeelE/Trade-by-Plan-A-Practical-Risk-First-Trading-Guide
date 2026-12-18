@@ -32,6 +32,8 @@
 
 - If price moves in your favor, manage by plan using partial-profit or breakeven rules. Never widen the stop.
 
+For the full post-entry process, see [Trade Management & Exit Rules](../trade-management.md).
+
 ## Avoid when
 
 - There is no clear higher-timeframe context or alignment.

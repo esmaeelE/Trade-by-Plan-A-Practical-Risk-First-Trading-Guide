@@ -34,6 +34,8 @@
 
 - Avoid chasing fast moves. If there is no retest, require a clear lower-timeframe confirmation and smaller risk.
 
+For the full post-entry process, see [Trade Management & Exit Rules](../trade-management.md).
+
 ## Avoid when
 
 - There is no clear higher-timeframe context or alignment.

@@ -30,12 +30,12 @@ This is **not** a get-rich-quick guide, a signal service, or financial advice. I
 
 If you are new, follow this order:
 
-1. Skim the [Quick Start](quick-start.md) for the minimum path.
+1. Skim [Getting Started](getting-started.md) for the minimum path.
 2. Read [Trading Basics](trading-basics.md) for market basics, execution, and order types.
 3. Read [Technical Analysis Basics](technical-analysis.md) for structure, trend, and confirmation.
 4. Read [Risk Management](risk-management.md) before taking any setup.
-5. Follow the [30-Day Practice Plan](practice-plan-30-days.md) with one setup only.
-6. Put your rules in [My Playbook](my-playbook.md) and record every trade in the [Trading Plan & Journal](trading-plan-journal.md).
+5. Follow the [30-Day Practice Plan](getting-started.md#30-day-practice-plan) with one setup only.
+6. Put your rules in [My Playbook](getting-started.md#my-playbook) and record every trade in the [Trading Plan & Journal](trading-plan-journal.md).
 
 ## Why this order
 
@@ -62,10 +62,7 @@ Markets and execution come first. Risk comes before entries. Psychology and revi
 **Start here**
 
 - [Book Map](book-map.md)
-- [Quick Start](quick-start.md)
-- [30-Day Practice Plan](practice-plan-30-days.md)
-- [First 50 Trades Tracker](trade-tracker-50.md)
-- [My Playbook](my-playbook.md)
+- [Getting Started](getting-started.md) — quick start path, 30-day plan, 50-trade tracker, and playbook
 - [Setup Grading Rubric](setup-grading-rubric.md) and [Setup Grading Examples](grading-examples.md)
 - [Pre-Market & Post-Trade Checklists](pre-post-checklists.md)
 - [Broker & Exchange Security Checklist](broker-security.md)

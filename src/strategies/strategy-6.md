@@ -32,6 +32,8 @@
 
 - Ranges can fake out both sides. Wait for a close outside the range plus a retest.
 
+For the full post-entry process, see [Trade Management & Exit Rules](../trade-management.md).
+
 ## Avoid when
 
 - There is no clear higher-timeframe context or alignment.

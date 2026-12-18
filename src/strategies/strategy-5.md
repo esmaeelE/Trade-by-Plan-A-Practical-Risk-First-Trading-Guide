@@ -30,6 +30,8 @@
 
 - This setup works best when aligned with a higher-timeframe downtrend. Avoid selling directly into major support.
 
+For the full post-entry process, see [Trade Management & Exit Rules](../trade-management.md).
+
 ## Avoid when
 
 - There is no clear higher-timeframe context or alignment.

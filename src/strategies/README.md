@@ -29,7 +29,7 @@ Each strategy page follows the same structure:
 
 A strategy is not a prediction. It is a scenario with rules. If the setup appears, confirm it, define risk, and execute. If it fails, exit. If it never confirms, do nothing.
 
-Pair this chapter with [Risk Management](../risk-management.md) and the [Trading Plan & Journal](../trading-plan-journal.md). Study failures too: see [Pattern Failure Examples](../patterns/failure-examples.md).
+Pair this chapter with [Risk Management](../risk-management.md), [Trade Management & Exit Rules](../trade-management.md), and the [Trading Plan & Journal](../trading-plan-journal.md). Study failures too: see [Pattern Failure Examples](../patterns/failure-examples.md).
 
 > **Educational only.** Practice these setups on paper or replay first. No setup, no confirmation, or no acceptable risk means no trade.
 

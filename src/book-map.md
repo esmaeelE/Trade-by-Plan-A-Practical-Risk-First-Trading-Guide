@@ -23,10 +23,7 @@ Turn reading into repeatable behavior.
 
 | Tool | Purpose |
 |---|---|
-| [Quick Start](quick-start.md) | Set up a safe process in 30 minutes. |
-| [30-Day Practice Plan](practice-plan-30-days.md) | One setup, small risk, daily drills. |
-| [First 50 Trades Tracker](trade-tracker-50.md) | Build a meaningful sample. |
-| [My Playbook](my-playbook.md) | Write your personal rules. |
+| [Getting Started](getting-started.md) | Set up in 30 minutes, then run the 30-day plan, 50-trade tracker, and playbook. |
 | [Setup Grading Rubric](setup-grading-rubric.md) | Grade A+, B, or No-trade before entry. |
 | [Setup Grading Examples](grading-examples.md) | Calibrate the rubric. |
 | [Pre-Market & Post-Trade Checklists](pre-post-checklists.md) | Run a session consistently. |
@@ -43,6 +40,7 @@ Judge decisions and process, not only P/L.
 | [Weekly Review Template](weekly-review.md) | Find one process fix each week. |
 | [Monthly Review Template](monthly-review.md) | Aggregate weeks and decide what to keep, adjust, or drop. |
 | [Trade Review Rubric](trade-review-rubric.md) | Grade execution separately from P/L. |
+| [Trade Management & Exit Rules](trade-management.md) | Manage an open trade by written rules. |
 | [Mistake Dictionary](mistake-dictionary.md) | Replace repeated mistakes with rules. |
 | [Backtesting Basics](backtesting-basics.md) | Measure a setup before risking money. |
 | [Discipline and Making Money](discipline-and-profit.md) | Connect execution quality to results. |
@@ -85,4 +83,4 @@ Trend Basics → Support and Resistance → Chart Patterns → Pattern Failure E
 
 ---
 
-Next: [Quick Start](quick-start.md)
+Next: [Getting Started](getting-started.md)

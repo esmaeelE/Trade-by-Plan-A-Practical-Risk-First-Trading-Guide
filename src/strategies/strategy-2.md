@@ -33,6 +33,8 @@
 
 - Take partial profits at logical resistance if volatility is high. Keep risk controlled.
 
+For the full post-entry process, see [Trade Management & Exit Rules](../trade-management.md).
+
 ## Avoid when
 
 - There is no clear higher-timeframe context or alignment.

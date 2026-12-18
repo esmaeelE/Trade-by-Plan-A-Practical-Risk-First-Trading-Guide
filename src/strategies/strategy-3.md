@@ -33,6 +33,8 @@
 
 - If price reclaims the broken level strongly, exit. The downside idea is weakened.
 
+For the full post-entry process, see [Trade Management & Exit Rules](../trade-management.md).
+
 ## Avoid when
 
 - There is no clear higher-timeframe context or alignment.

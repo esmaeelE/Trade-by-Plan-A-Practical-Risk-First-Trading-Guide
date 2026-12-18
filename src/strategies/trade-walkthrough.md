@@ -52,6 +52,7 @@ This walkthrough shows how to turn a chart pattern into a planned trade.
 - Exit if price invalidates the setup.
 - Take profit at the target by plan.
 - Take partials and move to breakeven only if the pre-written rule allows it.
+- Follow the full post-entry process in [Trade Management & Exit Rules](../trade-management.md).
 
 ### 7) Journal
 

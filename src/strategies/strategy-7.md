@@ -28,6 +28,8 @@
 
 - If the breakout fails and price closes back inside the flag, reduce or exit quickly.
 
+For the full post-entry process, see [Trade Management & Exit Rules](../trade-management.md).
+
 ## Avoid when
 
 - There is no clear higher-timeframe context or alignment.
