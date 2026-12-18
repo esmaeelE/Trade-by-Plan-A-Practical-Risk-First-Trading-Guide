@@ -50,7 +50,7 @@ This is a **content-first mdBook project**: an educational trading guide convert
 ### Key metrics
 
 - Markdown source files (`src/`): **98**
-- Total Markdown lines (`src/`): **8,230**
+- Total Markdown lines (`src/`): **8,239**
 - SUMMARY-linked content pages: **97**, all resolving
 - Image files (`src/img/`): **202**
 - Script files (`scripts/`): **3**
