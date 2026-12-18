@@ -21,6 +21,23 @@ The four tools form one loop. Each answers a different question.
 
 The loop is: **write the rules → practice them → measure them → revise one rule.** Skipping any step breaks the cycle. A playbook you never measure is a wish list; a tracker with no playbook has nothing to measure against.
 
+## What this chapter can and cannot do
+
+Read this first, so the numbers later do not surprise you.
+
+| Milestone | What it proves | What it does not prove |
+|---|---|---|
+| Finishing the Quick Start | You know the minimum rules and have a written plan | That you can apply them under pressure |
+| Day 30 of the plan | You have a repeatable daily routine | That your setup is profitable |
+| 50 recorded trades | Your rule adherence %, and whether losses sit near -1R | That the setup has an edge |
+| 100–150 trades | A usable expectancy estimate | That the next 100 will match the last 100 |
+| 300+ trades | A real edge, or the absence of one | That market conditions will stay the same |
+
+Two consequences:
+
+- **Do not judge the plan by profit at day 30.** Judge it by adherence, by losses near -1R, and by whether the routine survived a boring week.
+- **Do not change the plan at day 20 because it feels slow.** A plan that feels slow and produces records is working. A plan that feels exciting and produces screenshots is not.
+
 ## Quick Start (30 Minutes)
 
 Thirty minutes can set up a safe process. It cannot make you a trader. Use this path to learn the minimum rules, choose one setup, prepare your tools, and begin practice.
@@ -50,6 +67,8 @@ Do not memorize every pattern yet. Learn the rules that keep you in the game.
 
 Do not pick the setup with the best-looking example chart. Pick the one you can find, grade, and execute repeatedly.
 
+**The one-minute test.** Before you commit, say out loud: what the setup is, what invalidates it, where the stop goes, and what R:R you need. If any of the four needs a chart to answer, the setup is not yet yours.
+
 ### 3) Prepare your tools, 5 min
 
 - Print or fill in the [Trade Plan Card](trade-plan-card.md).
@@ -57,6 +76,7 @@ Do not pick the setup with the best-looking example chart. Pick the one you can 
 - Set up a [Trading Plan & Journal](trading-plan-journal.md) entry for every paper trade.
 - Use the [Setup Grading Rubric](setup-grading-rubric.md) and take only A+ setups.
 - Keep the [Pre-Market & Post-Trade Checklists](pre-post-checklists.md) visible.
+- Keep a [Watchlist](watchlist-scanning.md) of 3–8 markets so scanning stays short.
 
 ### 4) Practice, 10+ min daily
 
@@ -64,6 +84,19 @@ Do not pick the setup with the best-looking example chart. Pick the one you can 
 - Find 10 examples of break/retest/confirmation and 10 failed breakouts.
 - Study [Pattern Failure Examples](patterns/failure-examples.md).
 - Take **paper trades only** and record them, including fee and slippage assumptions.
+
+### Choosing your timeframe from the time you have
+
+Your timeframe should follow your calendar. A plan you cannot keep is not a plan.
+
+| Time you have daily | Context timeframe | Entry timeframe | What changes |
+|---|---|---|---|
+| 15 minutes | Daily | 4H | Few signals, wider stops, slow feedback |
+| 30–45 minutes | 4H | 1H | The default for most people, 3–10 signals a month |
+| 1–2 hours | 1H | 15m | More signals and more noise; grading must be stricter |
+| Most of the day | 1H | 5m | Needs full attention and tight spread control |
+
+Pick one row and write it in the playbook. Do not move rows during the 50-trade sample. A timeframe change resets the sample, because the same setup on a different timeframe is a different setup.
 
 ### Paper, replay, demo, or micro size?
 
@@ -140,6 +173,26 @@ Record every trade and every no-trade decision:
 
 Use these tools: [Trade Plan Card](trade-plan-card.md), [Trading Plan & Journal](trading-plan-journal.md), [Setup Grading Rubric](setup-grading-rubric.md), [Setup Grading Examples](grading-examples.md), [Mistake Dictionary](mistake-dictionary.md), [My Playbook](#my-playbook), and [Weekly Review Template](weekly-review.md).
 
+### What each journal field means
+
+An empty field teaches nothing, and a vague field teaches the wrong thing. Write these precisely.
+
+| Field | What to write | The common mistake |
+|---|---|---|
+| Date and time | Session start time in your timezone | Leaving it blank, so the chart cannot be found later |
+| Market and timeframe | One line each | Pasting the whole chart description |
+| Setup and context | The named setup, plus one line of context | "Price went up" is narration, not context |
+| Grade | A+, B, or No-trade from the rubric | Grading after the result is already known |
+| Entry, stop, target | Exact prices, written before the order | Filling them in afterward from memory |
+| Planned risk | R amount and money amount | Recording only the money amount |
+| Net R result | Result after fees and slippage | Recording the chart result as if it were the real one |
+| Followed plan | Yes or No, with no middle value | Writing "mostly" |
+| Emotion | One word: calm, FOMO, revenge, tired, bored | Leaving it blank on green days |
+| Mistake tag | A short repeatable label from the dictionary | Inventing a new tag every single time |
+| Lesson | One sentence, phrased as a rule | A paragraph of narration |
+
+The last two rows matter most. A mistake tag you reuse is a pattern you can count; a mistake tag you invent each time is a story you cannot compare.
+
 ### Weekly schedule
 
 #### Week 1: Learn and mark
@@ -181,6 +234,25 @@ Use these tools: [Trade Plan Card](trade-plan-card.md), [Trading Plan & Journal]
 
 **Exit criteria:** you have real numbers, not opinions, about your own behavior.
 
+### A worked day
+
+An example session using the filled playbook below: 08:00–12:00 window, BTC/USDT, 4H context, 1H entry.
+
+| Time | Action | Why it is done this way |
+|---|---|---|
+| 08:00 | Open only the watchlist. Check the calendar for news. | Scanning is scheduled, not on demand |
+| 08:05 | Read the 4H chart: trend, key levels, invalidation. | Context before patterns |
+| 08:12 | Refresh levels on three markets. Grade what is there. | Grades are comparable only when refreshed the same day |
+| 08:20 | Nothing grades A+. Log three no-trades. | A record is the output of a quiet session |
+| 08:25 | Set alerts at trigger and invalidation levels, then close the charts. | Alerts convert watching into a decision |
+| 10:14 | Alert fires. Re-open. Check break, retest, bullish close. | Confirmation is the rule, not the alert |
+| 10:16 | Write the plan card. Risk 0.5%. Stop below the retest low. | Plan before order |
+| 10:17 | Enter, place the hard stop, set the first target at 1R. | The stop exists before the position does |
+| 11:40 | Price reaches 1R. Move half to breakeven per the rule. | Management follows the written rule, not the mood |
+| 12:00 | Session ends. Screenshot, journal, grade the execution. | The record is made while memory is fresh |
+
+If the day had produced two losses, the daily loss limit would end the session at that point. That is the plan working, not the plan failing.
+
 ### When you fall behind
 
 | Situation | What to do |
@@ -211,6 +283,21 @@ Write the change you want in the [My Playbook](#my-playbook) change log, set a r
 | Max drawdown | survivable |  |
 | Biggest repeated mistake | identified |  |
 
+### The most common ways this plan fails
+
+Most failed practice months are one of these eight, and none of them is a reason to change strategy.
+
+| What you see | What it usually means | The fix |
+|---|---|---|
+| Trades with no plan written first | You are trading the chart, not the plan | Write the card before opening the order ticket |
+| Average loss larger than -1R | Stops are moving, or costs are missing | Hard stop at entry; add fees and spread to every row |
+| Only 3 trades in 30 days | The setup is too rare, or the filters are too strict | Check the frequency criterion; loosen one filter, never the rules |
+| 40 trades in 30 days | The max-trades rule is not being applied | Set a hard daily cap and stop when it is reached |
+| Adherence near 60% | The rulebook is too complex to follow | Cut it down to three rules you can recite from memory |
+| A green week with no journal | You are measuring mood, not process | Journal the winning days too; they hide the same mistakes |
+| The same mistake three times | A rule problem, not a willpower problem | Write a replacement rule in the change log |
+| Reviews skipped for a week | The review is scheduled too late | Move it to a fixed hour on a fixed day |
+
 ### If/then rules
 
 - **IF** the setup is unclear, **THEN** no trade.
@@ -239,6 +326,20 @@ Two different things get measured in a 50-trade sample, and they are not equally
 - **Your edge — unreliable at this size.** A 55% win rate over 50 trades has a margin of error of roughly ±13 percentage points. The true rate could be anywhere from about 42% to 68%. Fifty trades cannot separate a good setup from an average one.
 
 So use the sample to judge **discipline first, profitability second**. Treat any profit figure as information, not proof. See [Backtesting Basics](backtesting-basics.md) for how to widen the sample.
+
+### What sample size can tell you
+
+Know what each milestone can support before you act on it.
+
+| Trades | What the sample can support | What it cannot support |
+|---|---|---|
+| 10 | Whether you can execute the process at all | Any statement about win rate |
+| 20–30 | Whether losses sit near -1R; a first adherence figure | Any profitability claim |
+| 50 | A reliable adherence %, a first expectancy estimate | A decision to increase size |
+| 100–150 | A usable expectancy with moderate confidence | A confident forecast of the next 100 |
+| 300+ | Separating a real edge from a good run | That the next 300 will match the last 300 |
+
+The practical rule: **never change a rule on fewer than 20 trades where you followed that rule**, and never change two rules at once.
 
 ### Rules
 
@@ -294,6 +395,37 @@ Read the numbers in this order:
 3. **Expectancy after costs.** Positive is required before size increases.
 4. **Max drawdown.** If you could not live through it at this size, the size is wrong.
 
+### Streaks are normal
+
+Using the worked example above, 56% of trades lose. The chance of five losses in a row is `0.56⁵ ≈ 5.5%`, and inside 50 trades there are 46 places such a run can start. Expect **two or three runs of five straight losses** in a perfectly healthy sample.
+
+- A five-loss run at -1R each is **-5R**. At 0.5% risk that is a **-2.5%** drawdown: an ordinary week, not a broken system.
+- The correct response is the same size and the same rules, not a rule change.
+- Judge the sample on expectancy across the whole sample, never on the last five trades.
+
+| How it feels | What it usually is | What it is not |
+|---|---|---|
+| Five losses in a row | Expected about twice per 50 trades | Proof the setup failed |
+| A green week after a red week | Variance | A new strategy working |
+| A red week after a green week | Variance | A strategy dying |
+| Ten losses with rule breaks | Execution | Variance |
+
+A rule changed because of a streak throws away the evidence you were collecting.
+
+### What your equity curve should look like
+
+Plot cumulative net R after every trade. The shape tells you more than the total.
+
+| Shape | What it looks like | Reading |
+|---|---|---|
+| **Healthy** | Long grind up with regular small sawtooth dips | Small losses and occasional larger wins; the process is holding |
+| **Flat then up** | A long flat stretch, then a step up | Few A+ signals; a selective setup, which is fine |
+| **Smooth down** | Steady decline with no recovery | Rules are not being followed, or the setup has no edge |
+| **Steep up then crash** | Fast gain, then a sharp give-back | Oversized positions or one lucky run; expect regression |
+| **Teeth growing deeper** | Drawdowns get larger over time | Stops are drifting and the risk rule is breaking |
+
+A curve that rises smoothly with no dips is a warning, not a goal. It usually means losses are being hidden by moving stops or by not recording them.
+
 ### Every 10 trades
 
 - Did I follow the same setup rules?
@@ -329,6 +461,18 @@ Other outcomes:
 - **Unclear result:** gather another 50 trades before changing anything.
 - **Large drawdown at small size:** reduce size further before drawing conclusions.
 - **Consistent small wins with rule breaks:** the wins are not yet evidence; tighten adherence.
+
+### When the data says the setup is wrong
+
+If adherence is high and expectancy is still negative, the problem sits upstream of execution. Test these in order before changing the entry rule:
+
+1. **Context filter.** Are you taking the setup in every regime? A breakout setup tested only in trending conditions looks healthy, then bleeds in a chop range. Split the sample by regime and compare.
+2. **Selection.** Are your A+ grades really A+? Re-grade ten losing trades without looking at the result. If the grades move, the rubric is not being applied consistently.
+3. **Costs.** Recompute expectancy with realistic spread, fee, and slippage. An edge of +0.05R disappears at realistic costs.
+4. **Exit design.** A sound entry with a target set too far away produces long holds and give-backs. Check how often the target is reached against how often price turns first.
+5. **Only then** change the entry rule, one field at a time, and log it.
+
+Do not abandon a setup after one sample of 50. Move it back to paper for another 50 with only that one variable changed.
 
 ## My Playbook
 
@@ -478,6 +622,30 @@ The point is not these values. The point is that every field is decided before t
 
 If you cannot follow a rule at all, simplify it. An unusable rule is worse than no rule, because it trains you to ignore your own plan.
 
+## Moving up in size
+
+Size is the last thing to change, and it changes only when the stage below it stops teaching you anything.
+
+| Stage | Size | Entry gate | What it teaches | Typical duration |
+|---|---|---|---|---|
+| Chart replay | Free | None — start here | Reading setups | 1–2 weeks |
+| Paper | Fake money | 20 completed plans, checklist used | Full process with no fear attached | 2–4 weeks |
+| Demo | Fake money, live data | 30 paper trades recorded | Platform, order types, live feed | Optional |
+| Micro or minimum | Real, under 0.1% risk | 50 trades at 90% adherence or better | Fear, hesitation, the urge to interfere | 50 trades |
+| Small | 0.25%–0.5% risk | Positive expectancy over 100 trades | Real drawdown at real stakes | 100 trades |
+| Target | Your chosen risk, capped | Two reviewed samples at target | Consistency under size | Ongoing |
+
+### What changes at each stage
+
+- **Nothing changes about the rules.** Only the number on the position-size field moves.
+- **Emotions appear at micro size** and grow with the amount. That is the purpose of the stage: to measure them while the amount is small.
+- **A stage can be repeated.** If adherence drops after a size increase, go back one stage. That is data, not failure.
+- **Never skip a stage after a good sample.** A green paper month says nothing about how you handle a red live week.
+
+### The one rule that never changes
+
+**Risk per trade stays a fixed percentage of the account, and the daily loss limit ends the session.** Every stage above inherits both. If a size increase forces you to break either one, the size is wrong for this account.
+
 ## Notes
 
 - The first goal is consistency, not profit.
@@ -488,6 +656,7 @@ If you cannot follow a rule at all, simplify it. An unusable rule is worse than 
 - A losing month with high discipline is progress.
 - Do not increase size until the process is consistent.
 - A 50-trade sample measures you before it measures the market.
+- Two or three five-loss runs are normal in 50 trades.
 - No-trade decisions belong in the record.
 - Process first, P/L second.
 - Change one rule at a time.
