@@ -256,6 +256,8 @@ Use the [Setup Grading Rubric](setup-grading-rubric.md): **A+ only**.
 | Position size | Risk $ / stop distance |
 | Costs included | Fees / spread / slippage / funding |
 
+Set the heat and group caps with [Portfolio Risk & Correlation](portfolio-risk.md).
+
 ### 5) My execution rules
 
 - Entry order type: market / limit / stop-limit: __________

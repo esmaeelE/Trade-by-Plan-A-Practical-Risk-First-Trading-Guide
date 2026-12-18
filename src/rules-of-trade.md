@@ -37,7 +37,7 @@ If any answer is unclear, **do not click**.
 - Keep risk per trade fixed, such as 0.25%–1%.
 - Use a maximum daily loss, such as 2R or 2–3%.
 - Use a maximum weekly loss limit.
-- Avoid correlated positions that multiply risk.
+- Avoid correlated positions that multiply risk. Count by cause; see [Portfolio Risk & Correlation](portfolio-risk.md).
 - Reduce size in high volatility or unclear conditions.
 
 ## Execution rules

@@ -50,7 +50,7 @@ This is why survival comes before profit.
 
 ## Rules to trade by
 
-See the full list in [Rules of Trade](rules-of-trade.md) and the [Quick-Reference Cheat Sheet](cheat-sheet.md).
+See the full list in [Rules of Trade](rules-of-trade.md) and the [Quick-Reference Cheat Sheet](cheat-sheet.md). For multi-position risk, see [Portfolio Risk & Correlation](portfolio-risk.md).
 
 Key reminders: plan before entry, keep risk fixed, no stop means no trade, wait for confirmation, and journal every trade.
 

@@ -54,7 +54,7 @@ This lets you judge performance by process, not by daily dollar swings.
 
 - **Moving the stop farther away** after entry — turning a planned loss into a large one.
 - **Oversizing after wins or losses** — overconfidence or revenge breaks risk consistency.
-- **Correlated exposure** — several positions that can fail for the same reason.
+- **Correlated exposure** — several positions that can fail for the same reason. See [Portfolio Risk & Correlation](portfolio-risk.md).
 - **Ignoring costs and liquidity** — spread, slippage, fees, and funding can ruin a marginal setup.
 - **Trading during major news or thin liquidity** — invalidation becomes unreliable.
 
@@ -77,6 +77,7 @@ This lets you judge performance by process, not by daily dollar swings.
 - Every [Trading Strategy](strategies/README.md) follows the same rule: wait for the break, then the retest, then a confirming candle. Never enter on the first break.
 - The [Psychology](psychology/README.md) chapter covers FOMO, a common reason traders skip stops and oversize positions.
 - Use the [Trading Plan & Journal](trading-plan-journal.md) to plan risk before entry and measure results after.
+- [Portfolio Risk & Correlation](portfolio-risk.md) covers what happens when several open positions fail for the same reason.
 
 ## Review questions
 

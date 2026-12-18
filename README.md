@@ -7,8 +7,7 @@ It began as an educational trading PDF and grew into a working study guide with 
 ## Contents
 
 - **Introduction** — start here, core rules, reading order
-- **Book Map** — learn, practice, review, and reference paths
-- **Practice tools** — quick start, 30-day plan, 50-trade tracker, playbook, grading rubric, checklists
+- **Practice tools** — getting started, 30-day plan, 50-trade tracker, playbook, grading rubric, checklists
 - **Trading Basics** — market basics, crypto notes, market types, order types, bots
 - **Technical Analysis Basics** — trend, structure, Dow/Wyckoff, confirmation
 - **Risk Management** — stops, sizing, R:R, rules, calculator, backtesting, journal

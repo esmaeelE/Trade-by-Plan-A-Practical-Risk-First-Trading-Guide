@@ -25,6 +25,7 @@ Use this once per week after all sessions. The goal is not to judge yourself —
 | Total net R |  |  |  |  |
 | Maximum drawdown |  |  | survivable |  |
 | Rule breaks |  |  | 0 |  |
+| Max portfolio heat |  |  | ≤ 2% |  |
 
 **Rule adherence %** = trades that followed the plan ÷ total trades × 100. You can count A and B grades from the [Trade Review Rubric](trade-review-rubric.md) as following the plan.
 
@@ -41,6 +42,7 @@ Use this once per week after all sessions. The goal is not to judge yourself —
 - Did I respect daily and weekly loss limits?
 - Which mistake repeated most?
 - Did any no-trade decision protect capital?
+- How many open positions shared one cause?
 - Did costs, spread, or slippage change results?
 - Which one rule would have improved this week most?
 

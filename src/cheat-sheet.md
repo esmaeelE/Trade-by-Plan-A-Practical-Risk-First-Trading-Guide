@@ -27,6 +27,7 @@ Use this page as a pre-trade and post-trade reminder. It is a checklist, not a s
 - **Position size** = Risk amount / |Entry − Stop|
 - **R:R** = Reward / Risk. A 1:2 ratio means risking $1 to aim for $2.
 - Track expectancy in **R**, preferably net R after costs.
+- **Portfolio heat** = the sum of risk across open positions. Cap it; see [Portfolio Risk & Correlation](portfolio-risk.md).
 
 Example: on a $1,000 account, 1% risk is $10. Entry is $100 and the stop is $95, a distance of $5. Position size is $10 / $5 = 2 units.
 

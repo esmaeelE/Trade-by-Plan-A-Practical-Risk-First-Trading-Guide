@@ -241,6 +241,34 @@ def gen_security_layers():
             ha='center', fontsize=9.5, color=MUTED, style='italic')
     save(fig, 'security-layers.png')
 
+def gen_correlated_risk():
+    fig, ax = new_ax(11.2, 5.6)
+    ax.text(5.6, 5.3, 'Correlation: Three Tickets, One Risk', ha='center',
+            fontsize=18, fontweight='bold', color=INK)
+    bw, bh, by = 2.5, 0.9, 4.05
+    for name, x in [('BTC long', 1.15), ('ETH long', 4.35), ('SOL long', 7.55)]:
+        ax.add_patch(FancyBboxPatch((x, by), bw, bh, boxstyle='round,pad=0.02,rounding_size=0.1',
+                                    facecolor='#E4EFEB', edgecolor=TEAL, linewidth=1.5))
+        ax.text(x + bw/2, by + 0.57, name, ha='center', va='center', fontsize=12.5,
+                fontweight='bold', color=INK)
+        ax.text(x + bw/2, by + 0.26, '0.5% risk', ha='center', va='center',
+                fontsize=10, color=MUTED)
+        ax.annotate('', xy=(5.6, 2.98), xytext=(x + bw/2, by),
+                    arrowprops=dict(arrowstyle='-|>', lw=1.6, color='#6A8F86'))
+    ax.add_patch(FancyBboxPatch((2.6, 2.15), 6.0, 0.8, boxstyle='round,pad=0.02,rounding_size=0.1',
+                                facecolor='#F6E7D4', edgecolor=AMBER, linewidth=1.6))
+    ax.text(5.6, 2.55, 'Same cause: BTC drops', ha='center', va='center',
+            fontsize=13, fontweight='bold', color=INK)
+    ax.annotate('', xy=(5.6, 1.47), xytext=(5.6, 2.13),
+                arrowprops=dict(arrowstyle='-|>', lw=2, color=LINE))
+    ax.add_patch(FancyBboxPatch((2.6, 0.67), 6.0, 0.8, boxstyle='round,pad=0.02,rounding_size=0.1',
+                                facecolor='#F3DCD6', edgecolor=RED, linewidth=1.6))
+    ax.text(5.6, 1.07, '1.5% lost from one decision', ha='center', va='center',
+            fontsize=13, fontweight='bold', color=INK)
+    ax.text(5.6, 0.18, 'Three tickets, one risk. Count causes, not tickers.',
+            ha='center', fontsize=9.5, color=MUTED, style='italic')
+    save(fig, 'correlated-risk.png')
+
 def gen_simple_trade_plan():
     card('simple-trade-plan.png','Simple Trade Plan',
          ['Context/Setup','Entry trigger','Stop loss (سفارش محافظ)','Target(s)','Position size & risk'],
@@ -418,6 +446,7 @@ SPECIFIC = {
     'position-sizing.png': gen_position_sizing,
     'capital-protection.png': gen_capital_protection,
     'security-layers.png': gen_security_layers,
+    'correlated-risk.png': gen_correlated_risk,
     'simple-trade-plan.png': gen_simple_trade_plan,
     'case-win.png': gen_case_win,
     'case-loss.png': gen_case_loss,

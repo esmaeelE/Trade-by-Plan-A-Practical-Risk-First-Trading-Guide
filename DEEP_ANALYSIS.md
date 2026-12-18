@@ -20,7 +20,7 @@ This is a **content-first mdBook project**: an educational trading guide convert
 
 **Overall status:** polished, internally consistent, buildable, and committed.
 
-- Clear learning path: Book Map → Quick Start → practice tools → foundations → risk → psychology → price reading → strategies/patterns.
+- Clear learning path: Getting Started → practice tools → foundations → risk → psychology → price reading → strategies/patterns.
 - Risk-first and process-first pedagogy are consistent across the book.
 - Extensive practical system: playbook, grading rubric and examples, session checklists, journal, weekly/monthly reviews, trade review rubric, 30-day plan, and 50-trade tracker.
 - Integrity checks pass: no broken SUMMARY links, image refs, local markdown links, or `Next:` mismatches.
@@ -40,7 +40,7 @@ For the stated **personal-use** purpose, rights/provenance is documented but not
 | Authors | `Unknown (original PDF author not recorded)` |
 | Purpose | Trading education: market basics, execution, risk, psychology, candlesticks, strategies, chart patterns |
 | Positioning | Educational, not financial advice or a signal service |
-| Entry points | `README.md`, `src/introduction.md`, `src/SUMMARY.md`, `src/book-map.md` |
+| Entry points | `README.md`, `src/introduction.md`, `src/SUMMARY.md` |
 | Git state | Clean working tree |
 
 ---
@@ -50,14 +50,14 @@ For the stated **personal-use** purpose, rights/provenance is documented but not
 ### Key metrics
 
 - Markdown source files (`src/`): **96**
-- Total Markdown lines (`src/`): **8,502**
+- Total Markdown lines (`src/`): **8,595**
 - SUMMARY-linked content pages: **95**, all resolving
-- Image files (`src/img/`): **202**
+- Image files (`src/img/`): **204**
 - Script files (`scripts/`): **3**
 - Generated book files (`book/`): **337**
 - Workspace size: `src/` ~**9.5M**, `book/` ~**15M**
 - `## Notes` sections: **94**
-- `## Review questions` sections: **29**
+- `## Review questions` sections: **30**
 - `## Avoid when` sections: **35**
 - `Next:` links: **94**, all content pages except `SUMMARY.md`
 
@@ -76,8 +76,9 @@ scripts/
   README.md
 src/
   SUMMARY.md
-  introduction.md, book-map.md, getting-started.md, monthly-review.md,
-  trade-management.md, trade-review-rubric.md, broker-security.md,
+  introduction.md, getting-started.md, monthly-review.md,
+  trade-management.md, portfolio-risk.md, trade-review-rubric.md,
+  broker-security.md,
   setup-grading-rubric.md, grading-examples.md, ...
   psychology/        # FOMO, health hazards, avoidance, mistakes, dictionary
   candlesticks/      # anatomy + bullish/bearish/bilateral
@@ -95,7 +96,7 @@ book/                # generated HTML output (gitignored)
 
 `src/SUMMARY.md` defines a coherent progression:
 
-1. **Opening/onboarding** — Introduction, Book Map, Quick Start, 30-Day Practice Plan, 50-Trade Tracker, My Playbook, Broker Security.
+1. **Opening/onboarding** — Introduction, Getting Started (quick start, 30-day plan, 50-trade tracker, playbook), Broker Security.
 2. **Trading Basics** — chart reading, styles/timeframes, order book/liquidity, costs/PnL, leverage/margin, crypto notes, market types, order types, bots, how-to-use.
 3. **Technical Analysis Basics** — structure, timeframe, confirmation, Dow/Wyckoff.
 4. **Risk Management** — survival, rules, discipline, no-trade conditions, routine, checklists, grading, sizing, calculator, backtesting, journal, weekly/monthly review, trade review rubric.
@@ -193,7 +194,7 @@ No repository or site URL is configured; optional for sharing.
 
 1. **Visual read-through of the rendered book.**
    - Run `mdbook serve --open`.
-   - Inspect navigation from Book Map, the three new portraits, print view, and a few full pages.
+   - Inspect navigation, the three new portraits, print view, and a few full pages.
    - Static checks do not catch layout, image cropping, or readability problems.
 
 2. **Fill the practice tools with your own data.**

@@ -9,7 +9,7 @@ python3 scripts/generate_diagrams.py
 ```
 
 What this covers:
-- All custom top-level educational diagrams in `src/img/` (118 images) — i.e. files that are **not** original book/source images (`pat-*`, `sheet-*`, `strategy-*`, `candle-*`) and not `src/img/people/*` photos/cards.
+- All custom top-level educational diagrams in `src/img/` (119 images) — i.e. files that are **not** original book/source images (`pat-*`, `sheet-*`, `strategy-*`, `candle-*`) and not `src/img/people/*` photos/cards.
 - Key diagrams have hand-tuned specs: cover, roadmap, risk/reward, breakout-retest, support/resistance, stop/invalidation, and workflow, loop, and routine diagrams.
 - Remaining custom diagrams are generated via category templates (chart/flow/card) so every custom image is reproducible.
 

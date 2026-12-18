@@ -2,7 +2,6 @@
 
 [Introduction](introduction.md)
 
-- [Book Map](book-map.md)
 - [Getting Started](getting-started.md)
 - [Broker & Exchange Security Checklist](broker-security.md)
 - [Trading Basics](trading-basics.md)
@@ -34,6 +33,7 @@
   - [Monthly Review Template](monthly-review.md)
   - [Trade Review Rubric](trade-review-rubric.md)
   - [Trade Management & Exit Rules](trade-management.md)
+  - [Portfolio Risk & Correlation](portfolio-risk.md)
 - [Psychology](psychology/README.md)
   - [Fear of Missing Out (FOMO)](psychology/fomo.md)
   - [Health Hazards Associated with FOMO](psychology/health-hazards.md)

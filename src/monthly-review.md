@@ -65,7 +65,7 @@ See [Backtesting Basics](backtesting-basics.md) for metric definitions.
 
 - [ ] Maximum risk per trade was respected.
 - [ ] Daily and weekly loss limits were respected.
-- [ ] No correlated-position rule was broken.
+- [ ] No correlated-position rule was broken; heat stayed within the cap. See [Portfolio Risk & Correlation](portfolio-risk.md).
 - [ ] Leverage stayed within the plan.
 - [ ] No revenge or FOMO trades were taken.
 
