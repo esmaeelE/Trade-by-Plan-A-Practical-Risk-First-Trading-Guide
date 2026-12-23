@@ -626,6 +626,47 @@ If you cannot follow a rule at all, simplify it. An unusable rule is worse than 
 
 Size is the last thing to change, and it changes only when the stage below it stops teaching you anything.
 
+### Why size is the last variable
+
+Three things decide whether you make money: an edge, the execution of that edge, and the size you apply it at. Change one at a time, in that order, because size is the only one that can make a correct decision feel wrong.
+
+- **Edge first.** With expectancy below zero, size multiplies a loss.
+- **Execution next.** Positive expectancy at 60% adherence is mostly wasted.
+- **Size last.** Size changes nothing about the setup. It changes only how much each mistake costs.
+
+The order matters. Raising size while adherence is low makes the same errors more expensive, which lowers adherence further. That loop usually ends with abandoning a setup that may have been fine.
+
+**Size changes are decided on adherence, never on profit.** A green sample at 70% adherence is a reason to stay put. A red sample at 95% adherence with positive expectancy is a reason to move up.
+
+### Calculating your position size
+
+Position size is derived, never chosen. The risk percentage sets the money you can lose; the stop distance sets how much of the account that money buys.
+
+```text
+Risk amount   = Account × Risk %
+Position size = Risk amount ÷ Stop distance
+```
+
+On a $10,000 account at 0.5% risk, the risk amount is **$50**. The stop decides the rest:
+
+| Stop distance | Position size | Share of account |
+|---|---|---|
+| 4.0% | $1,250 | 12.5% |
+| 2.0% | $2,500 | 25% |
+| 1.0% | $5,000 | 50% |
+| 0.5% | $10,000 | 100% |
+
+Read the table backwards: the loss at the stop is $50 in every row. Only the position changes. That is the whole point of fixed-fraction risk — a wide stop and a tight stop cost the same, so you can pick the stop that fits the structure instead of the one that fits the position.
+
+Two limits fall out of the table:
+
+- **A stop tighter than about 0.5% needs more than the whole account** at 0.5% risk. If your structure demands a tighter stop, either widen the structure or lower the risk percentage. Never reach for leverage to close the gap.
+- **Cap a single position at half the account** so a second position stays possible. Two correlated positions at 50% each are one bet at 100%; see [Portfolio Risk & Correlation](portfolio-risk.md).
+
+The [Risk Calculator Worksheet](risk-calculator.md) does this arithmetic. Work one example by hand first so you know what the number means.
+
+### The six stages
+
 | Stage | Size | Entry gate | What it teaches | Typical duration |
 |---|---|---|---|---|
 | Chart replay | Free | None — start here | Reading setups | 1–2 weeks |
@@ -634,6 +675,101 @@ Size is the last thing to change, and it changes only when the stage below it st
 | Micro or minimum | Real, under 0.1% risk | 50 trades at 90% adherence or better | Fear, hesitation, the urge to interfere | 50 trades |
 | Small | 0.25%–0.5% risk | Positive expectancy over 100 trades | Real drawdown at real stakes | 100 trades |
 | Target | Your chosen risk, capped | Two reviewed samples at target | Consistency under size | Ongoing |
+
+### What each stage exposes
+
+Each stage exists because it surfaces a specific failure the previous one cannot.
+
+| Stage | The failure it surfaces | How you know |
+|---|---|---|
+| Chart replay | Misreading structure | You cannot say why a setup is valid |
+| Paper | Skipping steps when nobody is watching | Plans written after the entry, or not at all |
+| Demo | Platform mistakes: wrong order type, wrong quantity | Fills differ from what you planned |
+| Micro | Fear: hesitating, entering early, exiting early | Adherence drops the day real money appears |
+| Small | Interference: moving stops, sizing by feeling | Average loss drifts past -1.15R |
+| Target | Complacency: taking trades because you are bored | A+ grading slips toward B |
+
+If a stage does not surface its failure, you probably did not spend long enough there.
+
+### Graduate on evidence, not on the calendar
+
+The typical durations are honest averages, not deadlines. Staying longer at a stage is free; graduating early is not.
+
+Ask three questions at every gate:
+
+1. **Have I collected the minimum sample?** 50 trades at micro, 100 at small.
+2. **Is adherence at or above 90% across the whole sample, not only the last week?**
+3. **Would I be comfortable losing the normal drawdown at the next size?**
+
+If any answer is no, stay. There is no penalty for a longer stage and no prize for a shorter one.
+
+### Drawdown you should expect
+
+| Stage | Normal drawdown | What it means | Action |
+|---|---|---|---|
+| Paper, demo | -10R to -15R over the sample | Part of collecting data | Continue; review adherence at -15R |
+| Micro | -5R to -8R | Ordinary streaks, see [Streaks are normal](#streaks-are-normal) | Same size, same rules |
+| Small | -6R to -10R | The same streaks, now with real money | Continue; do not shrink mid-streak |
+| Target | Up to your weekly cap | The cap is the boundary | Stop at the cap, review, resume |
+
+**A drawdown beyond the stage number is a signal to check adherence, not a signal to change the setup.** Check adherence first. If adherence is above 90% and the drawdown is inside the normal range, the only correct action is to keep going.
+
+### Regressing a stage
+
+Going back one stage is a normal outcome, not a failure. It is data about the size, not about you.
+
+**Regress when any of these hold for 10 consecutive trades after the increase:**
+
+- Adherence drops below 90%.
+- Average loss exceeds -1.15R.
+- You checked the money before you checked the setup.
+- You moved a stop, widened a target, or entered without a plan card.
+- You skipped the journal for two days, or lost sleep over a position.
+
+**Procedure:**
+
+1. Reduce size the same day you notice. Do not wait for the sample to end.
+2. Change nothing else. Size is the only variable while you regress.
+3. Record the date and the trigger in the change log.
+4. Re-graduate only after 50 trades at the lower stage with 90% adherence or better.
+
+Do it immediately. A drawdown you tolerate at one size is a drawdown you will tolerate at double that size.
+
+### Small accounts, when the percentage does not fit
+
+At 0.5% of a $2,000 account the risk is $10. On many instruments a single unit already carries more than $10 of risk, so the percentage cannot be honored exactly.
+
+- Round the position **down**, never up. Taking $12 of risk instead of $10 is a smaller error than taking $40.
+- If rounding down is impossible, the account is too small for that instrument. Change the instrument or lower the risk target, and record the risk you took.
+- Fees are a share of position size, so on a small account they eat a larger part of the $10. If fees exceed a quarter of the risk, the trade is not worth taking.
+
+### Common mistakes when sizing up
+
+| Mistake | Why it happens | The rule |
+|---|---|---|
+| Size up after a win streak | Green results feel like skill | Size changes follow adherence, never profit |
+| Size up and change a rule at once | Two changes feel like progress | One variable per stage |
+| Skip demo because paper felt easy | Paper has no emotion, so it feels solved | Paper tests the process; demo tests the platform |
+| Treat micro results as final | Emotions scale with money | Micro shows the shape of the problem, not its intensity |
+| Return to full size after a good week | The old number is still in your head | Write the stage in the playbook and use only that number |
+| Chase the stage table | Impatience with a slow plan | Stages are gates, not deadlines |
+
+### A worked graduation
+
+Micro stage, $10,000 account, 0.5% risk basis:
+
+| Measure | Result | Gate | Met |
+|---|---|---|---|
+| Trades recorded | 52 | 50 minimum | Yes |
+| Rule adherence | 91% | ≥ 90% | Yes |
+| Average loss | -1.04R | near -1.0R | Yes |
+| Expectancy, net | +0.18R | positive | Yes |
+| Max drawdown | -4.6R, about -0.5% of the account at micro size | within -8R | Yes |
+| Top mistake | Two first-break entries | Identified, replacement rule written | Yes |
+
+Decision: move from micro to the bottom of the small band, **0.1% to 0.25%**, not straight to 0.5%.
+
+The jump to 0.5% waits for another 50 trades at 0.25% holding the same adherence. The first stage where a normal five-loss run costs real money is the one to cross in two steps, not one.
 
 ### What changes at each stage
 
