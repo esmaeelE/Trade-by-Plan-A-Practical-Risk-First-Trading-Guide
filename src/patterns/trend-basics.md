@@ -77,6 +77,13 @@ Trend is the general direction of price. Before using any pattern or strategy, i
 - Structure helps define continuation and reversal.
 - Trend context improves pattern selection and risk decisions.
 
+## Review questions
+
+- Is the pattern clear and complete in context?
+- Where is the breakout/boundary and where is invalidation?
+- Did I wait for break → retest → confirmation?
+- Is R:R acceptable after costs?
+
 ## Notes
 
 - Mark the level first. Trend is context, not an entry signal.

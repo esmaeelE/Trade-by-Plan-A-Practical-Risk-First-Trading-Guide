@@ -56,6 +56,13 @@ Entering on the first breakout candle. The retest is what confirms the move.
 
 ![Strategy 2: symmetrical triangle breakout with retest confirmation](../img/strategy-2.jpg)
 
+## Review questions
+
+- Does this setup match my strategy rules exactly?
+- Where is invalidation and how is size calculated?
+- Did I wait for confirmation, not the first break?
+- What is my target, stop, and exit plan?
+
 ## Notes
 
 - One setup, one plan, one risk number.

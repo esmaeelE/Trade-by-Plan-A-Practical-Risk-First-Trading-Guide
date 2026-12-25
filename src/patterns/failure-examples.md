@@ -42,6 +42,13 @@ A pattern is only a setup. The market decides. Use a stop loss (سفارش مح�
 - Invalidation is too wide for the risk rule.
 - News or low liquidity makes execution unreliable.
 
+## Review questions
+
+- What made the breakout fail?
+- Was there a warning sign before entry?
+- Where should invalidation have been?
+- What no-trade rule would have helped?
+
 ## Notes
 
 - Mark the level first. The pattern is only context.
@@ -54,4 +61,4 @@ A pattern is only a setup. The market decides. Use a stop loss (سفارش مح�
 
 ---
 
-Next: [Appendix](../appendix.md)
+Next: [Common Chart Mistakes](../common-chart-mistakes.md)

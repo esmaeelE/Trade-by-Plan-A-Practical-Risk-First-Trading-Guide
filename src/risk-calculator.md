@@ -2,12 +2,29 @@
 
 Use this before every trade.
 
+## Quick reference formulas
+
+| Formula | What it tells you | Example |
+|---|---|---|
+| **Risk amount** = Account × Risk % | Max money to lose | $2,000 × 0.5% = $10 |
+| **Stop distance** = \|Entry − Stop\| | Risk per unit | 100 − 95 = 5 |
+| **Position size** = Risk amount / Stop distance | Units/contracts to trade | $10 / 5 = 2 units |
+| **R-multiple** = (Exit − Entry) / (Entry − Stop) | Result in risk units (long) | (110 − 100) / (100 − 95) = +2R |
+| **Reward:Risk (R:R)** = Reward / Risk | Whether target is worth it | $20 / $10 = 2R (1:2) |
+| **Expectancy (R)** = (Win% × Avg Win R) − (Loss% × Avg Loss R) | Average edge per trade | (40% × 2R) − (60% × 1R) = 0.2R |
+| **Break-even win rate** = 1 / (1 + Reward:Risk) | Win rate needed to break even (before costs) | 1 / (1 + 2) = 33.3% |
+| **Drawdown %** = (Peak equity − Current equity) / Peak equity × 100 | Damage from peak | ($10,000 − $9,000) / $10,000 = 10% |
+| **Net result** = Gross result − Fees − Spread − Slippage − Funding | Real outcome | $20 − $3 = $17 |
+
+> **Note:** Use net results (after costs) for R, expectancy, and drawdown. A setup that looks profitable gross can be negative net.
+
 ## Inputs
 
 - Account size: $______
 - Risk per trade: ____%
 - Entry price: ______
 - Stop loss: ______
+- Target: ______
 - Fee / spread estimate: ______
 - Slippage estimate: ______
 
@@ -16,8 +33,10 @@ Use this before every trade.
 1. **Risk amount** = Account × Risk %
 2. **Stop distance** = |Entry − Stop|
 3. **Gross position size** = Risk amount / Stop distance
-4. **Cost buffer** = Fees + Slippage estimate
-5. **Adjusted risk** = Risk amount − Cost buffer, or reduce the size instead
+4. **Cost buffer** = Fees + Spread + Slippage (+ Funding if held)
+5. **Adjusted size/risk** = reduce size so total loss stays near planned risk
+6. **Planned R:R** = (Target − Entry) / (Entry − Stop)
+7. **Net R result** = (Gross P/L − Costs) / Risk amount
 
 ## Example
 

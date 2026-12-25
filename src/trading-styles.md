@@ -47,8 +47,28 @@ Pick one combination for 20–30 practice trades:
 - **HTF / entry TF:** such as 4H / 1H or 1D / 4H.
 - **Risk per trade:** fixed, such as 0.25%–0.5%.
 - **One setup:** one strategy or pattern.
+- **Session/window:** the exact hours you can trade or review.
 
 Changing every variable at once makes it impossible to learn from your journal.
+
+## Session and liquidity timing
+
+The same setup can behave differently depending on when you trade.
+
+| Market / context | Usually better | Usually worse | Practical note |
+|---|---|---|---|
+| **Crypto majors** | High-overlap hours, active sessions | Thin weekend hours, sudden news | 24/7 does not mean equal liquidity. |
+| **Forex** | London/NY overlap for major pairs | Late Friday, holidays, thin sessions | Spread can widen when liquidity drops. |
+| **Stocks** | Regular session open/close with volume | Pre/post-market for beginners | Gaps and low liquidity can distort fills. |
+| **Any market** | When you are calm and focused | When tired, rushed, or distracted | Your state is part of execution quality. |
+
+## Minimum data before judging a style
+
+- **20 trades:** enough to see process mistakes.
+- **50 trades:** enough to measure rule adherence and rough expectancy.
+- **100+ trades:** better for judging whether the setup has an edge.
+
+Do not switch styles because of 3–5 losses. Switch only after a reviewed sample shows a real mismatch.
 
 ## Match style to your life
 
@@ -90,4 +110,4 @@ Changing every variable at once makes it impossible to learn from your journal.
 
 ---
 
-Next: [Order Book, Liquidity, and Spread](order-book-liquidity.md)
+Next: [Market Sessions & Time Zones](market-sessions.md)

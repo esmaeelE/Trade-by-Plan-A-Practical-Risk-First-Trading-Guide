@@ -54,6 +54,13 @@
 - B to D: 1.618 to 2.618.
 - X to D: 0.886.
 
+## Review questions
+
+- Is the pattern clear and complete in context?
+- Where is the breakout/boundary and where is invalidation?
+- Did I wait for break → retest → confirmation?
+- Is R:R acceptable after costs?
+
 ## Notes
 
 - Mark the level first. The harmonic structure is only context.

@@ -55,6 +55,13 @@ Buying immediately when price breaks the neckline. The break can fail. Waiting f
 
 ![Strategy 1: neckline break, retest, then bullish entry](../img/strategy-1.jpg)
 
+## Review questions
+
+- Does this setup match my strategy rules exactly?
+- Where is invalidation and how is size calculated?
+- Did I wait for confirmation, not the first break?
+- What is my target, stop, and exit plan?
+
 ## Notes
 
 - One setup, one plan, one risk number.

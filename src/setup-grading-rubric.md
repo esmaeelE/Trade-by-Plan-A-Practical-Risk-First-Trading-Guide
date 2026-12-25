@@ -55,6 +55,12 @@ Even if the score is high, skip when:
 
 Decision: take the planned trade with fixed 0.5% risk.
 
+## Review questions
+
+- Can I grade a setup in under 2 minutes?
+- What makes a setup A+ for me?
+- Which hard override saves me most often?
+
 ## Notes
 
 - The rubric makes discretion visible and measurable.

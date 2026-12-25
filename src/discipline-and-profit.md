@@ -53,6 +53,12 @@ If the process score is poor, do not increase size.
 
 > Discipline is the edge multiplier.
 
+## Review questions
+
+- Did I follow my rules today?
+- Am I measuring process or only money?
+- Which habit would most improve my consistency?
+
 ## Notes
 
 - Profit is a byproduct of good process.

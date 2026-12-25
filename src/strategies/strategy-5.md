@@ -53,6 +53,13 @@ Entering immediately on the break. The retest confirms that sellers are still in
 
 ![Strategy 5: bearish flag breakdown with confirmation](../img/strategy-5.jpg)
 
+## Review questions
+
+- Does this setup match my strategy rules exactly?
+- Where is invalidation and how is size calculated?
+- Did I wait for confirmation, not the first break?
+- What is my target, stop, and exit plan?
+
 ## Notes
 
 - One setup, one plan, one risk number.

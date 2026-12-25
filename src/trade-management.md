@@ -100,6 +100,31 @@ Stop and think at each of these moments. Between them, leave the trade alone.
 - Adding to a winner is allowed only when the plan allows it and the new entry is itself A+.
 - Treat each add as a new trade: new stop, new size, new grade, new journal row.
 
+## Partials and scaling math
+
+Example: Entry 100, stop 95 (risk 5), size 2 units, total risk $10 (1R = $10).
+
+| Plan | Exit | Result |
+|---|---|---:|
+| Half at 1R (105) | +5 × 1 unit = $5 | +0.5R |
+| Move stop to breakeven | Remaining 1 unit risk ~0R | - |
+| Runner closed at 2R (110) | +10 × 1 unit = $10 | +1.0R |
+| **Total** |  | **+1.5R** |
+
+If runner stopped at breakeven: total = +0.5R (still positive).
+
+### Partial impact
+
+- Partials can increase win rate and smooth equity.
+- They usually reduce average win compared to full runner.
+- Track expectancy with your partial rules; do not mix rules randomly.
+
+### If scaling in (advanced, rare)
+
+- Only if planned before trade and original thesis is still valid.
+- Total risk of all adds must stay within max risk limit.
+- Example: initial risk 0.5R, add only if new stop keeps total <= 1R. Never "average down".
+
 ## Record the exit reason
 
 Pick one for every close. It makes the review meaningful.

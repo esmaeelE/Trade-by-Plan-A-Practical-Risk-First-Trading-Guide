@@ -47,6 +47,13 @@
 - A breakdown aligns with the larger trend and can attract momentum sellers.
 - The boundaries provide clear invalidation and target planning.
 
+## Review questions
+
+- Is the pattern clear and complete in context?
+- Where is the breakout/boundary and where is invalidation?
+- Did I wait for break → retest → confirmation?
+- Is R:R acceptable after costs?
+
 ## Notes
 
 - This is one of two rising wedge diagrams in the book. The other forms after an uptrend: [Rising Wedge after an Uptrend](rising-wedge-1.md).

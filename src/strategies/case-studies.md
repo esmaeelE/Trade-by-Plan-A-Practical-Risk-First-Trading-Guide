@@ -65,6 +65,13 @@ Use charts to practice: define setup, invalidation, R:R, and outcome. Wins, loss
 - Did I size correctly?
 - What would I do differently next time?
 
+## Review questions
+
+- What was the context and setup quality?
+- Was entry based on confirmation?
+- How was risk managed?
+- What lesson applies to my own plan?
+
 ## Notes
 
 - Use case studies to train decision-making, not prediction.
@@ -72,4 +79,4 @@ Use charts to practice: define setup, invalidation, R:R, and outcome. Wins, loss
 
 ---
 
-Next: [Strategy 1: Descending Neckline Breakout](strategy-1.md)
+Next: [Case Library Template (Your Own Charts)](../case-library.md)

@@ -57,6 +57,13 @@ This pattern appears on printable sheet 4.
 
 *Sheet 4: Triple Top, Triple Bottom, Bullish Diamond, Bearish Diamond.*
 
+## Review questions
+
+- Is the pattern clear and complete in context?
+- Where is the breakout/boundary and where is invalidation?
+- Did I wait for break → retest → confirmation?
+- Is R:R acceptable after costs?
+
 ## Notes
 
 - Mark the level first. The pattern is only context.

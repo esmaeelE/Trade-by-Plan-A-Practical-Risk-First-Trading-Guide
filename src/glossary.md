@@ -46,6 +46,7 @@ Short definitions for the terms used in this book. Use the same meanings when yo
 | **Stop loss (سفارش محافظ)** | A predefined exit order or price where the trade idea is invalid. This is the book's bilingual label for a protective stop. |
 | **Take profit / target** | A predefined price or order for taking profit. |
 | **OCO, One Cancels the Other** | Two linked orders. When one fills, the other is cancelled. |
+| **Reduce-only** | An order setting that can only reduce or close a position, not increase it. |
 | **Trigger price** | The price that activates a conditional or stop order. |
 | **Fill** | An executed order, full or partial. |
 | **Partial fill** | Only part of the intended order size is executed. |
@@ -55,6 +56,8 @@ Short definitions for the terms used in this book. Use the same meanings when yo
 | **Slippage** | Getting filled at a different price than expected. |
 | **Maker / taker** | A maker adds liquidity with a resting order. A taker removes liquidity immediately. Fees may differ. |
 | **Gap** | A price jump between two periods with little trading in between. |
+| **Gas** | Network fee paid to execute an on-chain transaction. |
+| **MEV (Maximal Extractable Value)** | Value extracted by reordering/inserting transactions; can worsen swap fills (e.g., sandwich attacks). |
 
 ## Leverage, margin, and derivatives
 
@@ -142,7 +145,16 @@ Short definitions for the terms used in this book. Use the same meanings when yo
 | **Win rate** | The percentage of trades that close profitable. |
 | **Profit factor** | Gross profit divided by gross loss. Above 1 means profitable overall. |
 | **Sharpe ratio** | A risk-adjusted return metric comparing return with volatility. |
+| **Net R / net result** | Result after fees, spread, slippage, and funding. Use this for real performance. |
+| **Break-even win rate** | The minimum win rate needed to break even for a given reward:risk, before costs. |
 | **Breakeven** | An exit with no meaningful gain or loss. After fees, it may be slightly negative. |
+| **Break-even stop** | Moving stop loss to entry after a trade moves in your favor (by rule). |
+| **Drawdown recovery** | The gain needed to recover from a loss (for example, -50% requires +100%). |
+| **Portfolio heat** | Total open risk across all positions at the same time. |
+| **Correlation** | When positions move for the same reason and can lose together. |
+| **No-trade window** | A planned time period when you do not trade (news, low liquidity, fatigue). |
+| **Confluence score** | A weighted checklist score showing how many independent factors support a setup. |
+| **Strategy retirement** | Pausing or dropping a setup after evidence shows poor expectancy, poor fit, or poor execution. |
 | **Risk of ruin** | The probability of losing enough capital that recovery becomes impractical. |
 
 ## Psychology and process
@@ -154,8 +166,15 @@ Short definitions for the terms used in this book. Use the same meanings when yo
 | **Setup** | A defined set of conditions that qualifies a trade. |
 | **Playbook** | A documented list of valid setups and rules. |
 | **A+ setup** | A trade that meets all your criteria. |
+| **Rule adherence** | The percentage of trades where you followed your plan and rules. |
+| **Sample size** | The number of trades recorded; small samples can mislead. |
+| **Partial profit** | Closing part of a position at a planned level while managing the rest. |
+| **Trailing stop** | A stop that moves in the trade's favor according to a rule. |
+| **Time stop** | Exiting when a trade makes no progress within a planned time window. |
 | **Edge** | A repeatable advantage with positive expectancy over time. |
 | **FOMO** | Fear of missing out. It leads to chasing and late entries. |
+| **Chasing / late entry** | Entering after the move is extended, usually with poor R:R and no valid plan. |
+| **Overtrading** | Taking too many or low-quality trades, often from boredom or emotion. |
 | **Revenge trading** | Emotional trading to recover losses quickly. |
 | **Confirmation bias** | Seeing only evidence that supports an existing opinion. |
 | **Tilt** | An emotional state in which discipline breaks down after stress or losses. |
@@ -176,6 +195,9 @@ Use this map to find where a term is explained in context.
 | **Spread / slippage / fees** | [Order Book, Liquidity, and Spread](order-book-liquidity.md), [Costs, Spread, and PnL](costs-and-pnl.md), [Order Types & Execution](order-types.md) |
 | **Breakout / retest / confirmation** | [Chart Reading Basics](chart-reading-basics.md), [Trading Strategies](strategies/README.md), [Pattern Failure Examples](patterns/failure-examples.md) |
 | **Funding / liquidation** | [Leverage and Margin Basics](leverage-and-margin.md), [Market Types](market-types.md), [Crypto-Specific Notes](crypto-notes.md) |
+| **Confluence / no-trade window** | [Confluence Checklist](confluence-checklist.md), [Daily Session Card](session-card.md), [Market Sessions & Time Zones](market-sessions.md) |
+| **Drawdown / risk of ruin** | [Risk of Ruin & Drawdown Recovery](risk-of-ruin.md), [Risk Management](risk-management.md), [Trading Metrics Dashboard](trading-metrics.md) |
+| **MEV / gas / on-chain execution** | [Crypto-Specific Notes](crypto-notes.md), [Broker & Exchange Security Checklist](broker-security.md) |
 
 ## Notes
 

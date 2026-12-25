@@ -53,6 +53,12 @@ A routine makes decisions before emotions appear. When the market moves fast, yo
 
 Use [Pre-Market & Post-Trade Checklists](pre-post-checklists.md) to run this routine consistently.
 
+## Review questions
+
+- Is my routine realistic for my schedule?
+- Do I review and journal consistently?
+- What part of my routine prevents bad trades?
+
 ## Notes
 
 - Routine removes improvisation.

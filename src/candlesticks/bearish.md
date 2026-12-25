@@ -54,6 +54,13 @@ It signals sustained selling pressure. As with any pattern, context and invalida
 
 ![Three long red candles in a row after an uptrend](../img/candle-three-black-crows.jpg)
 
+## Review questions
+
+- Where did this candle form (trend, range, support/resistance)?
+- Is there confirmation on the next candle?
+- Where is invalidation?
+- Does this fit my plan and risk rules?
+
 ## Notes
 
 - Best at resistance, after a rally into supply, or after upside exhaustion.

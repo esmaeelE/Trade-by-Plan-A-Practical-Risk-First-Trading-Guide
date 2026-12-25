@@ -25,6 +25,13 @@ It often appears during consolidation or after a strong move when momentum slows
 
 ![Spinning tops with equal-length shadows](../img/candle-spinning-top.jpg)
 
+## Review questions
+
+- Where did this candle form (trend, range, support/resistance)?
+- Is there confirmation on the next candle?
+- Where is invalidation?
+- Does this fit my plan and risk rules?
+
 ## Notes
 
 - Doji/spinning top in the middle of range = usually noise.

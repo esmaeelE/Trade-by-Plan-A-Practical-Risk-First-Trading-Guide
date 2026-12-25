@@ -56,6 +56,13 @@ Selling as soon as the neckline breaks. Price can break the neckline and move ba
 
 ![Strategy 3: rising wedge breakdown with retest and bearish confirmation](../img/strategy-3.jpg)
 
+## Review questions
+
+- Does this setup match my strategy rules exactly?
+- Where is invalidation and how is size calculated?
+- Did I wait for confirmation, not the first break?
+- What is my target, stop, and exit plan?
+
 ## Notes
 
 - One setup, one plan, one risk number.

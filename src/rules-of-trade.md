@@ -84,6 +84,12 @@ If any answer is unclear, **do not click**.
 - **Never trade because of social media hype.**
 - **Keep records.** What gets measured gets improved.
 
+## Review questions
+
+- Which rule do I break most often?
+- Do I know my max risk and daily loss limit?
+- Can I follow these rules under stress?
+
 ## Notes
 
 - Rules should be written, visible, and measured.

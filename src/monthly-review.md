@@ -59,7 +59,20 @@ Pull these numbers from your [Weekly Review Template](weekly-review.md) and [Fir
 - **Adjust** a setup if the rules are unclear but the sample is small.
 - **Drop or pause** a setup if it keeps breaking rules or has negative expectancy over a meaningful sample.
 
-See [Backtesting Basics](backtesting-basics.md) for metric definitions.
+### When to pause / retire a setup
+
+| Signal | Action |
+|---|---|
+| Sample < 20-30 trades | Do not judge edge yet; keep collecting data |
+| Negative expectancy after costs over 50+ trades | Pause live use; review rules/costs/market fit |
+| Rule adherence < 90% | Fix execution before judging setup |
+| Max drawdown exceeds plan | Reduce size or pause |
+| Works only in one regime but market changed | Pause and retest in new regime |
+| Repeated rule breaks / emotional stress | Simplify or drop setup |
+
+Resume only after backtest/forward-test evidence and written rules.
+
+See [Backtesting Basics](backtesting-basics.md), [Trading Metrics Dashboard](trading-metrics.md), and the [Per-setup scorecard](trading-metrics.md#per-setup-scorecard).
 
 ## 6) Risk check
 
@@ -81,6 +94,12 @@ If any box is unchecked, reduce size next month until rule adherence recovers.
 - One rule improvement: __________________
 - Reminder: __________________
 
+## Review questions
+
+- Did my process improve this month?
+- Which mistake repeated most?
+- Should I keep, adjust, or pause a setup?
+
 ## Notes
 
 - Review process before P/L.
@@ -90,4 +109,4 @@ If any box is unchecked, reduce size next month until rule adherence recovers.
 
 ---
 
-Next: [Trade Review Rubric](trade-review-rubric.md)
+Next: [Trading Metrics Dashboard](trading-metrics.md)

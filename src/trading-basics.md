@@ -158,6 +158,17 @@ If any answer is unclear, do not trade.
 | Reward/risk, R:R | $1,000 move / $500 risk = 2R |
 | Result if wrong | About -1R, roughly $10 plus costs |
 
+## Numbers to know before every trade
+
+| Number | Question | Why it matters |
+|---|---|---|
+| **Max loss** | How much can I lose if wrong? | Prevents account damage |
+| **Stop distance** | How far is invalidation? | Determines position size |
+| **Position size** | How big is the trade? | Turns risk into a controlled amount |
+| **R:R / target** | Is reward worth the risk after costs? | Avoids poor trades |
+| **Cost estimate** | What do fees/spread/funding/slippage take? | Net result is what counts |
+| **Daily loss limit** | When must I stop today? | Prevents tilt/revenge trading |
+
 This is the core skill: define the loss first, then size the trade.
 
 ## Costs and execution reality

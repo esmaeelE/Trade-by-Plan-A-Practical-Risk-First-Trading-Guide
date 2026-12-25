@@ -201,4 +201,4 @@ Every platform holds your funds until you withdraw them. That makes the platform
 
 ---
 
-Next: [Trading Basics](trading-basics.md)
+Next: [Broker & Exchange Selection Scorecard](broker-selection.md)

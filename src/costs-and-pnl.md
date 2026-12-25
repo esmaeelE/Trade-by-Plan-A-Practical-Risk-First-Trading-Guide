@@ -44,6 +44,19 @@ If you trade often, small costs add up quickly.
 
 Each cost looks small alone, but together they reduce winners and make losses worse. Include them in the plan.
 
+## Slippage/spread case studies (same setup, different conditions)
+
+Same plan: entry 50,000, stop 49,500, target 51,000, planned risk $10 (1R), size 0.02 BTC.
+
+| Case | Context | Entry fill | Exit fill | Fees/spread/slippage | Net result | Net R |
+|---|---|---:|---:|---:|---:|---:|
+| **A: Liquid/calm** | Tight spread, no news | 50,000 | 51,000 (target) | $4 | +$16 | +1.6R |
+| **B: Thin market** | Wide spread, small book | 50,020 | 50,980 | $9 | +$10.20 | +1.02R |
+| **C: News spike** | Stop slippage + spread | 50,000 | 49,450 (stop slipped) | $7 | -$18 | -1.8R |
+| **D: Chased entry** | Late market order | 50,120 | 49,500 (same stop) | $6 | -$18.40 | -1.84R |
+
+**Lessons:** same idea, different net outcome. Execution quality and conditions are part of edge.
+
 ## Break-even thinking
 
 Before entering, ask:

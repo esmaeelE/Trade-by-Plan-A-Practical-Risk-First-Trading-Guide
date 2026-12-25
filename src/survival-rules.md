@@ -90,6 +90,12 @@ Treat trading like a business, not a casino.
 
 > Success in trading is usually boring: small risk, repeatable rules, good records, and patience.
 
+## Review questions
+
+- Can I survive 10 losses in a row at this risk?
+- What is my daily/weekly stop rule?
+- Am I protecting capital before chasing profit?
+
 ## Notes
 
 - Survival means staying able to trade tomorrow.
@@ -98,4 +104,4 @@ Treat trading like a business, not a casino.
 
 ---
 
-Next: [Rules of Trade](rules-of-trade.md)
+Next: [Risk of Ruin & Drawdown Recovery](risk-of-ruin.md)

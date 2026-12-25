@@ -53,8 +53,30 @@ This book is a reference for common patterns and setups. It is **not** a complet
 - Mark 10 support/resistance zones and explain why each one matters.
 - Collect 10 clean break/retest/confirmation examples and 10 failed breakouts.
 - Write 10 no-money trade plans using the [Trade Plan Card](trade-plan-card.md).
+- Use the [Daily Session Card](session-card.md) and [Confluence Checklist](confluence-checklist.md) before entries.
 - Paper trade 20 examples and journal rule-following, not only P/L.
 - Weekly score: setup valid? confirmation present? risk respected? plan followed? lesson recorded?
+
+## What to track (process before profit)
+
+Track numbers that show behavior, not only money.
+
+| Metric | Why it matters | Simple target |
+|---|---|---|
+| **Rule adherence** | Shows discipline | >= 90% |
+| **Average loss** | Shows loss control | Near -1R |
+| **Average win** | Shows payoff quality | Depends on setup |
+| **Expectancy** | Shows edge over sample | Positive after costs |
+| **Max drawdown** | Shows pain/risk | Survivable |
+| **Biggest mistake** | Shows what to fix | One fix at a time |
+
+## Common beginner traps
+
+- **Too many setups:** you never get enough reps.
+- **Too many indicators:** they conflict and delay decisions.
+- **No stop/invalidation:** one bad trade erases progress.
+- **Changing rules mid-sample:** results become meaningless.
+- **Judging by one week:** randomness dominates small samples.
 
 ![Higher-timeframe context can invalidate lower-timeframe setups](img/higher-timeframe-context.png)
 
@@ -63,6 +85,12 @@ This book is a reference for common patterns and setups. It is **not** a complet
 - Patterns are **subjective**; two traders may draw them differently.
 - Examples are **cherry-picked**; failed patterns are normal.
 - No pattern guarantees profit. Your edge comes from **execution + risk control + review**.
+
+## Review questions
+
+- Do I understand the break → retest → confirmation rule?
+- Am I practicing with one setup and a fixed risk rule?
+- Am I journaling process metrics, not only P/L?
 
 ## Notes
 

@@ -1,0 +1,279 @@
+/* Custom visual redesign for The Practical Trading Guide (mdBook) */
+
+:root {
+  --content-max-width: 1020px;
+  --brand-accent: #d4a017;
+  --brand-accent-2: #2f7d5b;
+  --brand-accent-soft: rgba(212, 160, 23, 0.14);
+  --card-bg: rgba(127, 127, 127, 0.045);
+  --card-border: rgba(127, 127, 127, 0.20);
+  --note-bg: rgba(212, 160, 23, 0.10);
+  --note-border: #d4a017;
+  --shadow-soft: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+/* Theme tuning */
+.light {
+  --card-bg: #faf8f3;
+  --card-border: #e6dfcf;
+  --note-bg: #fff8df;
+}
+.rust {
+  --card-bg: rgba(120, 90, 40, 0.06);
+  --card-border: rgba(120, 90, 40, 0.20);
+  --note-bg: rgba(212, 160, 23, 0.12);
+}
+.navy, .coal, .ayu {
+  --card-bg: rgba(255, 255, 255, 0.04);
+  --card-border: rgba(255, 255, 255, 0.12);
+  --note-bg: rgba(212, 160, 23, 0.12);
+  --shadow-soft: 0 2px 14px rgba(0,0,0,0.25);
+}
+
+/* Typography & layout */
+.content main {
+  line-height: 1.75;
+  font-size: 1.03rem;
+  letter-spacing: 0.003em;
+}
+.content main h1,
+.content main h2,
+.content main h3 {
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+.content main h1 {
+  margin-top: 0.2rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--brand-accent);
+}
+.content main h2 {
+  margin-top: 2.2rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--card-border);
+}
+.content main h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-right: 0.55rem;
+  margin-bottom: 0.12rem;
+  border-radius: 2px;
+  background: var(--brand-accent);
+  vertical-align: middle;
+}
+.content main h3 {
+  margin-top: 1.6rem;
+  color: inherit;
+}
+.content main p,
+.content main ul,
+.content main ol,
+.content main table,
+.content main blockquote {
+  margin: 0.9rem 0;
+}
+.content main ul,
+.content main ol {
+  padding-left: 1.5rem;
+}
+.content main li + li {
+  margin-top: 0.35rem;
+}
+
+/* Links */
+.content main a {
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+}
+
+/* Blockquotes as callouts */
+.content main blockquote {
+  margin: 1.2rem 0;
+  padding: 1rem 1rem 1rem 1.1rem;
+  border-left: 5px solid var(--note-border);
+  background: var(--note-bg);
+  border-radius: 0 10px 10px 0;
+  color: inherit;
+  box-shadow: var(--shadow-soft);
+}
+.content main blockquote p:first-child { margin-top: 0; }
+.content main blockquote p:last-child { margin-bottom: 0; }
+
+/* Tables */
+.content main table {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 1rem 0 1.3rem;
+  font-size: 0.96rem;
+  overflow: hidden;
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  background: transparent;
+}
+.content main thead th {
+  text-align: left;
+  font-weight: 700;
+  background: var(--card-bg);
+  border-bottom: 2px solid var(--brand-accent);
+}
+.content main th,
+.content main td {
+  padding: 0.72rem 0.8rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--card-border);
+  border-right: 1px solid var(--card-border);
+}
+.content main th:last-child,
+.content main td:last-child {
+  border-right: 0;
+}
+.content main tbody tr:last-child td {
+  border-bottom: 0;
+}
+.content main tbody tr:nth-child(even) {
+  background: rgba(127,127,127,0.035);
+}
+.content main tbody tr:hover {
+  background: rgba(212, 160, 23, 0.06);
+}
+
+/* Images */
+.content main img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.content main p > img:only-child {
+  margin: 1.2rem auto;
+}
+
+/* Inline code */
+.content main code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.92em;
+}
+
+/* Horizontal rules */
+.content main hr {
+  border: 0;
+  border-top: 1px solid var(--card-border);
+  margin: 1.6rem 0;
+}
+
+/* Headings anchor offset */
+.content main h1, .content main h2, .content main h3, .content main h4 {
+  scroll-margin-top: 1rem;
+}
+
+/* Emphasis in key callouts */
+.content main blockquote strong:first-child {
+  color: inherit;
+}
+
+/* "Next:" footer nav line */
+.content main > p:last-of-type {
+  margin-top: 1.4rem;
+}
+.content main > p:last-of-type a[href] {
+  font-weight: 700;
+}
+.content main hr + p {
+  padding: 0.8rem 1rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+}
+.content main hr + p strong {
+  color: inherit;
+}
+
+/* Checklist feel */
+.content main li input[type="checkbox"] {
+  margin-right: 0.45rem;
+  transform: translateY(1px);
+}
+
+/* Small screens: keep tables scrollable */
+@media (max-width: 900px) {
+  .content main table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: normal;
+  }
+  .content main th,
+  .content main td {
+    min-width: 8rem;
+  }
+}
+
+/* Print */
+@media print {
+  .content main {
+    font-size: 11pt;
+    line-height: 1.55;
+  }
+  .content main h1, .content main h2, .content main h3 {
+    page-break-after: avoid;
+  }
+  .content main table, .content main blockquote, .content main img, .content main pre {
+    page-break-inside: avoid;
+  }
+  .content main table {
+    font-size: 9.5pt;
+  }
+  .content main th, .content main td {
+    padding: 0.35rem 0.45rem;
+  }
+  .content main img {
+    box-shadow: none;
+    max-height: 16cm;
+    width: auto;
+  }
+  .content main a {
+    text-decoration: none;
+    color: inherit;
+  }
+  .content main hr + p {
+    border: 1px solid #999;
+    background: #fff;
+  }
+  .nav-wide-wrapper, .nav-wrapper, .sidebar, .menu-bar, .nav-chapters, .mobile-nav-chapters {
+    display: none !important;
+  }
+}
+
+/* Links and emphasis */
+.content main a:hover {
+  text-decoration-thickness: 2px;
+}
+.content main strong {
+  font-weight: 700;
+}
+
+/* Intro cover image / first image */
+.content main h1 + p > img:only-child {
+  max-width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.10);
+}
+
+/* Sidebar polish (subtle) */
+.chapter li.chapter-item a.active {
+  font-weight: 600;
+}
+
+/* Better selection for readability */
+::selection {
+  background: rgba(212, 160, 23, 0.28);
+}

@@ -48,6 +48,12 @@ If any answer is "no", do not trade:
 - You have taken two losses and feel angry: **stop trading**.
 - News is due in two minutes and the spread is widening: **wait**.
 
+## Review questions
+
+- Is there a valid reason to trade now?
+- Is any no-trade condition present?
+- What is the cost of skipping this trade (usually 0R)?
+
 ## Notes
 
 - Skipping bad conditions is a professional skill.
@@ -56,4 +62,4 @@ If any answer is "no", do not trade:
 
 ---
 
-Next: [Trading Routine](trading-routine.md)
+Next: [News & Event Risk](news-event-risk.md)

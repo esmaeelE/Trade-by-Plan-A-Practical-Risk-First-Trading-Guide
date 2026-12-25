@@ -47,6 +47,13 @@
 - The breakout can bring trend followers back in.
 - The wedge gives a defined invalidation below support.
 
+## Review questions
+
+- Is the pattern clear and complete in context?
+- Where is the breakout/boundary and where is invalidation?
+- Did I wait for break → retest → confirmation?
+- Is R:R acceptable after costs?
+
 ## Notes
 
 - This is one of two falling wedge diagrams in the book. The other forms after a downtrend: [Falling Wedge after a Downtrend](falling-wedge-2.md).

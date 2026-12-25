@@ -101,6 +101,39 @@ Use indicators as support, not as the main decision.
 | **Volume** | Confirming breakouts and fakeouts | Ignoring price context |
 | **ATR** | Volatility and stop-distance context | Using the same fixed stop in all conditions |
 
+### When not to use indicators
+
+- **Do not add indicators to fix a missing plan.** If entry, stop, and invalidation are unclear, indicators will add noise.
+- **Do not stack similar indicators.** RSI + Stochastic + MACD often say the same thing; that is not confluence.
+- **Do not use indicators as standalone signals.** "RSI oversold" is not a buy signal; it needs context and confirmation.
+- **Do not ignore market condition.** Trend tools fail in ranges; range/oscillator signals fail in strong trends.
+- **Do not change settings after every loss.** That creates curve-fitting and destroys consistency.
+
+### Simple indicator stack (beginner-friendly)
+
+Keep it small:
+
+| Layer | Tool | Question it answers |
+|---|---|---|
+| **Context** | Price structure + 1 MA (e.g. 50/200 EMA) | Trend or range? With or against bias? |
+| **Confirmation** | Volume | Is breakout/retest supported? |
+| **Risk** | ATR | Is stop distance realistic for current volatility? |
+
+Rule: if the indicator disagrees with price structure, trust structure and reduce or skip the trade.
+
+### Simple indicator recipes (context only, not signals)
+
+Use these only after structure, level, and risk are defined.
+
+| Recipe | Components | Use | Do not do this |
+|---|---|---|---|
+| **Trend bias filter** | Market structure + 50 EMA (or 200 EMA) | Trade only in direction of structure and MA slope | Do not buy/sell every MA cross |
+| **Breakout quality check** | Key level + volume + ATR | Confirm breakout has participation and room | Do not enter because volume is high alone |
+| **Volatility-aware stop** | Structure invalidation + ATR buffer | Avoid stops too tight for normal noise | Do not replace invalidation with ATR only |
+| **Range caution** | Horizontal range + RSI/MACD | Spot weakening momentum near range edges | Do not treat overbought/oversold as auto reversal |
+
+> **Warning:** Indicators are derivatives of price/volume. They do not predict. No indicator recipe is a guaranteed entry.
+
 ## A practical TA example (step by step)
 
 1. **Higher timeframe (4H or 1D):** price is making higher highs and higher lows above a support zone — bullish context.
@@ -216,4 +249,4 @@ See also: [Common Market Sayings](market-sayings.md) for reminders such as "tren
 
 ---
 
-Next: [Risk Management](risk-management.md)
+Next: [Volume & Liquidity Confirmation](volume-and-liquidity.md)

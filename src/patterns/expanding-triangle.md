@@ -59,6 +59,13 @@ This pattern appears on printable sheet 8.
 
 *Sheet 8: Bearish and Bullish Expanding Triangle, Downward Flag, Upward Flag.*
 
+## Review questions
+
+- Is the pattern clear and complete in context?
+- Where is the breakout/boundary and where is invalidation?
+- Did I wait for break → retest → confirmation?
+- Is R:R acceptable after costs?
+
 ## Notes
 
 - Mark the level first. The structure is only context.

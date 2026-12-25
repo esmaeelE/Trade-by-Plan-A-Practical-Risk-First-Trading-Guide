@@ -54,6 +54,7 @@ Psychology is not an extra topic. It controls execution. A good setup fails when
 - Psychology is execution control.
 - Write rules before emotions appear.
 - Protect mental capital like trading capital.
+- During drawdowns, follow the [Drawdown behavior protocol](../risk-of-ruin.md#drawdown-behavior-protocol-psychology).
 
 ---
 

@@ -51,6 +51,13 @@
 
 ![Breakout needs strength](../img/breakout-strength.png)
 
+## Review questions
+
+- Is the pattern clear and complete in context?
+- Where is the breakout/boundary and where is invalidation?
+- Did I wait for break → retest → confirmation?
+- Is R:R acceptable after costs?
+
 ## Notes
 
 - Mark the level first. The pattern is only context.

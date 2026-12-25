@@ -25,6 +25,7 @@ Use this page as a pre-trade and post-trade reminder. It is a checklist, not a s
 
 - **Risk amount** = Account × Risk %
 - **Position size** = Risk amount / |Entry − Stop|
+- **Full formula reference:** see [Risk Calculator Worksheet](risk-calculator.md) (R-multiple, expectancy, break-even win rate, drawdown, net result).
 - **R:R** = Reward / Risk. A 1:2 ratio means risking $1 to aim for $2.
 - Track expectancy in **R**, preferably net R after costs.
 - **Portfolio heat** = the sum of risk across open positions. Cap it; see [Portfolio Risk & Correlation](portfolio-risk.md).
@@ -54,7 +55,7 @@ Before entry, grade the setup:
 - **B** — watch or paper trade only.
 - **No-trade** — skip it.
 
-Use the [Setup Grading Rubric](setup-grading-rubric.md) and [Setup Grading Examples](grading-examples.md). Hard overrides — daily loss limit hit, no stop, oversized risk, major news, wide spread, or an emotional state — always mean **no trade**.
+Use the [Setup Grading Rubric](setup-grading-rubric.md), [Setup Grading Examples](grading-examples.md), and [Confluence Checklist](confluence-checklist.md). Hard overrides — daily loss limit hit, no stop, oversized risk, major news, wide spread, or an emotional state — always mean **no trade**.
 
 ## Pre-trade checklist
 
@@ -79,7 +80,7 @@ Use the [Setup Grading Rubric](setup-grading-rubric.md) and [Setup Grading Examp
 - There is no clear setup or no confirmation.
 - Stop or risk is unclear.
 - Spread and liquidity are poor.
-- Major news is about to hit.
+- Major news is about to hit. See [News & Event Risk](news-event-risk.md).
 - You are tired, angry, revengeful, or FOMO-driven.
 - The daily loss limit is hit.
 - Hype or scam pressure appears, such as guaranteed signals, urgency, or phishing links. See [Crypto Scams, Hype, and Security](crypto-notes.md#scams-hype-and-security-important).

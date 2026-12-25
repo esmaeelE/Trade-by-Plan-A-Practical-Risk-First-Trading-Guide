@@ -51,6 +51,13 @@ Buying right at the neckline break. If price stays below the previous high, the 
 
 ![Strategy 7: bullish flag breakout with A/B/C confirmation](../img/strategy-7.jpg)
 
+## Review questions
+
+- Does this setup match my strategy rules exactly?
+- Where is invalidation and how is size calculated?
+- Did I wait for confirmation, not the first break?
+- What is my target, stop, and exit plan?
+
 ## Notes
 
 - One setup, one plan, one risk number.

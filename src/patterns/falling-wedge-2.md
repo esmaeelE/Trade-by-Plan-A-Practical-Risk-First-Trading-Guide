@@ -47,6 +47,13 @@
 - The breakout can trigger short covering and new long entries.
 - A clear boundary gives invalidation if downside resumes.
 
+## Review questions
+
+- Is the pattern clear and complete in context?
+- Where is the breakout/boundary and where is invalidation?
+- Did I wait for break → retest → confirmation?
+- Is R:R acceptable after costs?
+
 ## Notes
 
 - This is one of two falling wedge diagrams in the book. The other forms after an uptrend: [Falling Wedge after an Uptrend](falling-wedge-bullish.md).

@@ -33,6 +33,44 @@ Good analysis can fail through poor execution. Before trading real money, unders
 - **Set the stop and target immediately**, or use alerts with strict discipline.
 - **Check order size twice.** Wrong size is a common, costly mistake.
 - **Understand partial fills.** A limit order may fill only part of the intended size.
+- **Know the product and margin mode.** Spot, perp, isolated, and cross behave differently.
+- **Use reduce-only where appropriate.** It can prevent accidental position increases when closing.
+
+## Before placing any order
+
+- [ ] Market and product are correct (spot/perp, pair, contract).
+- [ ] Direction is correct (long/short, buy/sell).
+- [ ] Order type matches the goal (speed vs price control).
+- [ ] Size matches risk plan and stop distance.
+- [ ] Stop loss and target are defined.
+- [ ] Fees, spread, funding, and slippage are considered.
+- [ ] No major news event makes execution unpredictable.
+
+## Common execution mistakes
+
+| Mistake | What happens | Better habit |
+|---|---|---|
+| Market order in thin liquidity | Bad fill / slippage | Use limit or wait for liquidity |
+| Wrong size or leverage | Loss bigger than planned | Calculate size before order |
+| Stop not placed | Small loss becomes large | Place stop immediately |
+| Moving stop emotionally | -1R becomes -3R | Respect original invalidation |
+| Chasing after missed entry | Poor R:R | Wait for next setup |
+| Forgetting fees/funding | "Win" becomes net loss | Track net R/result |
+
+## Demo drill exercises (practice before real money)
+
+Run these on demo/paper to learn platform behavior.
+
+| Drill | What to practice | Pass criteria |
+|---|---|---|
+| **Limit place/cancel** | Place, modify, cancel limit orders | You can do it fast without wrong clicks |
+| **Market vs limit** | Compare fills in calm vs fast market | You understand slippage difference |
+| **Stop trigger** | See how stop triggers and fills | You know trigger != fill |
+| **OCO / bracket** | Set TP + SL together | You know what cancels/what remains |
+| **Partial fill** | Use limit size larger than book depth | You understand partial fills |
+| **Reduce-only close** | Close position safely | No accidental reverse/increase |
+| **Size check** | Calculate size then enter order | Size matches risk plan |
+| **News/spread drill** | Watch spread during volatility | You avoid bad execution windows |
 
 ## Slippage example
 

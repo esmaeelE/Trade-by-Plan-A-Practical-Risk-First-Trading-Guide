@@ -87,6 +87,13 @@ This walkthrough shows how to turn a chart pattern into a planned trade.
 - Did I know invalidation before entry?
 - Was R:R acceptable after costs?
 
+## Review questions
+
+- Was the setup valid before entry?
+- Was risk defined before clicking?
+- Did management follow the plan?
+- What would I improve next time?
+
 ## Notes
 
 - The value is in the process, not the example outcome.

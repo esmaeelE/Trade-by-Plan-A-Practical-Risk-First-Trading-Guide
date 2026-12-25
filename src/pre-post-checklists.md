@@ -12,7 +12,7 @@ Use these checklists to make decisions before emotions and speed take over.
 
 ### Market context
 
-- [ ] Major news and events are checked.
+- [ ] Major news and events are checked ([News & Event Risk](news-event-risk.md)).
 - [ ] Higher-timeframe trend or range is marked.
 - [ ] Key support and resistance levels are marked.
 - [ ] No-trade zones, such as chop or the middle of a range, are identified.
@@ -77,4 +77,4 @@ Use these checklists to make decisions before emotions and speed take over.
 
 ---
 
-Next: [Setup Grading Rubric (A+/B/No-Trade)](setup-grading-rubric.md)
+Next: [Daily Session Card (Printable)](session-card.md)

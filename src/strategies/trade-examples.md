@@ -84,6 +84,13 @@ A good loss is small and planned. A bad win is one where the rules were broken.
 - Did costs and slippage affect R?
 - What rule must I repeat next time?
 
+## Review questions
+
+- Which example followed the plan best?
+- Where did execution break down in the loss example?
+- Was the loss controlled to near -1R?
+- What rule would prevent the same mistake?
+
 ## Notes
 
 - Compare wins and losses by process quality.

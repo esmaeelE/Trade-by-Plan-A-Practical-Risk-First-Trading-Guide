@@ -57,6 +57,13 @@ Taking a position before the pattern is complete, or before the neckline and pre
 
 ![Strategy 4: symmetrical triangle breakdown in a downtrend](../img/strategy-4.jpg)
 
+## Review questions
+
+- Does this setup match my strategy rules exactly?
+- Where is invalidation and how is size calculated?
+- Did I wait for confirmation, not the first break?
+- What is my target, stop, and exit plan?
+
 ## Notes
 
 - One setup, one plan, one risk number.

@@ -28,6 +28,38 @@ If you make 20 trades and pay fees, spread, and slippage each time, you need ext
 - What are the maker/taker fees and funding, if it is a perp?
 - Is there major news, a listing, an unlock, or regulatory risk?
 - Can you manage the position if price moves overnight or on a weekend?
+- Is the exchange stable (no maintenance, withdrawal issue, or abnormal spread)?
+- Is the position size still safe if volatility doubles?
+
+## Common crypto event risks
+
+| Event / condition | Why it matters | What to do |
+|---|---|---|
+| **Funding spikes** | Holding a perp gets expensive or crowded | Check funding before entry and before holding overnight |
+| **Token unlock** | New supply can pressure price | Avoid guessing; reduce size or wait for structure |
+| **Exchange listing/delisting** | Fast pumps, dumps, or liquidity loss | Do not chase first candle; expect slippage |
+| **Network congestion** | Transfers/withdrawals delayed | Do not rely on last-minute transfers |
+| **Exchange outage** | Cannot exit or manage risk | Keep size sensible; avoid overexposure to one venue |
+| **Weekend thin liquidity** | Stop can slip more than expected | Use smaller size and wider caution |
+| **Regulatory/news shock** | Sudden correlated moves | Cut leverage and avoid overtrading |
+
+## Custody and on-chain safety basics
+
+| Wallet/type | Use case | Main risk |
+|---|---|---|
+| **Exchange (custodial)** | Active trading | Exchange hack/freeze/outage; not your keys |
+| **Hot wallet (software)** | Small active on-chain funds | Malware, phishing, bad approvals |
+| **Cold wallet (hardware/offline)** | Long-term storage | Losing seed phrase/device, user error |
+| **Multi-sig / split custody** | Larger holdings | Setup complexity, recovery planning |
+
+Practical rules:
+- **Seed phrase/private key:** write offline, never share, never type into websites/forms, never store in cloud/chat/screenshots.
+- **Separate wallets:** use one wallet for active DeFi/trading and another for long-term holdings.
+- **Approvals:** avoid unlimited token approvals; review and revoke old approvals regularly.
+- **Fake tokens/airdrops:** do not interact with random airdrops/NFTs; they can be approval-drain traps.
+- **Verify contracts/URLs:** use official sources; bookmark dApps; check network and contract address before signing.
+- **Test small first:** send a small test transaction before moving large funds.
+- **Keep gas/fees in mind:** don't trap funds on a chain with no native gas token.
 
 ## Safety tips
 
@@ -36,6 +68,26 @@ If you make 20 trades and pay fees, spread, and slippage each time, you need ext
 - Check funding, fees, and spread before trading.
 - Do not leave unnecessary funds on exchanges.
 - Have a plan for weekend and overnight volatility. The market never closes.
+
+## DeFi / on-chain execution risks (if you use DEXs)
+
+On-chain trades have extra execution risks beyond chart analysis.
+
+| Risk | What happens | Practical control |
+|---|---|---|
+| **Slippage / price impact** | You receive worse price in low liquidity pools | Set strict slippage tolerance; use small size |
+| **MEV / sandwich attacks** | Bots front-run/back-run your swap | Lower slippage, avoid illiquid pools, use MEV-aware RPC when available |
+| **Gas spikes** | Fee jumps; trade becomes too expensive | Check gas before confirming; avoid urgent swaps |
+| **Failed transactions** | You pay gas but swap fails | Simulate/check route, slippage, balance, approvals |
+| **Approval risk** | Malicious contract drains tokens | Limit approvals; revoke old approvals |
+| **Fake tokens / honeypots** | You can buy but cannot sell | Verify contract, liquidity, taxes; test tiny amount |
+| **RPC / UI issues** | Wrong state, pending tx, bad route | Verify on explorer; don't spam transactions |
+
+Rules:
+- Use limit/quote preview; do not accept huge slippage.
+- Trade only liquid pairs with verified contracts.
+- Keep a separate "DeFi wallet" with limited funds.
+- For large swaps, split size or use better execution venues.
 
 ## Scams, hype, and security (important)
 

@@ -34,6 +34,13 @@ Each candlestick shows four prices (OHLC):
 - **Context matters.** The same candle at support means more than in random middle-of-range.
 - **One candle is not a trade.** Use it as confirmation with structure and risk management.
 
+## Review questions
+
+- Can I identify open, high, low, and close on this candle?
+- What does the body vs wick tell me?
+- Where did the candle form in context?
+- Do I need confirmation before acting?
+
 ## Notes
 
 - Timeframes change meaning: a 1m candle is noise-prone; 4H and 1D give stronger context.

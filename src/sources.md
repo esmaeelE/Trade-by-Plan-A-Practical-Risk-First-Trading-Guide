@@ -49,6 +49,13 @@ If you are the owner or rights holder, record the following here and in `README.
 
 > No book, indicator, or strategy guarantees profit. Evaluate every source critically.
 
+## Notes
+
+- Record the original PDF title, author, version, and permission status here when confirmed.
+- Add your own trusted sources only after you have read them and can summarize one practical takeaway.
+- Keep notes on what changed your process, not just what sounded interesting.
+- Revisit sources when a rule fails in real trading; theory should answer a real question.
+
 ---
 
-Next: [Image Credits](image-credits.md)
+Next: [Recordkeeping & Tax Note (Generic)](recordkeeping-tax-note.md)

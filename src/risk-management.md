@@ -56,7 +56,8 @@ This lets you judge performance by process, not by daily dollar swings.
 - **Oversizing after wins or losses** — overconfidence or revenge breaks risk consistency.
 - **Correlated exposure** — several positions that can fail for the same reason. See [Portfolio Risk & Correlation](portfolio-risk.md).
 - **Ignoring costs and liquidity** — spread, slippage, fees, and funding can ruin a marginal setup.
-- **Trading during major news or thin liquidity** — invalidation becomes unreliable.
+- **Trading during major news or thin liquidity** — invalidation becomes unreliable. See [News & Event Risk](news-event-risk.md).
+- **Risking too much** — even a good strategy can fail. See [Risk of Ruin & Drawdown Recovery](risk-of-ruin.md).
 
 ## A simple pre-trade checklist
 
@@ -70,6 +71,33 @@ This lets you judge performance by process, not by daily dollar swings.
 | Position size | Does it match the stop and risk amount? |
 | R:R | Is the reward worth the risk? |
 | Leverage | None or low, sized to the same risk limit |
+
+## Practical risk limits (starting defaults)
+
+These are conservative starting points, not rules for every trader.
+
+| Limit | Conservative default | Purpose |
+|---|---|---|
+| **Risk per trade** | 0.25%–1% | One loss stays survivable |
+| **Max open risk** | 2%–3% total | Prevents stacked losses |
+| **Daily loss limit** | 2R or 2 losses | Stops tilt and revenge trading |
+| **Weekly loss limit** | 3–5R | Forces review before damage grows |
+| **Max correlated positions** | Treat as one risk | Same idea = same loss event |
+| **Leverage** | None for beginners | Avoid liquidation and oversizing |
+
+## Drawdown response plan
+
+Predefine actions before a drawdown happens.
+
+| Trigger | Action | Return criteria |
+|---|---|---|
+| **-2R in a day** | Stop trading for the day | Next session only after journal/review |
+| **-3R in a week** | Cut risk to 50% or pause | 10+ trades with rule adherence >= 90% |
+| **-5R in a month / ~10% equity** | Pause live trading; review/backtest | Clear cause found + 20+ disciplined paper/small trades |
+| **-10R / major drawdown** | Full stop; reset plan | Edge/process revalidated; restart at minimum size |
+| **Rule breaks increase** | Reduce size immediately | Rules followed consistently again |
+
+See [Risk of Ruin & Drawdown Recovery](risk-of-ruin.md) for recovery math.
 
 ## Where this connects in the book
 

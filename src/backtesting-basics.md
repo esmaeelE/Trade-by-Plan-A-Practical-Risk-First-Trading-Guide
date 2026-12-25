@@ -56,6 +56,18 @@ Assume a fixed 1R risk per trade and average trading costs (fees, spread, and sl
 - Changing the rules mid-test.
 - Skipping no-trade and filter rules, if the system depends on them.
 
+## Common backtest/data biases
+
+| Bias | What it looks like | How to reduce it |
+|---|---|---|
+| **Look-ahead bias** | Using information not available at entry time | Scroll candle-by-candle; hide future bars |
+| **Survivorship bias** | Testing only assets that survived/won | Include delisted/failed pairs where relevant |
+| **Selection/cherry-pick bias** | Saving only clean examples | Record every valid setup in sequence |
+| **Regime bias** | Testing only bull or only low-vol market | Test multiple market regimes |
+| **Overfitting** | Tweaking rules until past data looks perfect | Keep rules simple; forward test |
+| **Cost/slippage bias** | Ignoring fees/spread/funding/slippage | Use net R; add conservative costs |
+| **No-trade rule bias** | Backtesting entries but ignoring filters | Include no-trade/news/volatility rules |
+
 ## What to record per test trade
 
 - Date and time, and market.
@@ -96,4 +108,4 @@ If any answer is weak, do not go live.
 
 ---
 
-Next: [Trading Plan & Journal](trading-plan-journal.md)
+Next: [Expectancy, Variance & Sample Size](trading-statistics.md)

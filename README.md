@@ -7,10 +7,10 @@ It began as an educational trading PDF and grew into a working study guide with 
 ## Contents
 
 - **Introduction** — start here, core rules, reading order
-- **Practice tools** — getting started, 30-day plan, 50-trade tracker, playbook, grading rubric, checklists
-- **Trading Basics** — market basics, crypto notes, market types, order types, bots
-- **Technical Analysis Basics** — trend, structure, Dow/Wyckoff, confirmation
-- **Risk Management** — stops, sizing, R:R, rules, calculator, backtesting, journal
+- **Practice tools** — getting started, 30-day plan, 50-trade tracker, playbook, session card, confluence checklist, grading rubric, checklists
+- **Trading Basics** — market basics, sessions, liquidity, costs, leverage, crypto notes, market/order types, bots, security/venue selection
+- **Technical Analysis Basics** — trend, structure, Dow/Wyckoff, confirmation, volume/liquidity
+- **Risk Management** — stops, sizing, R:R, ruin/drawdown, event risk, calculator, backtesting, statistics, journal, reviews, metrics
 - **Psychology** — FOMO, discipline, common mistakes
 - **Candlestick Patterns** — anatomy and bullish, bearish, and bilateral patterns
 - **Trading Strategies** — 7 setups, walkthroughs, and case studies

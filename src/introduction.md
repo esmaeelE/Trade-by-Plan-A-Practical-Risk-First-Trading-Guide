@@ -78,6 +78,8 @@ Markets and execution come first. Risk comes before entries. Psychology and revi
 | Page | What it is |
 |---|---|
 | [Getting Started](getting-started.md) | Quick start path, 30-day plan, 50-trade tracker, and playbook |
+| [Daily Session Card](session-card.md) | One-page pre/during/post session checklist |
+| [Confluence Checklist](confluence-checklist.md) | Score setup quality before entry (A+/B/No-trade) |
 | [Setup Grading Rubric](setup-grading-rubric.md), [Examples](grading-examples.md) | Grade A+, B, or no-trade before entry |
 | [Pre-Market & Post-Trade Checklists](pre-post-checklists.md) | Run a session consistently |
 | [Broker & Exchange Security Checklist](broker-security.md) | Protect the account as well as the trade |
@@ -116,6 +118,7 @@ Markets and execution come first. Risk comes before entries. Psychology and revi
 - This is a process manual, not a signal feed.
 - Re-read the risk and psychology chapters often.
 - Master one setup before adding others.
+- A short honest note is more useful than a perfect plan you never review.
 
 ---
 

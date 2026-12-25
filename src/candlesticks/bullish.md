@@ -44,6 +44,13 @@ It signals sustained buying pressure. Avoid chasing late if price is already ext
 
 ![Three long green candles in a row after a downtrend](../img/candle-three-white-soldiers.jpg)
 
+## Review questions
+
+- Where did this candle form (trend, range, support/resistance)?
+- Is there confirmation on the next candle?
+- Where is invalidation?
+- Does this fit my plan and risk rules?
+
 ## Notes
 
 - Best at support, after a pullback in uptrend, or after selloff exhaustion.

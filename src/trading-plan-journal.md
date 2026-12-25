@@ -94,4 +94,4 @@ Before using real money, complete 20 paper trades with the same setup. Record se
 
 ---
 
-Next: [Weekly Review Template](weekly-review.md)
+Next: [Personal Trading Business Plan](personal-trading-plan.md)

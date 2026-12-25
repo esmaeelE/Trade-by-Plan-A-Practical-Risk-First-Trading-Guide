@@ -63,6 +63,12 @@ Decision: do nothing. Journal it as an avoided trade. See [Pattern Failure Examp
 - A score of **0–9** is no-trade.
 - Hard overrides always win: daily loss limit, no stop, oversized risk, major news, wide spread, or emotional urgency.
 
+## Review questions
+
+- Would I grade this setup the same way?
+- What made the example A+, B, or no-trade?
+- Which hard override matters most for me?
+
 ## Notes
 
 - Grade the setup, then size the trade. Never size first.

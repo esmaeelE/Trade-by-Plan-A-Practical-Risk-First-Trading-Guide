@@ -60,7 +60,16 @@ Use this once per week after all sessions. The goal is not to judge yourself —
 - Maximum trades per day: ____
 - Risk per trade: ____%
 - Daily loss limit: ____R / ____%
+- Drawdown status/action: __________________
 - Reminder to self: __________________
+
+If drawdown limit is hit, follow the [Drawdown response plan](risk-management.md#drawdown-response-plan).
+
+## Review questions
+
+- Did I follow my rules this week?
+- What was the most common mistake?
+- What one rule will I improve next week?
 
 ## Notes
 
