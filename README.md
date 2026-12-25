@@ -1,4 +1,4 @@
-# The Practical Trading Guide
+# Trade by Plan: A Practical Risk-First Trading Guide
 
 An mdBook reference for learning to trade. It covers crypto market basics, psychology, candlesticks, risk management, strategies, and chart patterns.
 

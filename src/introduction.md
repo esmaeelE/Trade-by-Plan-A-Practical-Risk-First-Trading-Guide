@@ -1,4 +1,4 @@
-![The Practical Trading Guide cover](img/cover.png)
+![Trade by Plan: A Practical Risk-First Trading Guide cover](img/cover.png)
 
 # Introduction
 
