@@ -9,3 +9,5 @@ language = "en"
 default-theme = "light"
 preferred-dark-theme = "navy"
 additional-css = ["theme/custom.css"]
+site-url = "/Trade-by-Plan-A-Practical-Risk-First-Trading-Guide/"
+git-repository-url = "https://github.com/esmaeelE/Trade-by-Plan-A-Practical-Risk-First-Trading-Guide"
